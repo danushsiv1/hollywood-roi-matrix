@@ -1,0 +1,124 @@
+director,films,avg_critic,avg_roi,total_profit_m
+James Wan,4,71.25,2526.65,1996.93
+Darren Aronofsky,3,67.33,1085.58,591.15
+John Madden,3,65.0,718.78,228.45
+Ang Lee,4,68.0,703.6,957.95
+Danny Boyle,6,70.0,678.71,449.04
+Nicholas Stoller,3,58.33,560.07,347.83
+Chris Columbus,7,67.29,487.31,2316.96
+Peter Jackson,7,72.86,463.8,4429.23
+Francis Lawrence,3,68.67,453.98,1837.95
+Chris Weitz,3,61.33,448.01,843.82
+David O. Russell,4,68.25,437.67,505.66
+Raja Gosnell,3,53.0,429.93,825.47
+M. Night Shyamalan,7,55.0,427.5,979.43
+Woody Allen,6,66.5,425.34,387.66
+Tim Story,4,63.75,405.27,344.08
+Alejandro González Iñárritu,3,72.0,403.17,593.5
+Jon M. Chu,3,56.33,371.81,572.22
+Stephen Frears,4,66.75,366.58,202.78
+Todd Phillips,5,61.6,365.78,853.58
+Steven Soderbergh,12,62.58,352.56,1477.93
+Quentin Tarantino,6,76.5,346.04,987.04
+Joel Coen,7,66.71,332.91,635.55
+Jaume Collet-Serra,4,64.5,331.32,397.26
+Steven Spielberg,16,68.88,330.1,3611.49
+Wes Craven,7,59.14,322.68,497.4
+Rob Cohen,7,53.57,312.42,628.58
+Christopher Nolan,6,79.17,304.3,3124.05
+Robert Zemeckis,9,67.89,275.54,1647.96
+Jay Roach,5,60.2,274.89,944.02
+Bobby Farrelly,9,56.56,271.08,685.92
+David Ayer,4,65.0,268.69,737.45
+Michael Bay,10,63.4,266.62,4040.05
+Mark Waters,4,63.5,264.5,362.1
+Anne Fletcher,3,58.33,248.58,295.92
+Nancy Meyers,3,66.67,247.37,402.84
+Richard Linklater,7,67.71,245.62,174.31
+Jon Favreau,4,67.0,245.3,1659.98
+Andy Tennant,3,57.67,241.59,435.33
+James Mangold,4,66.0,240.81,613.83
+Clint Eastwood,15,68.27,231.81,1347.29
+Sam Raimi,4,61.25,221.45,1569.32
+David Fincher,8,73.88,220.92,1085.26
+Tom Shadyac,5,62.4,219.72,683.19
+Jason Reitman,3,63.33,219.49,151.88
+Malcolm D. Lee,3,56.67,212.64,121.65
+Paul Greengrass,4,68.0,211.61,703.19
+Shawn Levy,8,60.88,208.8,1327.6
+Robert Luketic,4,60.5,207.63,337.03
+George Clooney,3,60.0,200.19,131.78
+Wes Anderson,4,75.5,198.61,188.14
+Adam McKay,4,64.75,197.76,362.54
+Garry Marshall,5,59.6,190.83,433.73
+Guillermo del Toro,3,69.33,184.45,367.25
+Guy Ritchie,4,70.0,184.28,684.53
+Andy Fickman,4,55.5,183.72,232.68
+Barry Sonnenfeld,5,61.0,179.94,1220.83
+Mike Newell,3,67.0,176.99,890.68
+Ron Howard,8,67.0,175.71,1388.84
+Stephen Hopkins,3,58.33,174.4,98.73
+F. Gary Gray,6,65.83,174.1,408.52
+Sam Mendes,5,66.4,170.18,1607.25
+Lasse Hallström,6,69.33,170.06,233.64
+Frank Coraci,3,59.67,169.72,328.53
+Jon Turteltaub,4,61.5,169.55,423.84
+Adam Shankman,6,58.83,167.78,396.61
+Peter Berg,4,64.0,164.51,694.01
+Ridley Scott,11,66.18,160.73,1814.13
+Rob Marshall,3,57.0,156.09,802.44
+Doug Liman,4,66.25,153.58,700.17
+Edward Zwick,4,68.0,151.64,507.13
+Roland Emmerich,5,58.8,148.93,1254.37
+Bryan Singer,6,63.83,148.11,1410.55
+Judd Apatow,3,57.33,145.27,145.31
+Lilly Wachowski,4,60.0,139.64,845.52
+Dennis Dugan,6,55.17,136.35,672.95
+Alex Proyas,3,59.67,135.96,343.36
+Paul W.S. Anderson,8,57.75,134.6,599.99
+John Singleton,5,62.8,133.49,329.39
+Tim Burton,9,65.33,131.97,1595.55
+Gore Verbinski,5,64.8,126.52,1464.16
+Simon West,5,57.2,126.32,402.42
+Wolfgang Petersen,3,62.0,123.08,549.84
+Antoine Fuqua,6,66.83,123.06,352.93
+Marc Forster,5,67.2,122.53,767.41
+Robert Rodriguez,12,57.5,120.8,421.6
+Joel Schumacher,8,60.0,116.53,631.38
+Martin Campbell,5,60.8,116.07,671.86
+Zack Snyder,5,63.2,114.2,1184.23
+Peter Segal,3,60.67,110.91,263.91
+John Woo,4,61.75,106.04,467.76
+Phillip Noyce,5,62.8,101.6,351.54
+Martin Scorsese,9,73.67,101.33,842.25
+John McTiernan,4,65.25,97.47,246.9
+Roger Donaldson,3,65.0,94.79,16.95
+Brett Ratner,5,59.6,90.52,590.06
+Brian Levant,3,50.33,79.73,59.62
+Louis Leterrier,4,63.0,79.6,217.29
+Kevin Smith,7,59.29,78.29,74.6
+Michael Mann,4,63.25,77.5,215.34
+Cameron Crowe,4,60.75,75.37,189.76
+Ben Stiller,3,60.67,75.13,200.17
+Gus Van Sant,3,67.0,71.12,64.78
+McG,4,61.25,70.5,266.47
+Donald Petrie,4,56.25,64.51,124.99
+Tony Scott,8,65.0,64.35,430.92
+Barry Levinson,5,59.4,53.78,-17.1
+Oliver Stone,7,62.14,53.48,234.28
+Robert Schwentke,4,60.25,50.58,199.8
+Brian Helgeland,3,61.0,47.49,49.55
+Spike Lee,6,67.0,47.29,94.6
+Paul Verhoeven,3,65.0,46.8,116.62
+Rob Reiner,5,62.0,42.38,119.71
+Paul Thomas Anderson,4,70.75,30.17,31.58
+Harold Ramis,3,53.0,27.97,39.74
+Jan de Bont,3,49.33,27.18,77.2
+Renny Harlin,10,54.7,23.09,94.17
+Richard Donner,5,60.8,18.18,137.88
+Joe Wright,3,63.33,17.02,-16.11
+Andrzej Bartkowiak,3,49.0,14.93,-9.76
+Peter Hyams,3,51.67,-4.3,25.03
+Brian De Palma,4,58.5,-10.93,-17.28
+Brian Robbins,3,51.67,-12.75,-16.19
+Neil Jordan,3,66.0,-59.62,-33.63

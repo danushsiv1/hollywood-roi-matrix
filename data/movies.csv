@@ -1,0 +1,896 @@
+title,release_year,release_decade,genre,top_cast,director,runtime_minutes,budget_m_usd,budget_tier,critic_score,audience_score,worldwide_gross_m_usd,profit_m_usd,profit_margin,roi_pct
+Step Brothers,2008.0,2000s,Comedy,"Will Ferrell, John C. Reilly, Mary Steenburgen",Adam McKay,98.0,65.0,Mid-Budget,65.0,70.0,128.107642,63.107642,0.9708867999999999,97.08868
+The Other Guys,2010.0,2010s,Action,"Will Ferrell, Mark Wahlberg, Eva Mendes",Adam McKay,107.0,100.0,Mid-Budget,61.0,62.2,170.432927,70.432927,0.7043292700000001,70.432927
+Anchorman 2: The Legend Continues,2013.0,2010s,Comedy,"Will Ferrell, Steve Carell, Paul Rudd",Adam McKay,119.0,50.0,Mid-Budget,60.0,65.9,173.649015,123.64901499999999,2.4729802999999997,247.29802999999998
+The Big Short,2015.0,2010s,Comedy,"Christian Bale, Steve Carell, Ryan Gosling",Adam McKay,130.0,28.0,Low-Budget,73.0,84.1,133.346506,105.346506,3.7623752142857145,376.2375214285714
+Bringing Down the House,2003.0,2000s,Comedy,"Steve Martin, Queen Latifah, Eugene Levy",Adam Shankman,105.0,20.0,Low-Budget,54.0,54.6,132.675402,112.67540199999999,5.6337701,563.3770099999999
+Cheaper by the Dozen 2,2005.0,2000s,Comedy,"Steve Martin, Eugene Levy, Bonnie Hunt",Adam Shankman,94.0,60.0,Mid-Budget,57.0,57.6,129.18183,69.18182999999999,1.1530304999999998,115.30304999999998
+The Pacifier,2005.0,2000s,Action,"Vin Diesel, Lauren Graham, Faith Ford",Adam Shankman,95.0,56.0,Mid-Budget,58.0,69.5,113.00688,57.006879999999995,1.0179799999999999,101.79799999999999
+Hairspray,2007.0,2000s,Family,"John Travolta, Michelle Pfeiffer, Christopher Walken",Adam Shankman,117.0,50.0,Mid-Budget,65.0,71.6,90.450008,40.450008,0.80900016,80.900016
+Bedtime Stories,2008.0,2000s,Fantasy,"Adam Sandler, Keri Russell, Guy Pearce",Adam Shankman,99.0,80.0,Mid-Budget,59.0,58.2,212.874442,132.874442,1.660930525,166.0930525
+Rock of Ages,2012.0,2010s,Comedy,"Julianne Hough, Diego Boneta, Tom Cruise",Adam Shankman,123.0,75.0,Mid-Budget,60.0,65.3,59.418613,-15.581387,-0.20775182666666667,-20.775182666666666
+The Book of Eli,2010.0,2010s,Action,"Denzel Washington, Gary Oldman, Mila Kunis",Albert Hughes,118.0,80.0,Mid-Budget,66.0,65.2,157.107755,77.107755,0.9638469375,96.38469375
+Babel,2006.0,2000s,Drama,"Brad Pitt, Cate Blanchett, Gael García Bernal",Alejandro González Iñárritu,143.0,25.0,Mid-Budget,69.0,68.2,135.330182,110.33018200000001,4.41320728,441.320728
+Birdman,2014.0,2010s,Drama,"Michael Keaton, Emma Stone, Zach Galifianakis",Alejandro González Iñárritu,119.0,18.0,Low-Budget,74.0,77.5,103.215094,85.215094,4.734171888888889,473.41718888888886
+The Revenant,2015.0,2010s,Western,"Leonardo DiCaprio, Tom Hardy, Will Poulter",Alejandro González Iñárritu,156.0,135.0,Blockbuster,73.0,63.5,532.950503,397.950503,2.947781503703704,294.7781503703704
+"I, Robot",2004.0,2000s,Action,"Will Smith, Bridget Moynahan, Alan Tudyk",Alex Proyas,115.0,120.0,Blockbuster,67.0,58.7,347.234916,227.234916,1.8936243,189.36243
+Knowing,2009.0,2000s,Action,"Nicolas Cage, Rose Byrne, Chandler Canterbury",Alex Proyas,121.0,50.0,Mid-Budget,59.0,57.6,155.446362,105.446362,2.10892724,210.892724
+Gods of Egypt,2016.0,2010s,Fantasy,"Brenton Thwaites, Nikolaj Coster-Waldau, Gerard Butler",Alex Proyas,127.0,140.0,Blockbuster,53.0,48.9,150.680864,10.680864000000014,0.07629188571428581,7.629188571428582
+The Descendants,2011.0,2010s,Comedy,"George Clooney, Shailene Woodley, Amara Miller",Alexander Payne,115.0,20.0,Low-Budget,67.0,70.9,177.243185,157.243185,7.86215925,786.2159250000001
+Nebraska,2013.0,2010s,Drama,"Bruce Dern, Will Forte, Bob Odenkirk",Alexander Payne,115.0,12.0,Low-Budget,74.0,70.6,17.654912,5.6549119999999995,0.47124266666666664,47.124266666666664
+Piranha 3D,2010.0,2010s,Comedy,"Elisabeth Shue, Adam Scott, Jerry O'Connell",Alexandre Aja,88.0,24.0,Low-Budget,53.0,46.5,83.188165,59.188165,2.4661735416666666,246.61735416666664
+Children of Men,2006.0,2000s,Drama,"Clive Owen, Michael Caine, Julianne Moore",Alfonso Cuarón,109.0,76.0,Mid-Budget,74.0,84.8,69.959751,-6.040249000000003,-0.07947696052631582,-7.947696052631582
+Gravity,2013.0,2010s,Science Fiction,"Sandra Bullock, George Clooney, Ed Harris",Alfonso Cuarón,91.0,105.0,Blockbuster,73.0,73.6,716.392705,611.392705,5.822787666666667,582.2787666666667
+"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",2005.0,2000s,Adventure,"William Moseley, Anna Popplewell, Skandar Keynes",Andrew Adamson,143.0,180.0,Blockbuster,67.0,69.4,748.806957,568.806957,3.16003865,316.003865
+The Chronicles of Narnia: Prince Caspian,2008.0,2000s,Adventure,"Ben Barnes, William Moseley, Anna Popplewell",Andrew Adamson,150.0,225.0,Blockbuster,63.0,56.5,419.651413,194.651413,0.8651173911111111,86.51173911111111
+Collateral Damage,2002.0,2000s,Action,"Arnold Schwarzenegger, Francesca Neri, Elias Koteas",Andrew Davis,108.0,85.0,Blockbuster,55.0,53.7,78.382433,-6.617566999999994,-0.07785372941176463,-7.785372941176464
+In Time,2011.0,2010s,Action,"Justin Timberlake, Amanda Seyfried, Cillian Murphy",Andrew Niccol,109.0,40.0,Mid-Budget,67.0,69.7,173.930596,133.930596,3.3482649,334.82649000000004
+The Host,2013.0,2010s,Action,"Saoirse Ronan, Diane Kruger, Jake Abel",Andrew Niccol,125.0,44.0,Mid-Budget,60.0,55.1,63.327201,19.327201000000002,0.43925456818181824,43.92545681818182
+WALL·E,2008.0,2000s,Animation,"Ben Burtt, Elissa Knight, Jeff Garlin",Andrew Stanton,98.0,180.0,Blockbuster,78.0,82.3,521.31186,341.31186,1.8961770000000002,189.6177
+John Carter,2012.0,2010s,Action,"Taylor Kitsch, Lynn Collins, Samantha Morton",Andrew Stanton,132.0,260.0,Blockbuster,61.0,59.4,284.1391,24.139099999999985,0.09284269230769225,9.284269230769224
+Cradle 2 the Grave,2003.0,2000s,Action,"Jet Li, DMX, Kelly Hu",Andrzej Bartkowiak,101.0,25.0,Mid-Budget,58.0,58.2,56.489558,31.489558000000002,1.25958232,125.95823200000001
+Doom,2005.0,2000s,Adventure,"Dwayne Johnson, Karl Urban, Rosamund Pike",Andrzej Bartkowiak,105.0,60.0,Mid-Budget,50.0,48.4,55.987321,-4.0126789999999986,-0.06687798333333331,-6.687798333333331
+Street Fighter: The Legend of Chun-Li,2009.0,2000s,Action,"Kristin Kreuk, Chris Klein, Neal McDonough",Andrzej Bartkowiak,97.0,50.0,Mid-Budget,39.0,52.1,12.764201,-37.235799,-0.74471598,-74.471598
+Race to Witch Mountain,2009.0,2000s,Adventure,"Dwayne Johnson, AnnaSophia Robb, Alexander Ludwig",Andy Fickman,98.0,50.0,Mid-Budget,55.0,56.9,106.303988,56.303988000000004,1.12607976,112.60797600000001
+You Again,2010.0,2010s,Comedy,"Kristen Bell, Sigourney Weaver, Betty White",Andy Fickman,105.0,20.0,Low-Budget,60.0,55.7,32.005248,12.005248000000002,0.6002624000000001,60.02624000000001
+Parental Guidance,2012.0,2010s,Comedy,"Billy Crystal, Bette Midler, Marisa Tomei",Andy Fickman,104.0,25.0,Low-Budget,57.0,63.9,119.772232,94.772232,3.79088928,379.088928
+Paul Blart: Mall Cop 2,2015.0,2010s,Action,"Kevin James, Raini Rodriguez, Eduardo Verástegui",Andy Fickman,94.0,38.0,Mid-Budget,50.0,44.7,107.597242,69.597242,1.8315063684210524,183.15063684210523
+Hitch,2005.0,2000s,Comedy,"Will Smith, Eva Mendes, Kevin James",Andy Tennant,118.0,70.0,Mid-Budget,64.0,67.3,368.10042,298.10042,4.258577428571428,425.8577428571428
+Fool's Gold,2008.0,2000s,Romance,"Matthew McConaughey, Kate Hudson, Donald Sutherland",Andy Tennant,112.0,70.0,Mid-Budget,54.0,44.2,111.231041,41.231041000000005,0.5890148714285715,58.90148714285714
+The Bounty Hunter,2010.0,2010s,Action,"Gerard Butler, Jennifer Aniston, Gio Perez",Andy Tennant,110.0,40.0,Mid-Budget,55.0,49.0,136.0,96.0,2.4,240.0
+"Crouching Tiger, Hidden Dragon",2000.0,2000s,Adventure,"Chow Yun-fat, Michelle Yeoh, Zhang Ziyi",Ang Lee,120.0,17.0,Low-Budget,72.0,75.2,213.525736,196.525736,11.560337411764706,1156.0337411764706
+Hulk,2003.0,2000s,Drama,"Eric Bana, Jennifer Connelly, Sam Elliott",Ang Lee,138.0,137.0,Blockbuster,53.0,59.4,245.36048,108.36048,0.7909524087591241,79.09524087591241
+Brokeback Mountain,2005.0,2000s,Drama,"Heath Ledger, Jake Gyllenhaal, Randy Quaid",Ang Lee,134.0,14.0,Low-Budget,75.0,78.0,178.043761,164.043761,11.717411499999999,1171.7411499999998
+Life of Pi,2012.0,2010s,Adventure,"Suraj Sharma, Irrfan Khan, Ayush Tandon",Ang Lee,127.0,120.0,Blockbuster,72.0,73.3,609.016565,489.016565,4.0751380416666665,407.51380416666666
+The Proposal,2009.0,2000s,Comedy,"Sandra Bullock, Ryan Reynolds, Mary Steenburgen",Anne Fletcher,108.0,40.0,Mid-Budget,67.0,67.2,317.375031,277.375031,6.9343757749999995,693.4375775
+The Guilt Trip,2012.0,2010s,Comedy,"Seth Rogen, Barbra Streisand, Yvonne Strahovski",Anne Fletcher,95.0,40.0,Mid-Budget,54.0,47.1,41.863726,1.8637259999999998,0.04659314999999999,4.659314999999999
+Hot Pursuit,2015.0,2010s,Action,"Reese Witherspoon, Sofía Vergara, Michael Mosley",Anne Fletcher,87.0,35.0,Mid-Budget,54.0,51.7,51.680201,16.680200999999997,0.4765771714285713,47.65771714285713
+Cold Mountain,2003.0,2000s,Drama,"Jude Law, Nicole Kidman, Renée Zellweger",Anthony Minghella,154.0,79.0,Mid-Budget,67.0,66.2,173.013509,94.013509,1.190044417721519,119.0044417721519
+Captain America: Civil War,2016.0,2010s,Adventure,"Chris Evans, Robert Downey Jr., Scarlett Johansson",Anthony Russo,147.0,250.0,Blockbuster,71.0,79.3,1153.304495,903.3044950000001,3.6132179800000004,361.32179800000006
+Tears of the Sun,2003.0,2000s,Action,"Bruce Willis, Monica Bellucci, Cole Hauser",Antoine Fuqua,121.0,70.0,Mid-Budget,64.0,68.1,85.632458,15.632458,0.22332082857142857,22.332082857142858
+Shooter,2007.0,2000s,Action,"Mark Wahlberg, Michael Peña, Danny Glover",Antoine Fuqua,124.0,61.0,Mid-Budget,69.0,60.4,95.696996,34.696996,0.5688032131147541,56.88032131147541
+Brooklyn's Finest,2009.0,2000s,Crime,"Richard Gere, Don Cheadle, Ethan Hawke",Antoine Fuqua,133.0,17.0,Low-Budget,62.0,65.9,29.536299,12.536299,0.7374293529411764,73.74293529411764
+Olympus Has Fallen,2013.0,2010s,Action,"Gerard Butler, Aaron Eckhart, Angela Bassett",Antoine Fuqua,120.0,70.0,Mid-Budget,62.0,61.7,161.02564,91.02564000000001,1.300366285714286,130.0366285714286
+The Equalizer,2014.0,2010s,Thriller,"Denzel Washington, Marton Csokas, Chloë Grace Moretz",Antoine Fuqua,132.0,55.0,Mid-Budget,71.0,68.9,192.330738,137.330738,2.496922509090909,249.69225090909092
+Southpaw,2015.0,2010s,Action,"Jake Gyllenhaal, Rachel McAdams, Forest Whitaker",Antoine Fuqua,123.0,30.0,Mid-Budget,73.0,78.7,91.709827,61.709827000000004,2.0569942333333335,205.69942333333336
+Everest,2015.0,2010s,Adventure,"Jason Clarke, Jake Gyllenhaal, Josh Brolin",Baltasar Kormákur,121.0,55.0,Mid-Budget,67.0,75.2,203.427584,148.427584,2.6986833454545454,269.86833454545456
+Wag the Dog,1997.0,1990s,Comedy,"Dustin Hoffman, Robert De Niro, Anne Heche",Barry Levinson,97.0,15.0,Low-Budget,67.0,74.6,64.256513,49.256513,3.283767533333333,328.37675333333334
+Sphere,1998.0,1990s,Science Fiction,"Dustin Hoffman, Sharon Stone, Samuel L. Jackson",Barry Levinson,134.0,75.0,Blockbuster,58.0,55.0,13.1,-61.9,-0.8253333333333334,-82.53333333333333
+Bandits,2001.0,2000s,Action,"Bruce Willis, Billy Bob Thornton, Cate Blanchett",Barry Levinson,123.0,75.0,Mid-Budget,62.0,62.1,67.631903,-7.368097000000006,-0.09824129333333341,-9.82412933333334
+Man of the Year,2006.0,2000s,Comedy,"Robin Williams, Christopher Walken, Laura Linney",Barry Levinson,115.0,20.0,Low-Budget,58.0,62.0,41.237648,21.237648,1.0618824,106.18824000000001
+What Just Happened,2008.0,2000s,Comedy,"Bruce Willis, Robert De Niro, Sean Penn",Barry Levinson,104.0,25.0,Mid-Budget,52.0,59.9,6.673422,-18.326577999999998,-0.73306312,-73.30631199999999
+Men in Black,1997.0,1990s,Action,"Tommy Lee Jones, Will Smith, Linda Fiorentino",Barry Sonnenfeld,98.0,90.0,Blockbuster,69.0,68.1,589.390539,499.390539,5.548783766666666,554.8783766666667
+Wild Wild West,1999.0,1990s,Action,"Will Smith, Kevin Kline, Kenneth Branagh",Barry Sonnenfeld,106.0,170.0,Blockbuster,51.0,51.9,222.104681,52.104681,0.30649812352941175,30.649812352941176
+Men in Black II,2002.0,2000s,Action,"Tommy Lee Jones, Will Smith, Rip Torn",Barry Sonnenfeld,88.0,140.0,Blockbuster,60.0,55.4,441.818803,301.818803,2.1558485928571427,215.58485928571426
+Big Trouble,2002.0,2000s,Action,"Tim Allen, Rene Russo, Patrick Warburton",Barry Sonnenfeld,85.0,40.0,Mid-Budget,63.0,57.8,8.49389,-31.50611,-0.78765275,-78.765275
+Men in Black 3,2012.0,2010s,Action,"Will Smith, Tommy Lee Jones, Josh Brolin",Barry Sonnenfeld,106.0,225.0,Blockbuster,62.0,68.9,624.026776,399.02677600000004,1.773452337777778,177.3452337777778
+Australia,2008.0,2000s,Drama,"Nicole Kidman, Hugh Jackman, Essie Davis",Baz Luhrmann,165.0,130.0,Blockbuster,63.0,73.1,49.554002,-80.445998,-0.6188153692307693,-61.88153692307693
+The Great Gatsby,2013.0,2010s,Drama,"Leonardo DiCaprio, Tobey Maguire, Carey Mulligan",Baz Luhrmann,143.0,105.0,Blockbuster,73.0,74.6,351.040419,246.04041899999999,2.3432420857142855,234.32420857142856
+Tropic Thunder,2008.0,2000s,Action,"Ben Stiller, Jack Black, Robert Downey Jr.",Ben Stiller,107.0,92.0,Blockbuster,65.0,73.0,188.072649,96.07264900000001,1.0442679239130437,104.42679239130437
+The Secret Life of Walter Mitty,2013.0,2010s,Adventure,"Ben Stiller, Kristen Wiig, Patton Oswalt",Ben Stiller,114.0,90.0,Mid-Budget,70.0,74.2,188.133322,98.13332199999999,1.0903702444444443,109.03702444444443
+Zoolander 2,2016.0,2010s,Comedy,"Ben Stiller, Owen Wilson, Will Ferrell",Ben Stiller,100.0,50.0,Mid-Budget,47.0,45.1,55.969,5.969000000000001,0.11938000000000003,11.938000000000002
+Alvin and the Chipmunks: The Squeakquel,2009.0,2000s,Comedy,"Zachary Levi, David Cross, Jason Lee",Betty Thomas,88.0,75.0,Mid-Budget,54.0,58.2,443.140005,368.140005,4.9085334,490.85333999999995
+The Twilight Saga: Breaking Dawn - Part 2,2012.0,2010s,Adventure,"Kristen Stewart, Robert Pattinson, Taylor Lautner",Bill Condon,115.0,120.0,Blockbuster,61.0,72.2,829.0,709.0,5.908333333333333,590.8333333333334
+The Fifth Estate,2013.0,2010s,Drama,"Benedict Cumberbatch, Daniel Brühl, Anthony Mackie",Bill Condon,128.0,28.0,Low-Budget,57.0,58.8,8.555008,-19.444992,-0.694464,-69.4464
+Max,2015.0,2010s,Adventure,"Thomas Haden Church, Josh Wiggins, Lauren Graham",Boaz Yakin,111.0,20.0,Low-Budget,68.0,79.4,43.967255,23.967255,1.19836275,119.836275
+There's Something About Mary,1998.0,1990s,Romance,"Cameron Diaz, Ben Stiller, Matt Dillon",Bobby Farrelly,119.0,23.0,Mid-Budget,65.0,51.3,369.884651,346.884651,15.081941347826088,1508.194134782609
+"Me, Myself & Irene",2000.0,2000s,Comedy,"Jim Carrey, Renée Zellweger, Anthony Anderson",Bobby Farrelly,116.0,51.0,Mid-Budget,61.0,67.9,149.270999,98.27099899999999,1.9268823333333331,192.6882333333333
+Osmosis Jones,2001.0,2000s,Adventure,"Chris Rock, Laurence Fishburne, David Hyde Pierce",Bobby Farrelly,95.0,75.0,Mid-Budget,59.0,61.5,13.596911,-61.403089,-0.8187078533333334,-81.87078533333334
+Shallow Hal,2001.0,2000s,Comedy,"Gwyneth Paltrow, Jack Black, Jason Alexander",Bobby Farrelly,114.0,40.0,Mid-Budget,57.0,57.2,141.06986,101.06986,2.5267465000000002,252.67465
+Stuck on You,2003.0,2000s,Comedy,"Matt Damon, Greg Kinnear, Eva Mendes",Bobby Farrelly,118.0,55.0,Mid-Budget,51.0,53.6,33.828318,-21.171681999999997,-0.3849396727272727,-38.49396727272727
+Fever Pitch,2005.0,2000s,Comedy,"Drew Barrymore, Jimmy Fallon, Jason Spevack",Bobby Farrelly,103.0,30.0,Mid-Budget,59.0,49.1,50.451307,20.451307,0.6817102333333334,68.17102333333334
+Hall Pass,2011.0,2010s,Comedy,"Owen Wilson, Jason Sudeikis, Jenna Fischer",Bobby Farrelly,105.0,36.0,Mid-Budget,54.0,54.7,83.160734,47.160734000000005,1.310020388888889,131.0020388888889
+The Three Stooges,2012.0,2010s,Comedy,"Sean Hayes, Will Sasso, Chris Diamantopoulos",Bobby Farrelly,92.0,30.0,Mid-Budget,49.0,53.1,54.819301,24.819301000000003,0.8273100333333334,82.73100333333335
+Dumb and Dumber To,2014.0,2010s,Comedy,"Jim Carrey, Jeff Daniels, Rachel Melvin",Bobby Farrelly,110.0,40.0,Mid-Budget,54.0,64.9,169.83701,129.83701,3.24592525,324.592525
+The Call,2013.0,2010s,Crime,"Halle Berry, Abigail Breslin, Morris Chestnut",Brad Anderson,94.0,13.0,Low-Budget,66.0,64.9,68.572378,55.572378,4.274798307692308,427.4798307692308
+Mission: Impossible - Ghost Protocol,2011.0,2010s,Action,"Tom Cruise, Jeremy Renner, Simon Pegg",Brad Bird,133.0,145.0,Blockbuster,68.0,65.1,694.71338,549.71338,3.79112675862069,379.112675862069
+Tomorrowland,2015.0,2010s,Adventure,"Britt Robertson, George Clooney, Raffey Cassidy",Brad Bird,130.0,190.0,Blockbuster,62.0,61.0,209.154322,19.154322000000008,0.10081222105263161,10.081222105263162
+The Infiltrator,2016.0,2010s,Crime,"Bryan Cranston, Diane Kruger, John Leguizamo",Brad Furman,127.0,25.0,Low-Budget,66.0,73.5,15.436808,-9.563192,-0.38252768000000004,-38.252768
+Moonlight Mile,2002.0,2000s,Romance,"Jake Gyllenhaal, Dustin Hoffman, Susan Sarandon",Brad Silberling,117.0,21.0,Low-Budget,65.0,69.0,10.01105,-10.98895,-0.5232833333333333,-52.32833333333333
+Land of the Lost,2009.0,2000s,Adventure,"Will Ferrell, Anna Friel, Danny McBride",Brad Silberling,102.0,100.0,Blockbuster,53.0,51.8,68.688831,-31.311169000000007,-0.31311169000000005,-31.311169000000007
+The Last Witch Hunter,2015.0,2010s,Fantasy,"Vin Diesel, Rose Leslie, Elijah Wood",Breck Eisner,106.0,90.0,Mid-Budget,57.0,62.1,146.93691,56.93691000000001,0.6326323333333335,63.263233333333346
+After the Sunset,2004.0,2000s,Action,"Pierce Brosnan, Salma Hayek, Woody Harrelson",Brett Ratner,97.0,60.0,Mid-Budget,60.0,62.6,61.347797,1.347797,0.02246328333333333,2.246328333333333
+X-Men: The Last Stand,2006.0,2000s,Adventure,"Hugh Jackman, Halle Berry, Ian McKellen",Brett Ratner,104.0,210.0,Blockbuster,63.0,70.8,459.359555,249.359555,1.1874264523809523,118.74264523809524
+Rush Hour 3,2007.0,2000s,Action,"Chris Tucker, Jackie Chan, Hiroyuki Sanada",Brett Ratner,91.0,140.0,Blockbuster,61.0,58.8,258.022233,118.02223300000003,0.8430159500000002,84.30159500000002
+Tower Heist,2011.0,2010s,Action,"Ben Stiller, Eddie Murphy, Casey Affleck",Brett Ratner,104.0,75.0,Mid-Budget,58.0,58.0,152.930623,77.930623,1.0390749733333333,103.90749733333334
+Hercules,2014.0,2010s,Action,"Dwayne Johnson, Ian McShane, John Hurt",Brett Ratner,99.0,100.0,Mid-Budget,56.0,55.6,243.4,143.4,1.4340000000000002,143.4
+Snake Eyes,1998.0,1990s,Crime,"Nicolas Cage, Gary Sinise, John Heard",Brian De Palma,98.0,73.0,Blockbuster,58.0,51.2,103.891409,30.891408999999996,0.4231699863013698,42.31699863013698
+Mission to Mars,2000.0,2000s,Science Fiction,"Gary Sinise, Tim Robbins, Don Cheadle",Brian De Palma,114.0,90.0,Blockbuster,57.0,60.8,60.874615,-29.125385,-0.3236153888888889,-32.361538888888894
+Femme Fatale,2002.0,2000s,Thriller,"Rebecca Romijn, Antonio Banderas, Peter Coyote",Brian De Palma,114.0,35.0,Mid-Budget,62.0,65.6,16.83891,-18.16109,-0.5188882857142858,-51.88882857142858
+The Black Dahlia,2006.0,2000s,Drama,"Josh Hartnett, Scarlett Johansson, Aaron Eckhart",Brian De Palma,121.0,50.0,Mid-Budget,57.0,59.0,49.111202,-0.8887980000000013,-0.017775960000000025,-1.7775960000000024
+The Order,2003.0,2000s,Drama,"Heath Ledger, Shannyn Sossamon, Benno Fürmann",Brian Helgeland,102.0,35.0,Mid-Budget,48.0,48.6,11.560806,-23.439194,-0.6696912571428572,-66.96912571428571
+42,2013.0,2010s,Drama,"Chadwick Boseman, T.R. Knight, Harrison Ford",Brian Helgeland,128.0,40.0,Mid-Budget,68.0,61.5,95.020213,55.020213,1.375505325,137.5505325
+Legend,2015.0,2010s,Crime,"Tom Hardy, Emily Browning, Christopher Eccleston",Brian Helgeland,131.0,25.0,Low-Budget,67.0,66.5,42.972994,17.972994,0.71891976,71.891976
+The Flintstones in Viva Rock Vegas,2000.0,2000s,Science Fiction,"Mark Addy, Stephen Baldwin, Kristen Johnston",Brian Levant,90.0,83.0,Mid-Budget,44.0,43.9,59.468275,-23.531725,-0.2835147590361446,-28.35147590361446
+Are We There Yet?,2005.0,2000s,Adventure,"Ice Cube, Nia Long, Aleisha Allen",Brian Levant,95.0,32.0,Mid-Budget,52.0,49.2,97.918663,65.918663,2.05995821875,205.995821875
+The Spy Next Door,2010.0,2010s,Action,"Amber Valletta, Lucas Till, Jackie Chan",Brian Levant,94.0,28.0,Low-Budget,55.0,56.0,45.236543,17.236542999999998,0.6155908214285714,61.559082142857136
+The Shaggy Dog,2006.0,2000s,Comedy,"Tim Allen, Kristin Davis, Danny Glover",Brian Robbins,98.0,50.0,Mid-Budget,45.0,49.4,61.112916,11.112915999999998,0.22225831999999998,22.225831999999997
+Meet Dave,2008.0,2000s,Comedy,"Eddie Murphy, Elizabeth Banks, Gabrielle Union",Brian Robbins,90.0,60.0,Mid-Budget,50.0,63.3,50.650079,-9.349921000000002,-0.1558320166666667,-15.583201666666671
+A Thousand Words,2012.0,2010s,Drama,"Eddie Murphy, Allison Janney, Cliff Curtis",Brian Robbins,91.0,40.0,Mid-Budget,60.0,63.0,22.044277,-17.955723,-0.448893075,-44.8893075
+Crank: High Voltage,2009.0,2000s,Action,"Jason Statham, Amy Smart, Dwight Yoakam",Brian Taylor,96.0,20.0,Low-Budget,59.0,62.5,34.560577,14.560577000000002,0.7280288500000001,72.802885
+Ghost Rider: Spirit of Vengeance,2011.0,2010s,Action,"Nicolas Cage, Ciarán Hinds, Violante Placido",Brian Taylor,95.0,57.0,Mid-Budget,47.0,48.6,149.217355,92.217355,1.6178483333333333,161.78483333333332
+X2,2003.0,2000s,Adventure,"Patrick Stewart, Hugh Jackman, Ian McKellen",Bryan Singer,133.0,110.0,Blockbuster,68.0,58.5,407.711549,297.711549,2.706468627272727,270.6468627272727
+Superman Returns,2006.0,2000s,Adventure,"Brandon Routh, Kevin Spacey, Kate Bosworth",Bryan Singer,154.0,270.0,Blockbuster,54.0,55.8,391.081192,121.08119199999999,0.4484488592592592,44.84488592592592
+Valkyrie,2008.0,2000s,Drama,"Tom Cruise, Carice van Houten, Kenneth Branagh",Bryan Singer,121.0,75.0,Mid-Budget,67.0,69.4,200.276,125.27600000000001,1.6703466666666669,167.03466666666668
+Jack the Giant Slayer,2013.0,2010s,Action,"Nicholas Hoult, Eleanor Tomlinson, Ewan McGregor",Bryan Singer,114.0,195.0,Blockbuster,55.0,71.8,197.687603,2.6876029999999957,0.013782579487179465,1.3782579487179465
+X-Men: Days of Future Past,2014.0,2010s,Action,"Hugh Jackman, James McAvoy, Michael Fassbender",Bryan Singer,131.0,250.0,Blockbuster,75.0,75.8,747.862775,497.86277500000006,1.9914511000000001,199.14511000000002
+X-Men: Apocalypse,2016.0,2010s,Science Fiction,"James McAvoy, Michael Fassbender, Jennifer Lawrence",Bryan Singer,144.0,178.0,Blockbuster,64.0,67.8,543.934787,365.93478700000003,2.0558134101123597,205.58134101123596
+Charlie St. Cloud,2010.0,2010s,Drama,"Zac Efron, Amanda Crew, Charlie Tahan",Burr Steers,99.0,44.0,Mid-Budget,68.0,69.8,48.190704,4.190703999999997,0.09524327272727265,9.524327272727264
+Pride and Prejudice and Zombies,2016.0,2010s,Romance,"Lily James, Sam Riley, Jack Huston",Burr Steers,108.0,28.0,Low-Budget,55.0,50.0,16.374328,-11.625672000000002,-0.4152025714285715,-41.52025714285715
+Vanilla Sky,2001.0,2000s,Drama,"Tom Cruise, Penélope Cruz, Cameron Diaz",Cameron Crowe,136.0,68.0,Mid-Budget,65.0,73.9,203.388341,135.388341,1.9910050147058822,199.10050147058823
+Elizabethtown,2005.0,2000s,Comedy,"Orlando Bloom, Kirsten Dunst, Susan Sarandon",Cameron Crowe,123.0,57.0,Mid-Budget,61.0,67.5,52.034889,-4.965111,-0.0871072105263158,-8.71072105263158
+We Bought a Zoo,2011.0,2010s,Drama,"Matt Damon, Scarlett Johansson, Thomas Haden Church",Cameron Crowe,124.0,50.0,Mid-Budget,65.0,71.7,120.081841,70.081841,1.40163682,140.163682
+Aloha,2015.0,2010s,Drama,"Bradley Cooper, Emma Stone, Rachel McAdams",Cameron Crowe,105.0,37.0,Mid-Budget,52.0,48.5,26.25002,-10.74998,-0.29054,-29.054000000000002
+Rio,2011.0,2010s,Animation,"Jesse Eisenberg, Anne Hathaway, Leslie Mann",Carlos Saldanha,96.0,90.0,Mid-Budget,65.0,75.4,484.63576,394.63576,4.384841777777778,438.4841777777778
+Rio 2,2014.0,2010s,Animation,"Jesse Eisenberg, Anne Hathaway, Leslie Mann",Carlos Saldanha,102.0,103.0,Blockbuster,63.0,56.6,500.188435,397.188435,3.8561983980582526,385.6198398058253
+Twilight,2008.0,2000s,Adventure,"Kristen Stewart, Robert Pattinson, Billy Burke",Catherine Hardwicke,122.0,37.0,Mid-Budget,58.0,63.5,392.616625,355.616625,9.611260135135135,961.1260135135135
+Red Riding Hood,2011.0,2010s,Fantasy,"Amanda Seyfried, Gary Oldman, Billy Burke",Catherine Hardwicke,100.0,42.0,Mid-Budget,56.0,71.1,89.162162,47.162161999999995,1.122908619047619,112.2908619047619
+Dolphin Tale 2,2014.0,2010s,Family,"Morgan Freeman, Ashley Judd, Nathan Gamble",Charles Martin Smith,107.0,36.0,Mid-Budget,67.0,63.1,52.424533,16.424532999999997,0.4562370277777777,45.62370277777777
+Mrs. Doubtfire,1993.0,1990s,Comedy,"Robin Williams, Sally Field, Pierce Brosnan",Chris Columbus,125.0,25.0,Mid-Budget,70.0,68.6,441.286195,416.286195,16.6514478,1665.14478
+Bicentennial Man,1999.0,1990s,Comedy,"Robin Williams, Sam Neill, Embeth Davidtz",Chris Columbus,131.0,100.0,Blockbuster,69.0,71.6,93.7,-6.299999999999997,-0.06299999999999997,-6.299999999999997
+Harry Potter and the Philosopher's Stone,2001.0,2000s,Adventure,"Daniel Radcliffe, Rupert Grint, Emma Watson",Chris Columbus,152.0,125.0,Blockbuster,75.0,74.0,976.47555,851.47555,6.8118044,681.18044
+Harry Potter and the Chamber of Secrets,2002.0,2000s,Adventure,"Daniel Radcliffe, Rupert Grint, Emma Watson",Chris Columbus,161.0,100.0,Blockbuster,74.0,66.7,876.688482,776.688482,7.7668848200000005,776.688482
+Rent,2005.0,2000s,Drama,"Anthony Rapp, Adam Pascal, Rosario Dawson",Chris Columbus,135.0,40.0,Mid-Budget,67.0,69.4,31.67062,-8.32938,-0.20823450000000002,-20.82345
+Percy Jackson & the Olympians: The Lightning Thief,2010.0,2010s,Adventure,"Logan Lerman, Brandon T. Jackson, Alexandra Daddario",Chris Columbus,118.0,95.0,Mid-Budget,60.0,55.6,226.497209,131.497209,1.3841811473684211,138.4181147368421
+Pixels,2015.0,2010s,Action,"Adam Sandler, Michelle Monaghan, Peter Dinklage",Chris Columbus,105.0,88.0,Mid-Budget,56.0,60.8,243.637091,155.637091,1.768603306818182,176.8603306818182
+The Croods,2013.0,2010s,Adventure,"Nicolas Cage, Emma Stone, Ryan Reynolds",Chris Sanders,98.0,135.0,Blockbuster,68.0,64.5,585.178928,450.17892800000004,3.334658725925926,333.46587259259263
+The Golden Compass,2007.0,2000s,Adventure,"Dakota Blue Richards, Nicole Kidman, Daniel Craig",Chris Weitz,113.0,180.0,Blockbuster,58.0,69.3,372.234864,192.23486400000002,1.0679714666666666,106.79714666666666
+The Twilight Saga: New Moon,2009.0,2000s,Adventure,"Kristen Stewart, Robert Pattinson, Taylor Lautner",Chris Weitz,130.0,50.0,Mid-Budget,56.0,53.3,709.827462,659.827462,13.19654924,1319.654924
+A Better Life,2011.0,2010s,Drama,"Demián Bichir, José Julián, Chelsea Rendon",Chris Weitz,98.0,10.0,Low-Budget,70.0,70.1,1.759252,-8.240748,-0.8240748,-82.40747999999999
+Mission: Impossible - Rogue Nation,2015.0,2010s,Action,"Tom Cruise, Rebecca Ferguson, Simon Pegg",Christopher McQuarrie,131.0,150.0,Blockbuster,71.0,77.9,682.330139,532.330139,3.5488675933333336,354.8867593333334
+Batman Begins,2005.0,2000s,Action,"Christian Bale, Michael Caine, Liam Neeson",Christopher Nolan,140.0,150.0,Blockbuster,75.0,69.6,374.218673,224.21867300000002,1.4947911533333336,149.47911533333337
+The Prestige,2006.0,2000s,Drama,"Hugh Jackman, Christian Bale, Michael Caine",Christopher Nolan,130.0,40.0,Mid-Budget,80.0,83.4,109.676311,69.676311,1.741907775,174.1907775
+The Dark Knight,2008.0,2000s,Drama,"Christian Bale, Heath Ledger, Aaron Eckhart",Christopher Nolan,152.0,185.0,Blockbuster,82.0,91.8,1004.558444,819.558444,4.430045643243243,443.00456432432435
+Inception,2010.0,2010s,Action,"Leonardo DiCaprio, Joseph Gordon-Levitt, Ellen Page",Christopher Nolan,148.0,160.0,Blockbuster,81.0,73.4,825.532764,665.532764,4.159579775,415.9579775
+The Dark Knight Rises,2012.0,2010s,Action,"Christian Bale, Michael Caine, Gary Oldman",Christopher Nolan,165.0,250.0,Blockbuster,76.0,79.1,1084.939099,834.9390989999999,3.339756396,333.97563959999997
+Interstellar,2014.0,2010s,Adventure,"Matthew McConaughey, Jessica Chastain, Anne Hathaway",Christopher Nolan,169.0,165.0,Blockbuster,81.0,84.6,675.120017,510.12001699999996,3.0916364666666665,309.16364666666664
+The Scorpion King,2002.0,2000s,Action,"Dwayne Johnson, Kelly Hu, Michael Clarke Duncan",Chuck Russell,92.0,60.0,Mid-Budget,53.0,59.7,165.33318,105.33318,1.755553,175.5553
+Absolute Power,1997.0,1990s,Crime,"Clint Eastwood, Gene Hackman, Ed Harris",Clint Eastwood,121.0,50.0,Mid-Budget,64.0,58.6,50.06831,0.06830999999999676,0.0013661999999999353,0.13661999999999352
+Midnight in the Garden of Good and Evil,1997.0,1990s,Crime,"John Cusack, Kevin Spacey, Jude Law",Clint Eastwood,155.0,35.0,Mid-Budget,63.0,57.1,25.105255,-9.894745,-0.282707,-28.270699999999998
+Space Cowboys,2000.0,2000s,Action,"Clint Eastwood, Tommy Lee Jones, Donald Sutherland",Clint Eastwood,130.0,65.0,Mid-Budget,63.0,68.1,128.884132,63.884131999999994,0.9828328,98.28327999999999
+Blood Work,2002.0,2000s,Crime,"Clint Eastwood, Jeff Daniels, Anjelica Huston",Clint Eastwood,110.0,50.0,Mid-Budget,61.0,64.8,26.199517,-23.800483,-0.47600966,-47.600966
+Mystic River,2003.0,2000s,Thriller,"Sean Penn, Tim Robbins, Kevin Bacon",Clint Eastwood,138.0,25.0,Mid-Budget,76.0,79.5,156.82202,131.82202,5.2728808,527.28808
+Million Dollar Baby,2004.0,2000s,Drama,"Clint Eastwood, Hilary Swank, Morgan Freeman",Clint Eastwood,132.0,30.0,Mid-Budget,77.0,81.1,216.763646,186.763646,6.2254548666666665,622.5454866666666
+Flags of Our Fathers,2006.0,2000s,War,"Ryan Phillippe, Adam Beach, Jesse Bradford",Clint Eastwood,132.0,90.0,Blockbuster,67.0,64.9,65.900249,-24.099750999999998,-0.26777501111111107,-26.777501111111107
+Letters from Iwo Jima,2006.0,2000s,Action,"Ken Watanabe, Kazunari Ninomiya, Tsuyoshi Ihara",Clint Eastwood,141.0,19.0,Low-Budget,72.0,75.4,68.673228,49.673227999999995,2.614380421052631,261.4380421052631
+Changeling,2008.0,2000s,Crime,"Angelina Jolie, Jeffrey Donovan, John Malkovich",Clint Eastwood,141.0,55.0,Mid-Budget,73.0,76.8,113.020255,58.020255000000006,1.0549137272727274,105.49137272727273
+Gran Torino,2008.0,2000s,Drama,"Clint Eastwood, Christopher Carley, Bee Vang",Clint Eastwood,116.0,33.0,Mid-Budget,78.0,75.7,269.958228,236.95822800000002,7.180552363636364,718.0552363636364
+Invictus,2009.0,2000s,Drama,"Morgan Freeman, Matt Damon, Tony Kgoroge",Clint Eastwood,134.0,60.0,Mid-Budget,70.0,83.2,122.233971,62.233971,1.0372328499999999,103.72328499999999
+Hereafter,2010.0,2010s,Drama,"Matt Damon, Bryce Dallas Howard, George McLaren",Clint Eastwood,129.0,50.0,Mid-Budget,58.0,62.8,105.197635,55.197635000000005,1.1039527,110.39527
+J. Edgar,2011.0,2010s,Drama,"Leonardo DiCaprio, Josh Hamilton, Geoff Pierson",Clint Eastwood,137.0,35.0,Mid-Budget,60.0,54.9,84.60603,49.606030000000004,1.4173151428571429,141.7315142857143
+American Sniper,2014.0,2010s,War,"Bradley Cooper, Sienna Miller, Kyle Gallner",Clint Eastwood,133.0,58.8,Mid-Budget,74.0,79.9,542.307423,483.50742299999996,8.222915357142856,822.2915357142856
+Jersey Boys,2014.0,2010s,Music,"Christopher Walken, Vincent Piazza, Freya Tingley",Clint Eastwood,134.0,40.0,Mid-Budget,68.0,64.2,67.347013,27.347013000000004,0.6836753250000001,68.36753250000001
+Million Dollar Arm,2014.0,2010s,Drama,"Jon Hamm, Bill Paxton, Lake Bell",Craig Gillespie,124.0,25.0,Low-Budget,66.0,72.7,38.307627,13.307626999999997,0.5323050799999999,53.230507999999986
+The Finest Hours,2016.0,2010s,Action,"Chris Pine, Casey Affleck, Ben Foster",Craig Gillespie,114.0,80.0,Mid-Budget,63.0,72.0,52.09909,-27.900910000000003,-0.34876137500000004,-34.876137500000006
+I Am Number Four,2011.0,2010s,Action,"Alex Pettyfer, Timothy Olyphant, Teresa Palmer",D.J. Caruso,109.0,50.0,Mid-Budget,59.0,56.1,144.49283,94.49283,1.8898565999999999,188.98566
+28 Days Later,2002.0,2000s,Horror,"Cillian Murphy, Naomie Harris, Noah Huntley",Danny Boyle,113.0,5.0,Low-Budget,71.0,78.8,82.719885,77.719885,15.543977000000002,1554.3977000000002
+Sunshine,2007.0,2000s,Science Fiction,"Cillian Murphy, Rose Byrne, Chris Evans",Danny Boyle,107.0,50.0,Mid-Budget,70.0,74.5,32.017803,-17.982197,-0.35964394,-35.964394
+Slumdog Millionaire,2008.0,2000s,Drama,"Dev Patel, Freida Pinto, Anil Kapoor",Danny Boyle,120.0,15.0,Low-Budget,76.0,82.9,377.910544,362.910544,24.194036266666668,2419.4036266666667
+127 Hours,2010.0,2010s,Adventure,"James Franco, Kate Mara, Amber Tamblyn",Danny Boyle,94.0,18.0,Low-Budget,70.0,83.4,35.69292,17.69292,0.98294,98.294
+Trance,2013.0,2010s,Thriller,"James McAvoy, Vincent Cassel, Rosario Dawson",Danny Boyle,101.0,20.0,Low-Budget,65.0,65.5,24.261569,4.2615690000000015,0.21307845000000009,21.307845000000007
+Steve Jobs,2015.0,2010s,Drama,"Michael Fassbender, Kate Winslet, Seth Rogen",Danny Boyle,122.0,30.0,Mid-Budget,68.0,65.5,34.441873,4.441873000000001,0.14806243333333338,14.806243333333338
+The Wrestler,2008.0,2000s,Drama,"Mickey Rourke, Marisa Tomei, Evan Rachel Wood",Darren Aronofsky,109.0,6.0,Low-Budget,73.0,69.7,44.703995,38.703995,6.450665833333333,645.0665833333333
+Black Swan,2010.0,2010s,Drama,"Natalie Portman, Mila Kunis, Vincent Cassel",Darren Aronofsky,108.0,13.0,Low-Budget,73.0,70.1,327.803731,314.803731,24.21567161538462,2421.5671615384617
+Noah,2014.0,2010s,Drama,"Russell Crowe, Jennifer Connelly, Emma Watson",Darren Aronofsky,139.0,125.0,Blockbuster,56.0,57.5,362.637473,237.637473,1.901099784,190.1099784
+Saw IV,2007.0,2000s,Horror,"Tobin Bell, Scott Patterson, Costas Mandylor",Darren Lynn Bousman,93.0,10.0,Low-Budget,59.0,63.0,139.352633,129.352633,12.935263299999999,1293.52633
+End of Watch,2012.0,2010s,Crime,"Jake Gyllenhaal, Michael Peña, Natalie Martinez",David Ayer,109.0,7.0,Low-Budget,72.0,75.7,48.126384,41.126384,5.875197714285714,587.5197714285714
+Fury,2014.0,2010s,War,"Brad Pitt, Shia LaBeouf, Logan Lerman",David Ayer,135.0,68.0,Mid-Budget,74.0,81.0,211.817906,143.817906,2.114969205882353,211.49692058823527
+Sabotage,2014.0,2010s,Action,"Arnold Schwarzenegger, Sam Worthington, Mireille Enos",David Ayer,110.0,35.0,Mid-Budget,55.0,57.1,17.508518,-17.491482,-0.4997566285714286,-49.97566285714286
+Suicide Squad,2016.0,2010s,Action,"Will Smith, Margot Robbie, Joel Kinnaman",David Ayer,123.0,175.0,Blockbuster,59.0,69.7,745.0,570.0,3.257142857142857,325.7142857142857
+Diary of a Wimpy Kid: Rodrick Rules,2011.0,2010s,Family,"Zachary Gordon, Devon Bostick, Rachael Harris",David Bowers,99.0,21.0,Low-Budget,63.0,63.4,72.417394,51.417394,2.448447333333333,244.84473333333332
+Diary of a Wimpy Kid: Dog Days,2012.0,2010s,Comedy,"Zachary Gordon, Robert Capron, Devon Bostick",David Bowers,94.0,22.0,Low-Budget,60.0,78.3,77.112176,55.112176000000005,2.5050989090909095,250.50989090909096
+Eastern Promises,2007.0,2000s,Thriller,"Naomi Watts, Viggo Mortensen, Vincent Cassel",David Cronenberg,100.0,51.5,Mid-Budget,72.0,77.8,55.112356,3.6123559999999983,0.07014283495145628,7.014283495145627
+A Dangerous Method,2011.0,2010s,Drama,"Keira Knightley, Viggo Mortensen, Michael Fassbender",David Cronenberg,99.0,15.0,Low-Budget,62.0,58.9,27.462041,12.462041,0.8308027333333333,83.08027333333334
+The Judge,2014.0,2010s,Drama,"Robert Duvall, Robert Downey Jr., Vera Farmiga",David Dobkin,141.0,50.0,Mid-Budget,72.0,67.6,83.719388,33.719387999999995,0.6743877599999999,67.43877599999999
+The Game,1997.0,1990s,Drama,"Michael Douglas, Sean Penn, Deborah Kara Unger",David Fincher,129.0,50.0,Mid-Budget,75.0,79.9,109.423648,59.423648,1.18847296,118.84729599999999
+Fight Club,1999.0,1990s,Drama,"Edward Norton, Brad Pitt, Meat Loaf",David Fincher,139.0,63.0,Mid-Budget,83.0,83.7,100.853753,37.853753,0.6008532222222221,60.08532222222222
+Panic Room,2002.0,2000s,Crime,"Jodie Foster, Kristen Stewart, Forest Whitaker",David Fincher,111.0,48.0,Mid-Budget,65.0,71.3,196.397415,148.397415,3.0916128124999998,309.16128125
+Zodiac,2007.0,2000s,Crime,"Jake Gyllenhaal, Robert Downey Jr., Mark Ruffalo",David Fincher,157.0,65.0,Mid-Budget,73.0,77.8,84.785914,19.785914000000005,0.304398676923077,30.439867692307697
+The Curious Case of Benjamin Button,2008.0,2000s,Fantasy,"Cate Blanchett, Brad Pitt, Tilda Swinton",David Fincher,166.0,150.0,Blockbuster,73.0,74.6,333.932083,183.93208299999998,1.2262138866666665,122.62138866666665
+The Social Network,2010.0,2010s,Drama,"Jesse Eisenberg, Andrew Garfield, Justin Timberlake",David Fincher,120.0,40.0,Mid-Budget,71.0,67.9,224.920315,184.920315,4.623007875,462.3007875
+The Girl with the Dragon Tattoo,2011.0,2010s,Thriller,"Daniel Craig, Rooney Mara, Christopher Plummer",David Fincher,158.0,90.0,Mid-Budget,72.0,64.9,232.61743,142.61743,1.5846381111111112,158.4638111111111
+Gone Girl,2014.0,2010s,Mystery,"Ben Affleck, Rosamund Pike, Carrie Coon",David Fincher,145.0,61.0,Mid-Budget,79.0,78.3,369.330363,308.330363,5.054596114754098,505.4596114754098
+The Big Year,2011.0,2010s,Comedy,"Owen Wilson, Steve Martin, Jack Black",David Frankel,100.0,41.0,Mid-Budget,56.0,63.1,7.448385,-33.551615,-0.8183320731707316,-81.83320731707316
+Hope Springs,2012.0,2010s,Drama,"Meryl Streep, Steve Carell, Tommy Lee Jones",David Frankel,100.0,30.0,Mid-Budget,58.0,61.3,114.281051,84.281051,2.809368366666667,280.9368366666667
+Joe,2014.0,2010s,Drama,"Nicolas Cage, Tye Sheridan, Ronnie Gene Blevins",David Gordon Green,118.0,4.0,Low-Budget,65.0,59.5,2.365467,-1.6345329999999998,-0.40863324999999995,-40.863324999999996
+Our Brand Is Crisis,2015.0,2010s,Comedy,"Sandra Bullock, Anthony Mackie, Billy Bob Thornton",David Gordon Green,108.0,28.0,Low-Budget,58.0,61.0,7.002261,-20.997739,-0.7499192499999999,-74.991925
+Premium Rush,2012.0,2010s,Crime,"Joseph Gordon-Levitt, Michael Shannon, Dania Ramirez",David Koepp,91.0,35.0,Mid-Budget,62.0,66.3,31.083599,-3.9164010000000005,-0.11189717142857145,-11.189717142857145
+Mortdecai,2015.0,2010s,Comedy,"Johnny Depp, Gwyneth Paltrow, Ewan McGregor",David Koepp,106.0,60.0,Mid-Budget,54.0,50.7,30.41856,-29.58144,-0.493024,-49.3024
+The Fighter,2010.0,2010s,Drama,"Mark Wahlberg, Christian Bale, Amy Adams",David O. Russell,116.0,25.0,Low-Budget,72.0,74.9,93.617009,68.617009,2.74468036,274.468036
+Silver Linings Playbook,2012.0,2010s,Drama,"Bradley Cooper, Jennifer Lawrence, Robert De Niro",David O. Russell,122.0,21.0,Low-Budget,69.0,71.3,205.738714,184.738714,8.797081619047619,879.7081619047619
+American Hustle,2013.0,2010s,Drama,"Christian Bale, Bradley Cooper, Amy Adams",David O. Russell,138.0,40.0,Mid-Budget,68.0,63.1,251.171807,211.171807,5.279295175,527.9295175
+Joy,2015.0,2010s,Drama,"Jennifer Lawrence, Bradley Cooper, Robert De Niro",David O. Russell,124.0,60.0,Mid-Budget,64.0,68.1,101.134059,41.13405899999999,0.6855676499999999,68.55676499999998
+Snakes on a Plane,2006.0,2000s,Action,"Samuel L. Jackson, Julianna Margulies, Kenan Thompson",David R. Ellis,105.0,33.0,Mid-Budget,51.0,56.4,62.022014,29.022014,0.8794549696969697,87.94549696969696
+Shark Night,2011.0,2010s,Horror,"Sara Paxton, Chris Carmack, Joel David Moore",David R. Ellis,91.0,28.0,Low-Budget,49.0,57.5,10.126458,-17.873542,-0.6383407857142858,-63.83407857142858
+A Perfect Getaway,2009.0,2000s,Thriller,"Milla Jovovich, Timothy Olyphant, Steve Zahn",David Twohy,98.0,14.0,Low-Budget,62.0,70.3,22.852638,8.852637999999999,0.6323312857142857,63.233128571428566
+Riddick,2013.0,2010s,Science Fiction,"Vin Diesel, Karl Urban, Katee Sackhoff",David Twohy,119.0,38.0,Mid-Budget,62.0,55.7,98.337295,60.337295,1.587823552631579,158.78235526315788
+The Legend of Tarzan,2016.0,2010s,Action,"Alexander Skarsgård, Margot Robbie, Christoph Waltz",David Yates,109.0,180.0,Blockbuster,55.0,51.4,356.743061,176.743061,0.9819058944444445,98.19058944444446
+Fun with Dick and Jane,2005.0,2000s,Comedy,"Jim Carrey, Téa Leoni, Alec Baldwin",Dean Parisot,90.0,100.0,Blockbuster,59.0,64.1,202.026112,102.02611200000001,1.02026112,102.026112
+Sicario,2015.0,2010s,Action,"Emily Blunt, Benicio del Toro, Josh Brolin",Denis Villeneuve,121.0,30.0,Mid-Budget,72.0,77.1,84.025816,54.025816000000006,1.8008605333333336,180.08605333333335
+Saving Silverman,2001.0,2000s,Comedy,"Jason Biggs, Steve Zahn, Jack Black",Dennis Dugan,90.0,22.0,Low-Budget,54.0,59.1,19.351569,-2.6484309999999986,-0.12038322727272721,-12.038322727272721
+You Don't Mess with the Zohan,2008.0,2000s,Comedy,"Adam Sandler, John Turturro, Emmanuelle Chriqui",Dennis Dugan,113.0,90.0,Blockbuster,55.0,80.1,201.596308,111.596308,1.2399589777777777,123.99589777777777
+Grown Ups,2010.0,2010s,Comedy,"Adam Sandler, Salma Hayek, Maria Bello",Dennis Dugan,102.0,80.0,Mid-Budget,60.0,65.4,271.430189,191.43018899999998,2.3928773624999997,239.28773624999997
+Just Go with It,2011.0,2010s,Romance,"Adam Sandler, Jennifer Aniston, Nicole Kidman",Dennis Dugan,117.0,80.0,Mid-Budget,63.0,71.8,214.918407,134.918407,1.6864800875000001,168.64800875
+Jack and Jill,2011.0,2010s,Comedy,"Adam Sandler, Katie Holmes, Al Pacino",Dennis Dugan,91.0,79.0,Mid-Budget,41.0,48.7,149.673788,70.673788,0.8946049113924051,89.4604911392405
+Grown Ups 2,2013.0,2010s,Comedy,"Adam Sandler, Kevin James, Chris Rock",Dennis Dugan,100.0,80.0,Mid-Budget,58.0,63.9,246.984278,166.984278,2.0873034749999997,208.73034749999997
+Whiteout,2009.0,2000s,Action,"Kate Beckinsale, Gabriel Macht, Tom Skerritt",Dominic Sena,101.0,40.0,Mid-Budget,53.0,53.1,12.206028,-27.793972,-0.6948493,-69.48493
+How to Lose a Guy in 10 Days,2003.0,2000s,Comedy,"Kate Hudson, Matthew McConaughey, Kathryn Hahn",Donald Petrie,116.0,50.0,Mid-Budget,63.0,69.6,177.371441,127.371441,2.54742882,254.74288199999998
+Welcome to Mooseport,2004.0,2000s,Comedy,"Ray Romano, Gene Hackman, Marcia Gay Harden",Donald Petrie,110.0,30.0,Mid-Budget,48.0,45.4,14.0,-16.0,-0.5333333333333333,-53.333333333333336
+Just My Luck,2006.0,2000s,Comedy,"Lindsay Lohan, Samaire Armstrong, Chris Pine",Donald Petrie,103.0,28.0,Mid-Budget,58.0,58.6,38.159905,10.159905000000002,0.3628537500000001,36.28537500000001
+My Life in Ruins,2009.0,2000s,Comedy,"Nia Vardalos, Richard Dreyfuss, Alexis Georgoulis",Donald Petrie,95.0,17.0,Low-Budget,56.0,55.1,20.455276,3.4552760000000013,0.20325152941176478,20.325152941176476
+Mr. & Mrs. Smith,2005.0,2000s,Action,"Angelina Jolie, Brad Pitt, Vince Vaughn",Doug Liman,120.0,110.0,Blockbuster,65.0,67.5,478.20752,368.20752,3.3473410909090906,334.73410909090904
+Jumper,2008.0,2000s,Adventure,"Hayden Christensen, Jamie Bell, Samuel L. Jackson",Doug Liman,88.0,85.0,Blockbuster,59.0,74.9,222.231186,137.231186,1.6144845411764708,161.4484541176471
+Fair Game,2010.0,2010s,Drama,"Naomi Watts, Sean Penn, Ty Burrell",Doug Liman,108.0,22.0,Low-Budget,65.0,55.8,24.188922,2.1889220000000016,0.09949645454545462,9.949645454545463
+Edge of Tomorrow,2014.0,2010s,Action,"Tom Cruise, Emily Blunt, Brendan Gleeson",Doug Liman,113.0,178.0,Blockbuster,76.0,82.1,370.541256,192.54125599999998,1.081692449438202,108.1692449438202
+Warcraft,2016.0,2010s,Action,"Paula Patton, Travis Fimmel, Ben Foster",Duncan Jones,123.0,160.0,Blockbuster,63.0,55.3,433.677183,273.677183,1.71048239375,171.048239375
+Scott Pilgrim vs. the World,2010.0,2010s,Action,"Michael Cera, Mary Elizabeth Winstead, Kieran Culkin",Edgar Wright,112.0,60.0,Mid-Budget,72.0,71.2,47.664559,-12.335441000000003,-0.20559068333333338,-20.55906833333334
+The World's End,2013.0,2010s,Comedy,"Simon Pegg, Nick Frost, Martin Freeman",Edgar Wright,109.0,20.0,Low-Budget,67.0,75.5,46.089287,26.089287,1.30446435,130.446435
+The Siege,1998.0,1990s,Drama,"Denzel Washington, Annette Bening, Bruce Willis",Edward Zwick,116.0,70.0,Blockbuster,60.0,62.4,116.672912,46.672912,0.6667558857142857,66.67558857142856
+The Last Samurai,2003.0,2000s,Drama,"Tom Cruise, Ken Watanabe, William Atherton",Edward Zwick,154.0,140.0,Blockbuster,73.0,68.5,456.758981,316.758981,2.26256415,226.25641500000003
+Blood Diamond,2006.0,2000s,Drama,"Leonardo DiCaprio, Djimon Hounsou, Jennifer Connelly",Edward Zwick,143.0,100.0,Blockbuster,73.0,70.7,170.877916,70.877916,0.70877916,70.877916
+Love & Other Drugs,2010.0,2010s,Drama,"Jake Gyllenhaal, Anne Hathaway, Oliver Platt",Edward Zwick,112.0,30.0,Mid-Budget,66.0,72.1,102.820008,72.820008,2.4273336,242.73335999999998
+The Green Inferno,2014.0,2010s,Action,"Lorenza Izzo, Ariel Levy, Sky Ferreira",Eli Roth,100.0,5.0,Low-Budget,50.0,47.6,6.833445,1.8334450000000002,0.36668900000000004,36.66890000000001
+Penguins of Madagascar,2014.0,2010s,Family,"Tom McGrath, Chris Miller, Christopher Knights",Eric Darnell,92.0,132.0,Blockbuster,65.0,68.3,373.552094,241.552094,1.8299401060606062,182.9940106060606
+The Negotiator,1998.0,1990s,Action,"Samuel L. Jackson, Kevin Spacey, David Morse",F. Gary Gray,140.0,50.0,Mid-Budget,68.0,70.3,44.547681,-5.452319000000003,-0.10904638000000005,-10.904638000000006
+The Italian Job,2003.0,2000s,Action,"Mark Wahlberg, Charlize Theron, Edward Norton",F. Gary Gray,110.0,60.0,Mid-Budget,66.0,64.1,176.070171,116.07017099999999,1.9345028499999999,193.45028499999998
+A Man Apart,2003.0,2000s,Action,"Vin Diesel, Larenz Tate, Timothy Olyphant",F. Gary Gray,109.0,36.0,Mid-Budget,58.0,72.9,44.350926,8.350926000000001,0.2319701666666667,23.19701666666667
+Be Cool,2005.0,2000s,Comedy,"John Travolta, Uma Thurman, Vince Vaughn",F. Gary Gray,118.0,53.0,Mid-Budget,54.0,59.8,95.226116,42.226116000000005,0.7967191698113208,79.67191698113209
+Law Abiding Citizen,2009.0,2000s,Drama,"Jamie Foxx, Gerard Butler, Colm Meaney",F. Gary Gray,109.0,53.0,Mid-Budget,72.0,61.8,126.690726,73.690726,1.3903910566037736,139.03910566037737
+Straight Outta Compton,2015.0,2010s,Drama,"O'Shea Jackson Jr., Corey Hawkins, Jason Mitchell",F. Gary Gray,147.0,28.0,Low-Budget,77.0,80.1,201.634991,173.634991,6.201249678571429,620.1249678571429
+Blindness,2008.0,2000s,Drama,"Julianne Moore, Mark Ruffalo, Alice Braga",Fernando Meirelles,121.0,25.0,Mid-Budget,64.0,62.0,19.844979,-5.155021000000001,-0.20620084000000005,-20.620084000000006
+The Rainmaker,1997.0,1990s,Drama,"Matt Damon, Danny DeVito, Jon Voight",Francis Ford Coppola,135.0,40.0,Mid-Budget,67.0,74.1,45.916769,5.916769000000002,0.14791922500000004,14.791922500000004
+The Hunger Games: Catching Fire,2013.0,2010s,Adventure,"Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth",Francis Lawrence,146.0,130.0,Blockbuster,74.0,71.2,847.423452,717.423452,5.518641938461538,551.8641938461539
+The Hunger Games: Mockingjay - Part 1,2014.0,2010s,Science Fiction,"Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth",Francis Lawrence,123.0,125.0,Blockbuster,66.0,67.3,752.100229,627.100229,5.0168018320000005,501.68018320000004
+The Hunger Games: Mockingjay - Part 2,2015.0,2010s,Action,"Jennifer Lawrence, Josh Hutcherson, Liam Hemsworth",Francis Lawrence,137.0,160.0,Blockbuster,66.0,71.0,653.428261,493.428261,3.08392663125,308.392663125
+Click,2006.0,2000s,Comedy,"Adam Sandler, Kate Beckinsale, Christopher Walken",Frank Coraci,107.0,82.5,Mid-Budget,60.0,67.2,237.681299,155.181299,1.8809854424242425,188.09854424242425
+Zookeeper,2011.0,2010s,Comedy,"Kevin James, Rosario Dawson, Sylvester Stallone",Frank Coraci,102.0,80.0,Mid-Budget,53.0,47.8,169.852759,89.85275899999999,1.1231594875,112.31594874999999
+Blended,2014.0,2010s,Comedy,"Drew Barrymore, Adam Sandler, Wendi McLendon-Covey",Frank Coraci,117.0,40.0,Mid-Budget,66.0,66.0,123.49461,83.49461,2.08736525,208.736525
+The Majestic,2001.0,2000s,Drama,"Jim Carrey, Martin Landau, Laurie Holden",Frank Darabont,152.0,72.0,Mid-Budget,66.0,65.2,37.317558,-34.682442,-0.4817005833333334,-48.17005833333334
+The Mist,2007.0,2000s,Science Fiction,"Thomas Jane, Marcia Gay Harden, Laurie Holden",Frank Darabont,126.0,18.0,Low-Budget,67.0,65.1,57.09619,39.09619,2.1720105555555556,217.20105555555557
+Congo,1995.0,1990s,Action,"Laura Linney, Dylan Walsh, Ernie Hudson",Frank Marshall,109.0,50.0,Mid-Budget,50.0,62.6,152.022101,102.02210099999999,2.04044202,204.04420199999998
+Eight Below,2006.0,2000s,Adventure,"Paul Walker, Bruce Greenwood, Moon Bloodgood",Frank Marshall,120.0,40.0,Mid-Budget,67.0,71.4,120.455994,80.455994,2.01139985,201.13998500000002
+The Princess Diaries,2001.0,2000s,Comedy,"Anne Hathaway, Julie Andrews, Heather Matarazzo",Garry Marshall,115.0,37.0,Mid-Budget,65.0,59.4,165.335153,128.335153,3.4685176486486484,346.85176486486483
+Raising Helen,2004.0,2000s,Drama,"Kate Hudson, John Corbett, Joan Cusack",Garry Marshall,119.0,50.0,Mid-Budget,59.0,66.5,49.718611,-0.2813889999999972,-0.005627779999999944,-0.5627779999999944
+The Princess Diaries 2: Royal Engagement,2004.0,2000s,Comedy,"Anne Hathaway, Julie Andrews, Héctor Elizondo",Garry Marshall,113.0,40.0,Mid-Budget,60.0,74.7,95.149435,55.149435,1.3787358749999998,137.87358749999999
+Valentine's Day,2010.0,2010s,Comedy,"Jessica Alba, Jessica Biel, Bradley Cooper",Garry Marshall,125.0,52.0,Mid-Budget,57.0,65.2,216.485654,164.485654,3.163185653846154,316.3185653846154
+New Year's Eve,2011.0,2010s,Comedy,"Robert De Niro, Katherine Heigl, Ashton Kutcher",Garry Marshall,118.0,56.0,Mid-Budget,57.0,49.9,142.044638,86.04463799999999,1.5365113928571428,153.65113928571427
+The Express,2008.0,2000s,Drama,"Rob Brown, Dennis Quaid, Darrin Henson",Gary Fleder,130.0,40.0,Mid-Budget,71.0,70.1,9.793496,-30.206504000000002,-0.7551626,-75.51626
+Homefront,2013.0,2010s,Action,"Jason Statham, James Franco, Izabela Vidovic",Gary Fleder,100.0,22.0,Low-Budget,64.0,73.6,43.058898,21.058898,0.9572226363636364,95.72226363636364
+Free State of Jones,2016.0,2010s,War,"Matthew McConaughey, Gugu Mbatha-Raw, Mahershala Ali",Gary Ross,139.0,50.0,Mid-Budget,66.0,63.8,25.03595,-24.96405,-0.49928100000000003,-49.9281
+Bride Wars,2009.0,2000s,Comedy,"Anne Hathaway, Kate Hudson, Bryan Greenberg",Gary Winick,89.0,30.0,Mid-Budget,59.0,63.7,114.663461,84.663461,2.8221153666666665,282.21153666666663
+X-Men Origins: Wolverine,2009.0,2000s,Adventure,"Hugh Jackman, Liev Schreiber, Danny Huston",Gavin Hood,107.0,150.0,Blockbuster,62.0,68.6,373.062864,223.062864,1.48708576,148.708576
+Ender's Game,2013.0,2010s,Science Fiction,"Asa Butterfield, Harrison Ford, Hailee Steinfeld",Gavin Hood,114.0,110.0,Blockbuster,66.0,62.4,125.537191,15.537191000000007,0.14124719090909096,14.124719090909096
+Warrior,2011.0,2010s,Action,"Tom Hardy, Jennifer Morrison, Nick Nolte",Gavin O'Connor,140.0,25.0,Low-Budget,77.0,78.6,23.057115,-1.9428850000000004,-0.07771540000000002,-7.771540000000002
+Jane Got a Gun,2016.0,2010s,Action,"Natalie Portman, Joel Edgerton, Ewan McGregor",Gavin O'Connor,98.0,25.0,Low-Budget,54.0,36.6,1.397284,-23.602716,-0.94410864,-94.410864
+Leatherheads,2008.0,2000s,Comedy,"George Clooney, Renée Zellweger, John Krasinski",George Clooney,114.0,58.0,Mid-Budget,57.0,52.9,41.299492,-16.700508,-0.28793979310344825,-28.793979310344824
+The Ides of March,2011.0,2010s,Drama,"Ryan Gosling, George Clooney, Philip Seymour Hoffman",George Clooney,101.0,12.5,Low-Budget,65.0,65.5,75.993061,63.493061,5.07944488,507.944488
+The Monuments Men,2014.0,2010s,War,"Matt Damon, Cate Blanchett, George Clooney",George Clooney,118.0,70.0,Mid-Budget,58.0,52.5,154.984035,84.984035,1.214057642857143,121.4057642857143
+Star Wars: Episode III - Revenge of the Sith,2005.0,2000s,Science Fiction,"Ewan McGregor, Natalie Portman, Hayden Christensen",George Lucas,140.0,113.0,Blockbuster,71.0,82.8,850.0,737.0,6.522123893805309,652.2123893805309
+Happy Feet Two,2011.0,2010s,Animation,"Elijah Wood, Robin Williams, Pink",George Miller,100.0,130.0,Blockbuster,58.0,51.4,150.406466,20.406465999999995,0.15697281538461536,15.697281538461535
+Mad Max: Fury Road,2015.0,2010s,Action,"Tom Hardy, Charlize Theron, Nicholas Hoult",George Miller,120.0,150.0,Blockbuster,72.0,71.4,378.85834,228.85834,1.5257222666666665,152.57222666666667
+The Longest Ride,2015.0,2010s,Drama,"Scott Eastwood, Britt Robertson, Lolita Davidovich","George Tillman, Jr.",128.0,34.0,Mid-Budget,73.0,75.8,63.013281,29.013281,0.853331794117647,85.3331794117647
+Beyond the Lights,2014.0,2010s,Romance,"Gugu Mbatha-Raw, Nate Parker, Minnie Driver",Gina Prince-Bythewood,116.0,7.0,Low-Budget,70.0,80.6,14.618727,7.618727,1.0883895714285714,108.83895714285714
+Focus,2015.0,2010s,Romance,"Will Smith, Margot Robbie, Rodrigo Santoro",Glenn Ficarra,105.0,50.1,Mid-Budget,67.0,60.4,153.962963,103.86296300000001,2.073113033932136,207.3113033932136
+The Weather Man,2005.0,2000s,Comedy,"Nicolas Cage, Michael Caine, Hope Davis",Gore Verbinski,101.0,20.0,Low-Budget,60.0,69.0,12.482775,-7.517225,-0.37586125,-37.586124999999996
+Pirates of the Caribbean: Dead Man's Chest,2006.0,2000s,Adventure,"Johnny Depp, Orlando Bloom, Keira Knightley",Gore Verbinski,151.0,200.0,Blockbuster,70.0,72.1,1065.659812,865.6598120000001,4.328299060000001,432.8299060000001
+Pirates of the Caribbean: At World's End,2007.0,2000s,Adventure,"Johnny Depp, Orlando Bloom, Keira Knightley",Gore Verbinski,169.0,300.0,Blockbuster,69.0,65.1,961.0,661.0,2.203333333333333,220.33333333333331
+Rango,2011.0,2010s,Animation,"Johnny Depp, Isla Fisher, Ned Beatty",Gore Verbinski,107.0,135.0,Blockbuster,66.0,70.8,245.724603,110.724603,0.8201822444444444,82.01822444444444
+The Lone Ranger,2013.0,2010s,Action,"Johnny Depp, Armie Hammer, William Fichtner",Gore Verbinski,149.0,255.0,Blockbuster,59.0,62.2,89.28991,-165.71008999999998,-0.6498434901960783,-64.98434901960783
+Paul,2011.0,2010s,Adventure,"Seth Rogen, Simon Pegg, Nick Frost",Greg Mottola,104.0,40.0,Mid-Budget,65.0,63.4,97.55205,57.552049999999994,1.4388012499999998,143.880125
+Untraceable,2008.0,2000s,Drama,"Diane Lane, Billy Burke, Colin Hanks",Gregory Hoblit,101.0,35.0,Mid-Budget,59.0,61.4,32.48341,-2.5165900000000008,-0.07190257142857145,-7.190257142857146
+Pan's Labyrinth,2006.0,2000s,Fantasy,"Ivana Baquero, Maribel Verdú, Sergi López",Guillermo del Toro,118.0,19.0,Low-Budget,76.0,75.7,83.258226,64.258226,3.382011894736842,338.20118947368417
+Hellboy II: The Golden Army,2008.0,2000s,Adventure,"Ron Perlman, Selma Blair, Jeffrey Tambor",Guillermo del Toro,120.0,85.0,Blockbuster,65.0,67.7,160.388063,75.38806299999999,0.886918388235294,88.6918388235294
+Pacific Rim,2013.0,2010s,Action,"Idris Elba, Charlie Hunnam, Charlie Day",Guillermo del Toro,131.0,180.0,Blockbuster,67.0,73.0,407.602906,227.60290600000002,1.264460588888889,126.44605888888889
+Finding Forrester,2000.0,2000s,Drama,"Sean Connery, Rob Brown, F. Murray Abraham",Gus Van Sant,136.0,43.0,Mid-Budget,70.0,81.5,80.049764,37.049763999999996,0.861622418604651,86.1622418604651
+Milk,2008.0,2000s,History,"Sean Penn, Emile Hirsch, James Franco",Gus Van Sant,128.0,20.0,Low-Budget,71.0,65.6,54.586584,34.586584,1.7293292,172.93292
+Promised Land,2012.0,2010s,Drama,"Matt Damon, John Krasinski, Frances McDormand",Gus Van Sant,106.0,15.0,Low-Budget,60.0,74.8,8.138788,-6.861212,-0.45741413333333336,-45.741413333333334
+RockNRolla,2008.0,2000s,Action,"Mark Strong, Tom Wilkinson, Toby Kebbell",Guy Ritchie,114.0,18.0,Low-Budget,69.0,59.3,25.739015,7.739014999999998,0.4299452777777777,42.99452777777777
+Sherlock Holmes,2009.0,2000s,Action,"Robert Downey Jr., Jude Law, Rachel McAdams",Guy Ritchie,128.0,90.0,Blockbuster,70.0,71.1,524.028679,434.028679,4.822540877777778,482.2540877777778
+Sherlock Holmes: A Game of Shadows,2011.0,2010s,Adventure,"Robert Downey Jr., Jude Law, Jared Harris",Guy Ritchie,129.0,125.0,Blockbuster,70.0,75.5,334.615,209.615,1.67692,167.692
+The Man from U.N.C.L.E.,2015.0,2010s,Comedy,"Henry Cavill, Armie Hammer, Alicia Vikander",Guy Ritchie,116.0,75.0,Mid-Budget,71.0,74.7,108.145109,33.145109000000005,0.44193478666666675,44.19347866666668
+Bedazzled,2000.0,2000s,Fantasy,"Elizabeth Hurley, Brendan Fraser, Frances O'Connor",Harold Ramis,93.0,48.0,Mid-Budget,56.0,54.3,90.383208,42.383207999999996,0.8829834999999999,88.29835
+Analyze That,2002.0,2000s,Comedy,"Robert De Niro, Billy Crystal, Lisa Kudrow",Harold Ramis,96.0,60.0,Mid-Budget,57.0,57.8,55.003135,-4.996865,-0.08328108333333333,-8.328108333333333
+Year One,2009.0,2000s,Comedy,"Jack Black, Michael Cera, Olivia Wilde",Harold Ramis,97.0,60.0,Mid-Budget,46.0,45.0,62.3579,2.3579000000000008,0.039298333333333345,3.9298333333333346
+Howl's Moving Castle,2004.0,2000s,Fantasy,"Takuya Kimura, Akihiro Miwa, Tatsuya Gashûin",Hayao Miyazaki,119.0,24.0,Low-Budget,82.0,80.5,234.710455,210.710455,8.779602291666667,877.9602291666666
+Ponyo,2008.0,2000s,Animation,"Yuria Nara, Hiroki Doi, George Tokoro",Hayao Miyazaki,100.0,41.677699,Mid-Budget,75.0,82.1,187.479518,145.80181900000002,3.4983173855159335,349.83173855159333
+The Skeleton Key,2005.0,2000s,Drama,"Kate Hudson, Gena Rowlands, Peter Sarsgaard",Iain Softley,104.0,43.0,Mid-Budget,64.0,68.1,91.974818,48.974818,1.1389492558139536,113.89492558139536
+Inkheart,2008.0,2000s,Adventure,"Brendan Fraser, Sienna Guillory, Andy Serkis",Iain Softley,106.0,60.0,Mid-Budget,60.0,57.8,57.490374,-2.5096259999999972,-0.04182709999999996,-4.182709999999996
+No Strings Attached,2011.0,2010s,Comedy,"Natalie Portman, Ashton Kutcher, Kevin Kline",Ivan Reitman,107.0,25.0,Low-Budget,61.0,68.4,147.78044,122.78044,4.9112176,491.12175999999994
+Draft Day,2014.0,2010s,Drama,"Kevin Costner, Jennifer Garner, Tom Welling",Ivan Reitman,109.0,25.0,Low-Budget,65.0,68.8,28.831145,3.8311449999999994,0.1532458,15.32458
+A Most Violent Year,2014.0,2010s,Crime,"Oscar Isaac, Jessica Chastain, Albert Brooks",J.C. Chandor,125.0,20.0,Low-Budget,65.0,71.9,12.00707,-7.992929999999999,-0.39964649999999996,-39.96465
+Super 8,2011.0,2010s,Thriller,"Joel Courtney, Elle Fanning, Riley Griffiths",J.J. Abrams,112.0,50.0,Mid-Budget,66.0,71.8,260.095987,210.09598699999998,4.201919739999999,420.1919739999999
+Star Trek Into Darkness,2013.0,2010s,Action,"Chris Pine, Zachary Quinto, Zoe Saldana",J.J. Abrams,132.0,190.0,Blockbuster,74.0,71.0,467.365246,277.365246,1.4598170842105265,145.98170842105264
+Bad Teacher,2011.0,2010s,Comedy,"Cameron Diaz, Jason Segel, Justin Timberlake",Jake Kasdan,92.0,20.0,Low-Budget,54.0,52.6,216.197492,196.197492,9.8098746,980.98746
+Sex Tape,2014.0,2010s,Comedy,"Cameron Diaz, Jason Segel, Rob Corddry",Jake Kasdan,97.0,40.0,Mid-Budget,53.0,59.5,126.069509,86.069509,2.151737725,215.17377249999998
+Alice Through the Looking Glass,2016.0,2010s,Fantasy,"Johnny Depp, Mia Wasikowska, Anne Hathaway",James Bobin,113.0,170.0,Blockbuster,65.0,70.7,299.370084,129.37008400000002,0.7610004941176471,76.10004941176472
+Titanic,1997.0,1990s,Drama,"Kate Winslet, Leonardo DiCaprio, Frances Fisher",James Cameron,194.0,200.0,Blockbuster,75.0,76.9,1845.034188,1645.034188,8.22517094,822.517094
+Avatar,2009.0,2000s,Action,"Sam Worthington, Zoe Saldana, Sigourney Weaver",James Cameron,162.0,237.0,Blockbuster,72.0,74.7,2787.965087,2550.965087,10.763565767932489,1076.356576793249
+The Purge: Election Year,2016.0,2010s,Action,"Elizabeth Mitchell, Frank Grillo, Mykelti Williamson",James DeMonaco,105.0,10.0,Low-Budget,61.0,70.7,118.58788,108.58788,10.858788,1085.8788
+The Immigrant,2013.0,2010s,Drama,"Marion Cotillard, Jeremy Renner, Joaquin Phoenix",James Gray,117.0,16.0,Low-Budget,62.0,60.5,5.867686,-10.132314000000001,-0.6332696250000001,-63.32696250000001
+How Do You Know,2010.0,2010s,Comedy,"Reese Witherspoon, Paul Rudd, Owen Wilson",James L. Brooks,121.0,120.0,Blockbuster,49.0,54.3,48.668907,-71.33109300000001,-0.594425775,-59.442577500000006
+Walk the Line,2005.0,2000s,Drama,"Joaquin Phoenix, Reese Witherspoon, Ginnifer Goodwin",James Mangold,136.0,28.0,Mid-Budget,73.0,73.8,186.438883,158.438883,5.658531535714286,565.8531535714286
+3:10 to Yuma,2007.0,2000s,Western,"Russell Crowe, Christian Bale, Logan Lerman",James Mangold,122.0,55.0,Mid-Budget,69.0,69.7,70.01622,15.016220000000004,0.2730221818181819,27.302218181818187
+Knight and Day,2010.0,2010s,Action,"Tom Cruise, Cameron Diaz, Peter Sarsgaard",James Mangold,109.0,117.0,Blockbuster,59.0,67.6,261.930431,144.930431,1.2387216324786325,123.87216324786326
+The Wolverine,2013.0,2010s,Action,"Hugh Jackman, Hiroyuki Sanada, Famke Janssen",James Mangold,126.0,120.0,Blockbuster,63.0,70.0,415.440673,295.440673,2.4620056083333335,246.20056083333336
+The Raven,2012.0,2010s,Crime,"John Cusack, Luke Evans, Alice Eve",James McTeigue,111.0,26.0,Low-Budget,61.0,67.9,29.657751,3.657751000000001,0.14068273076923082,14.068273076923083
+Insidious,2010.0,2010s,Horror,"Patrick Wilson, Rose Byrne, Ty Simpkins",James Wan,103.0,1.5,Low-Budget,68.0,77.8,97.00915,95.50915,63.67276666666667,6367.276666666667
+The Conjuring,2013.0,2010s,Horror,"Patrick Wilson, Vera Farmiga, Lili Taylor",James Wan,112.0,13.0,Low-Budget,74.0,76.1,318.000141,305.000141,23.461549307692305,2346.1549307692303
+Furious 7,2015.0,2010s,Action,"Vin Diesel, Paul Walker, Dwayne Johnson",James Wan,137.0,190.0,Blockbuster,73.0,79.1,1506.24936,1316.24936,6.927628210526316,692.7628210526316
+The Conjuring 2,2016.0,2010s,Horror,"Patrick Wilson, Vera Farmiga, Madison Wolfe",James Wan,134.0,40.0,Mid-Budget,70.0,70.1,320.170008,280.170008,7.0042501999999995,700.4250199999999
+Final Destination 3,2006.0,2000s,Horror,"Mary Elizabeth Winstead, Ryan Merriman, Kris Lemche",James Wong,93.0,25.0,Mid-Budget,58.0,61.9,117.719158,92.719158,3.7087663199999996,370.876632
+Speed 2: Cruise Control,1997.0,1990s,Action,"Sandra Bullock, Jason Patric, Willem Dafoe",Jan de Bont,121.0,160.0,Blockbuster,41.0,42.2,164.508066,4.508066000000014,0.028175412500000087,2.8175412500000085
+The Haunting,1999.0,1990s,Horror,"Liam Neeson, Catherine Zeta-Jones, Owen Wilson",Jan de Bont,113.0,80.0,Blockbuster,52.0,54.6,91.188905,11.188905000000005,0.13986131250000006,13.986131250000005
+Lara Croft Tomb Raider: The Cradle of Life,2003.0,2000s,Action,"Angelina Jolie, Gerard Butler, Noah Taylor",Jan de Bont,117.0,95.0,Blockbuster,55.0,60.6,156.505388,61.50538800000001,0.6474251368421053,64.74251368421054
+Up in the Air,2009.0,2000s,Drama,"George Clooney, Vera Farmiga, Anna Kendrick",Jason Reitman,109.0,25.0,Mid-Budget,67.0,64.1,163.67,138.67,5.546799999999999,554.68
+Young Adult,2011.0,2010s,Comedy,"Charlize Theron, Patton Oswalt, Patrick Wilson",Jason Reitman,94.0,12.0,Low-Budget,56.0,70.6,22.939027,10.939027,0.9115855833333333,91.15855833333333
+Labor Day,2013.0,2010s,Drama,"Josh Brolin, Kate Winslet, Gattlin Griffith",Jason Reitman,111.0,18.0,Low-Budget,67.0,63.0,20.275812,2.2758119999999984,0.1264339999999999,12.64339999999999
+Unknown,2011.0,2010s,Action,"Liam Neeson, Diane Kruger, January Jones",Jaume Collet-Serra,113.0,30.0,Mid-Budget,65.0,59.7,130.786397,100.786397,3.3595465666666664,335.95465666666666
+Non-Stop,2014.0,2010s,Action,"Liam Neeson, Julianne Moore, Scoot McNairy",Jaume Collet-Serra,106.0,50.0,Mid-Budget,68.0,76.9,222.8096,172.8096,3.4561919999999997,345.6192
+Run All Night,2015.0,2010s,Action,"Liam Neeson, Ed Harris, Joel Kinnaman",Jaume Collet-Serra,114.0,50.0,Mid-Budget,63.0,69.7,71.561644,21.561644,0.43123288000000004,43.123288
+The Shallows,2016.0,2010s,Horror,"Blake Lively, Óscar Jaenada, Angelo Josue Lozano Corzo",Jaume Collet-Serra,86.0,17.0,Low-Budget,62.0,67.7,119.100758,102.100758,6.005926941176471,600.592694117647
+The Dukes of Hazzard,2005.0,2000s,Action,"Johnny Knoxville, Seann William Scott, Jessica Simpson",Jay Chandrasekhar,104.0,50.0,Mid-Budget,51.0,56.8,110.803676,60.803675999999996,1.21607352,121.60735199999999
+Beerfest,2006.0,2000s,Comedy,"Erik Stolhanske, Jay Chandrasekhar, Steve Lemme",Jay Chandrasekhar,110.0,17.5,Low-Budget,58.0,59.9,19.179969,1.6799689999999998,0.09599822857142856,9.599822857142856
+"Mystery, Alaska",1999.0,1990s,Drama,"Russell Crowe, Hank Azaria, Mary McCormack",Jay Roach,119.0,28.0,Mid-Budget,60.0,56.6,8.888143,-19.111857,-0.6825663214285714,-68.25663214285714
+Meet the Parents,2000.0,2000s,Comedy,"Ben Stiller, Robert De Niro, Teri Polo",Jay Roach,108.0,55.0,Mid-Budget,66.0,68.5,330.444045,275.444045,5.008073545454546,500.8073545454546
+Austin Powers in Goldmember,2002.0,2000s,Comedy,"Mike Myers, Beyoncé Knowles, Seth Green",Jay Roach,94.0,63.0,Mid-Budget,59.0,56.9,296.655431,233.65543100000002,3.7088163650793655,370.88163650793655
+Meet the Fockers,2004.0,2000s,Comedy,"Ben Stiller, Teri Polo, Robert De Niro",Jay Roach,115.0,80.0,Mid-Budget,61.0,68.9,516.642939,436.64293899999996,5.4580367375,545.8036737499999
+Dinner for Schmucks,2010.0,2010s,Comedy,"Steve Carell, Paul Rudd, Stephanie Szostak",Jay Roach,114.0,69.0,Mid-Budget,55.0,56.1,86.387857,17.387856999999997,0.25199792753623185,25.199792753623186
+Two Brothers,2004.0,2000s,Adventure,"Maï Anh Le, Guy Pearce, Oanh Nguyen",Jean-Jacques Annaud,109.0,74.5,Mid-Budget,69.0,66.0,62.17205,-12.327950000000001,-0.1654758389261745,-16.54758389261745
+Wild,2014.0,2010s,Drama,"Reese Witherspoon, Laura Dern, Thomas Sadoski",Jean-Marc Vallée,115.0,15.0,Low-Budget,70.0,70.1,52.501541,37.501541,2.5001027333333337,250.01027333333337
+Micmacs,2009.0,2000s,Action,"Dany Boon, Dominique Pinon, André Dussollier",Jean-Pierre Jeunet,100.0,33.0,Mid-Budget,68.0,72.5,14.0,-19.0,-0.5757575757575758,-57.57575757575758
+The Young and Prodigious T.S. Spivet,2013.0,2010s,Adventure,"Kyle Catlett, Helena Bonham Carter, Judy Davis",Jean-Pierre Jeunet,105.0,33.0,Mid-Budget,67.0,65.6,9.494789,-23.505211,-0.7122791212121212,-71.22791212121213
+Midnight Special,2016.0,2010s,Adventure,"Michael Shannon, Jaeden Lieberher, Joel Edgerton",Jeff Nichols,112.0,18.0,Low-Budget,62.0,59.1,6.212282,-11.787718,-0.6548732222222222,-65.48732222222222
+Jackass 3D,2010.0,2010s,Comedy,"Johnny Knoxville, Bam Margera, Ryan Dunn",Jeff Tremaine,94.0,20.0,Low-Budget,64.0,67.5,117.224271,97.224271,4.86121355,486.12135500000005
+Bad Grandpa,2013.0,2010s,Comedy,"Johnny Knoxville, Jackson Nicoll, Georgina Cates",Jeff Tremaine,92.0,15.0,Low-Budget,60.0,63.5,151.831537,136.831537,9.122102466666666,912.2102466666666
+Rat Race,2001.0,2000s,Adventure,"Cuba Gooding Jr., Seth Green, Whoopi Goldberg",Jerry Zucker,112.0,48.0,Mid-Budget,60.0,59.0,85.498534,37.49853400000001,0.7812194583333335,78.12194583333336
+Kicking & Screaming,2005.0,2000s,Romance,"Will Ferrell, Robert Duvall, Kate Walsh",Jesse Dylan,95.0,45.0,Mid-Budget,56.0,55.2,56.070433,11.070433000000001,0.24600962222222225,24.600962222222226
+The Grey,2012.0,2010s,Action,"Liam Neeson, Dermot Mulroney, Frank Grillo",Joe Carnahan,117.0,25.0,Low-Budget,64.0,67.4,77.278331,52.278330999999994,2.0911332399999996,209.11332399999995
+Looney Tunes: Back in Action,2003.0,2000s,Animation,"Brendan Fraser, Jenna Elfman, Steve Martin",Joe Dante,90.0,80.0,Mid-Budget,56.0,49.3,68.514844,-11.485156000000003,-0.14356445000000004,-14.356445000000004
+Captain America: The First Avenger,2011.0,2010s,Action,"Chris Evans, Hugo Weaving, Tommy Lee Jones",Joe Johnston,124.0,140.0,Blockbuster,66.0,59.6,370.569774,230.569774,1.646926957142857,164.69269571428572
+The Soloist,2009.0,2000s,Drama,"Robert Downey Jr., Jamie Foxx, Catherine Keener",Joe Wright,109.0,60.0,Mid-Budget,66.0,63.7,31.720158,-28.279842,-0.4713307,-47.13307
+Hanna,2011.0,2010s,Action,"Saoirse Ronan, Eric Bana, Vicky Krieps",Joe Wright,111.0,30.0,Mid-Budget,65.0,65.7,63.782078,33.782078,1.1260692666666665,112.60692666666665
+Pan,2015.0,2010s,Adventure,"Levi Miller, Garrett Hedlund, Hugh Jackman",Joe Wright,111.0,150.0,Blockbuster,59.0,62.9,128.38832,-21.611680000000007,-0.14407786666666672,-14.407786666666672
+Intolerable Cruelty,2003.0,2000s,Crime,"George Clooney, Catherine Zeta-Jones, Edward Herrmann",Joel Coen,100.0,60.0,Mid-Budget,58.0,68.9,119.940815,59.940815,0.9990135833333333,99.90135833333333
+No Country for Old Men,2007.0,2000s,Crime,"Tommy Lee Jones, Javier Bardem, Josh Brolin",Joel Coen,122.0,25.0,Mid-Budget,77.0,84.1,171.6,146.6,5.864,586.4
+Burn After Reading,2008.0,2000s,Comedy,"George Clooney, Frances McDormand, Brad Pitt",Joel Coen,96.0,37.0,Mid-Budget,65.0,66.0,163.720069,126.720069,3.4248667297297297,342.486672972973
+A Serious Man,2009.0,2000s,Comedy,"Michael Stuhlbarg, Richard Kind, Fred Melamed",Joel Coen,105.0,7.0,Low-Budget,66.0,67.9,31.430334,24.430334,3.4900477142857143,349.0047714285714
+True Grit,2010.0,2010s,Drama,"Jeff Bridges, Matt Damon, Josh Brolin",Joel Coen,110.0,38.0,Mid-Budget,72.0,68.0,252.276927,214.276927,5.6388665,563.88665
+Inside Llewyn Davis,2013.0,2010s,Drama,"Oscar Isaac, Carey Mulligan, Justin Timberlake",Joel Coen,105.0,11.0,Low-Budget,72.0,73.9,32.935319,21.935319,1.994119909090909,199.4119909090909
+"Hail, Caesar!",2016.0,2010s,Comedy,"Josh Brolin, George Clooney, Alden Ehrenreich",Joel Coen,106.0,22.0,Low-Budget,57.0,57.3,63.647656,41.647656,1.8930752727272726,189.30752727272727
+Batman Forever,1995.0,1990s,Action,"Val Kilmer, Tommy Lee Jones, Jim Carrey",Joel Schumacher,121.0,100.0,Blockbuster,52.0,55.9,336.529144,236.52914399999997,2.3652914399999996,236.52914399999995
+A Time to Kill,1996.0,1990s,Crime,"Matthew McConaughey, Sandra Bullock, Samuel L. Jackson",Joel Schumacher,149.0,40.0,Mid-Budget,70.0,67.0,152.266007,112.266007,2.806650175,280.66501750000003
+Batman & Robin,1997.0,1990s,Action,"George Clooney, Chris O'Donnell, Arnold Schwarzenegger",Joel Schumacher,125.0,125.0,Blockbuster,42.0,47.1,238.207122,113.207122,0.905656976,90.5656976
+8MM,1999.0,1990s,Thriller,"Nicolas Cage, Joaquin Phoenix, James Gandolfini",Joel Schumacher,123.0,40.0,Mid-Budget,61.0,72.2,96.618699,56.61869900000001,1.4154674750000003,141.54674750000004
+Bad Company,2002.0,2000s,Action,"Anthony Hopkins, Chris Rock, Peter Stormare",Joel Schumacher,116.0,70.0,Mid-Budget,54.0,55.3,65.977295,-4.022705000000002,-0.057467214285714316,-5.746721428571432
+Veronica Guerin,2003.0,2000s,Drama,"Cate Blanchett, Gerard McSorley, Ciarán Hinds",Joel Schumacher,98.0,17.0,Low-Budget,68.0,72.4,1.569918,-15.430082,-0.9076518823529413,-90.76518823529412
+The Phantom of the Opera,2004.0,2000s,Thriller,"Gerard Butler, Emmy Rossum, Patrick Wilson",Joel Schumacher,143.0,70.0,Mid-Budget,70.0,76.1,154.648887,84.648887,1.2092698142857143,120.92698142857144
+The Number 23,2007.0,2000s,Thriller,"Jim Carrey, Virginia Madsen, Logan Lerman",Joel Schumacher,101.0,30.0,Mid-Budget,63.0,62.6,77.566815,47.566815000000005,1.5855605000000002,158.55605000000003
+Ghosts of Mars,2001.0,2000s,Action,"Natasha Henstridge, Ice Cube, Jason Statham",John Carpenter,98.0,28.0,Mid-Budget,48.0,51.3,14.010832,-13.989168,-0.4996131428571428,-49.96131428571428
+The Great Raid,2005.0,2000s,Action,"Benjamin Bratt, James Franco, Connie Nielsen",John Dahl,132.0,80.0,Mid-Budget,68.0,70.1,10.166502,-69.833498,-0.8729187250000001,-87.29187250000001
+You Kill Me,2007.0,2000s,Comedy,"Ben Kingsley, Téa Leoni, Luke Wilson",John Dahl,90.0,4.0,Low-Budget,62.0,64.6,2.426851,-1.573149,-0.39328725,-39.328725
+No Escape,2015.0,2010s,Action,"Owen Wilson, Lake Bell, Pierce Brosnan",John Erick Dowdle,103.0,5.0,Low-Budget,67.0,64.4,54.418872,49.418872,9.8837744,988.37744
+Reindeer Games,2000.0,2000s,Thriller,"Ben Affleck, Gary Sinise, Charlize Theron",John Frankenheimer,124.0,42.0,Mid-Budget,54.0,56.1,32.16897,-9.831029999999998,-0.2340721428571428,-23.407214285714282
+Triple 9,2016.0,2010s,Action,"Casey Affleck, Chiwetel Ejiofor, Woody Harrelson",John Hillcoat,115.0,20.0,Low-Budget,56.0,61.0,12.639297,-7.360703000000001,-0.36803515000000003,-36.803515000000004
+Cars 2,2011.0,2010s,Animation,"Owen Wilson, Larry the Cable Guy, Michael Caine",John Lasseter,106.0,200.0,Blockbuster,58.0,68.7,559.852396,359.852396,1.79926198,179.926198
+The Blind Side,2009.0,2000s,Drama,"Sandra Bullock, Quinton Aaron, Kathy Bates",John Lee Hancock,129.0,29.0,Mid-Budget,72.0,79.8,309.208309,280.208309,9.66235548275862,966.235548275862
+Saving Mr. Banks,2013.0,2010s,Comedy,"Emma Thompson, Tom Hanks, Paul Giamatti",John Lee Hancock,125.0,35.0,Mid-Budget,73.0,87.9,112.54458,77.54458,2.2155594285714284,221.55594285714284
+The Debt,2010.0,2010s,Drama,"Helen Mirren, Ciarán Hinds, Tom Wilkinson",John Madden,113.0,20.0,Low-Budget,63.0,60.4,45.636368,25.636367999999997,1.2818184,128.18184
+The Best Exotic Marigold Hotel,2011.0,2010s,Drama,"Bill Nighy, Maggie Smith, Tom Wilkinson",John Madden,124.0,10.0,Low-Budget,69.0,76.2,136.836156,126.83615599999999,12.6836156,1268.36156
+The Second Best Exotic Marigold Hotel,2015.0,2010s,Drama,"Dev Patel, Judi Dench, Richard Gere",John Madden,122.0,10.0,Low-Budget,63.0,66.1,85.978266,75.978266,7.5978266,759.7826600000001
+Die Hard: With a Vengeance,1995.0,1990s,Action,"Bruce Willis, Jeremy Irons, Samuel L. Jackson",John McTiernan,128.0,90.0,Blockbuster,69.0,84.1,366.101666,276.101666,3.0677962888888892,306.7796288888889
+The 13th Warrior,1999.0,1990s,Adventure,"Antonio Banderas, Vladimir Kulich, Dennis Storhøi",John McTiernan,102.0,160.0,Blockbuster,64.0,61.2,61.698899,-98.301101,-0.61438188125,-61.438188125
+The Thomas Crown Affair,1999.0,1990s,Drama,"Pierce Brosnan, Rene Russo, Denis Leary",John McTiernan,113.0,48.0,Mid-Budget,66.0,63.0,124.305181,76.305181,1.5896912708333335,158.96912708333335
+Basic,2003.0,2000s,Action,"John Travolta, Connie Nielsen, Samuel L. Jackson",John McTiernan,98.0,50.0,Mid-Budget,62.0,60.4,42.792561,-7.207439000000001,-0.14414878,-14.414878
+Max Payne,2008.0,2000s,Action,"Mark Wahlberg, Mila Kunis, Beau Bridges",John Moore,100.0,35.0,Mid-Budget,52.0,41.3,85.416905,50.416905,1.440483,144.04829999999998
+A Good Day to Die Hard,2013.0,2010s,Action,"Bruce Willis, Jai Courtney, Sebastian Koch",John Moore,98.0,92.0,Mid-Budget,52.0,50.8,304.654182,212.654182,2.3114585,231.14585
+Shaft,2000.0,2000s,Action,"Samuel L. Jackson, Jeffrey Wright, Christian Bale",John Singleton,99.0,46.0,Mid-Budget,55.0,52.4,107.196498,61.196498000000005,1.3303586521739132,133.03586521739132
+Baby Boy,2001.0,2000s,Crime,"Tyrese Gibson, Taraji P. Henson, Omar Gooding",John Singleton,130.0,16.0,Low-Budget,74.0,76.9,29.381649,13.381649,0.8363530625,83.63530625
+2 Fast 2 Furious,2003.0,2000s,Action,"Paul Walker, Tyrese Gibson, Eva Mendes",John Singleton,107.0,76.0,Mid-Budget,62.0,66.1,236.350661,160.350661,2.1098771184210525,210.98771184210526
+Four Brothers,2005.0,2000s,Action,"Mark Wahlberg, Tyrese Gibson, André Benjamin",John Singleton,109.0,45.0,Mid-Budget,67.0,80.3,92.374674,47.374674,1.0527705333333333,105.27705333333333
+Abduction,2011.0,2010s,Thriller,"Taylor Lautner, Lily Collins, Alfred Molina",John Singleton,106.0,35.0,Mid-Budget,56.0,63.7,82.087155,47.087154999999996,1.3453472857142856,134.53472857142856
+Into the Blue,2005.0,2000s,Action,"Paul Walker, Jessica Alba, Scott Caan",John Stockwell,110.0,50.0,Mid-Budget,58.0,56.5,44.434439,-5.565561000000002,-0.11131122000000004,-11.131122000000005
+Mission: Impossible II,2000.0,2000s,Adventure,"Tom Cruise, Dougray Scott, Thandie Newton",John Woo,123.0,125.0,Blockbuster,59.0,55.6,546.388105,421.388105,3.37110484,337.110484
+Windtalkers,2002.0,2000s,Drama,"Nicolas Cage, Adam Beach, Peter Stormare",John Woo,134.0,115.0,Blockbuster,58.0,63.0,77.628265,-37.371735,-0.32497160869565217,-32.497160869565214
+Paycheck,2003.0,2000s,Action,"Ben Affleck, Aaron Eckhart, Uma Thurman",John Woo,119.0,60.0,Mid-Budget,59.0,53.1,96.269812,36.269812,0.6044968666666667,60.44968666666667
+Red Cliff,2008.0,2000s,Adventure,"Chang Chen, Hu Jun, Tony Leung Chiu-Wai",John Woo,150.0,80.341,Mid-Budget,71.0,84.0,127.814609,47.47360900000001,0.5909013953025232,59.090139530252316
+The Core,2003.0,2000s,Action,"Aaron Eckhart, Hilary Swank, Delroy Lindo",Jon Amiel,136.0,60.0,Mid-Budget,54.0,63.1,74.208267,14.208267000000006,0.2368044500000001,23.68044500000001
+Zathura: A Space Adventure,2005.0,2000s,Family,"Jonah Bobo, Josh Hutcherson, Dax Shepard",Jon Favreau,101.0,65.0,Mid-Budget,61.0,60.2,64.321501,-0.6784990000000022,-0.010438446153846188,-1.0438446153846188
+Iron Man,2008.0,2000s,Action,"Robert Downey Jr., Terrence Howard, Jeff Bridges",Jon Favreau,126.0,140.0,Blockbuster,74.0,65.7,585.174222,445.174222,3.179815871428571,317.9815871428571
+Iron Man 2,2010.0,2010s,Adventure,"Robert Downey Jr., Gwyneth Paltrow, Don Cheadle",Jon Favreau,124.0,200.0,Blockbuster,66.0,76.1,623.933331,423.93333099999995,2.1196666549999996,211.96666549999998
+The Jungle Book,2016.0,2010s,Family,"Neel Sethi, Bill Murray, Ben Kingsley",Jon Favreau,106.0,175.0,Blockbuster,67.0,68.3,966.5506,791.5506,4.523146285714286,452.31462857142856
+Justin Bieber: Never Say Never,2011.0,2010s,Documentary,"Justin Bieber, Miley Cyrus, Usher Raymond",Jon M. Chu,105.0,13.0,Low-Budget,48.0,57.4,98.441954,85.441954,6.572457999999999,657.2457999999999
+G.I. Joe: Retaliation,2013.0,2010s,Adventure,"Dwayne Johnson, D.J. Cotrona, Adrianne Palicki",Jon M. Chu,110.0,130.0,Blockbuster,54.0,46.4,371.876278,241.876278,1.860586753846154,186.0586753846154
+Now You See Me 2,2016.0,2010s,Action,"Jesse Eisenberg, Woody Harrelson, Mark Ruffalo",Jon M. Chu,129.0,90.0,Mid-Budget,67.0,65.4,334.901337,244.901337,2.721125966666667,272.1125966666667
+The Kid,2000.0,2000s,Fantasy,"Bruce Willis, Spencer Breslin, Emily Mortimer",Jon Turteltaub,104.0,65.0,Mid-Budget,60.0,62.0,69.7,4.700000000000003,0.07230769230769235,7.230769230769235
+National Treasure,2004.0,2000s,Adventure,"Nicolas Cage, Diane Kruger, Justin Bartha",Jon Turteltaub,131.0,100.0,Blockbuster,64.0,66.3,347.451894,247.45189399999998,2.47451894,247.45189399999998
+The Sorcerer's Apprentice,2010.0,2010s,Fantasy,"Nicolas Cage, Jay Baruchel, Monica Bellucci",Jon Turteltaub,109.0,150.0,Blockbuster,58.0,57.3,215.283742,65.28374199999999,0.4352249466666666,43.52249466666666
+Last Vegas,2013.0,2010s,Comedy,"Robert De Niro, Morgan Freeman, Michael Douglas",Jon Turteltaub,105.0,28.0,Low-Budget,64.0,69.7,134.40245,106.40244999999999,3.8000874999999996,380.00874999999996
+The Manchurian Candidate,2004.0,2000s,Drama,"Denzel Washington, Meryl Streep, Liev Schreiber",Jonathan Demme,129.0,80.0,Mid-Budget,62.0,57.6,96.105964,16.105964,0.20132455,20.132455
+Clockstoppers,2002.0,2000s,Adventure,"Jesse Bradford, Paula Garcés, Robin Thomas",Jonathan Frakes,94.0,26.0,Mid-Budget,49.0,50.1,38.793283,12.793283000000002,0.49204934615384627,49.20493461538463
+Thunderbirds,2004.0,2000s,Action,"Brady Corbet, Soren Fulton, Debora Weston",Jonathan Frakes,95.0,57.0,Mid-Budget,42.0,44.7,28.283637,-28.716363,-0.5037958421052632,-50.37958421052632
+Warm Bodies,2013.0,2010s,Horror,"Nicholas Hoult, Teresa Palmer, Analeigh Tipton",Jonathan Levine,97.0,35.0,Mid-Budget,64.0,69.1,116.980662,81.980662,2.3423046285714286,234.23046285714287
+Teenage Mutant Ninja Turtles,2014.0,2010s,Science Fiction,"Megan Fox, Will Arnett, William Fichtner",Jonathan Liebesman,101.0,125.0,Blockbuster,58.0,64.3,477.2,352.2,2.8176,281.76
+Wild Target,2010.0,2010s,Action,"Bill Nighy, Emily Blunt, Rupert Grint",Jonathan Lynn,98.0,8.0,Low-Budget,64.0,59.3,3.453043,-4.546957,-0.568369625,-56.8369625
+Terminator 3: Rise of the Machines,2003.0,2000s,Action,"Arnold Schwarzenegger, Nick Stahl, Claire Danes",Jonathan Mostow,109.0,200.0,Blockbuster,59.0,51.8,435.0,235.0,1.175,117.5
+Surrogates,2009.0,2000s,Action,"Bruce Willis, Radha Mitchell, Rosamund Pike",Jonathan Mostow,89.0,80.0,Mid-Budget,59.0,68.7,122.444772,42.444772,0.53055965,53.05596500000001
+Avengers: Age of Ultron,2015.0,2010s,Action,"Robert Downey Jr., Chris Hemsworth, Mark Ruffalo",Joss Whedon,141.0,280.0,Blockbuster,73.0,77.0,1405.403694,1125.403694,4.019298907142858,401.92989071428576
+Funny People,2009.0,2000s,Comedy,"Adam Sandler, Seth Rogen, Leslie Mann",Judd Apatow,146.0,75.0,Mid-Budget,57.0,54.5,61.458982,-13.541018000000001,-0.18054690666666667,-18.054690666666666
+This Is 40,2012.0,2010s,Comedy,"Paul Rudd, Leslie Mann, Jason Segel",Judd Apatow,134.0,35.0,Mid-Budget,56.0,67.3,88.058786,53.058786,1.5159653142857141,151.5965314285714
+Trainwreck,2015.0,2010s,Comedy,"Amy Schumer, Bill Hader, Brie Larson",Judd Apatow,125.0,35.0,Mid-Budget,59.0,61.7,140.795793,105.795793,3.022736942857143,302.2736942857143
+Star Trek Beyond,2016.0,2010s,Action,"Chris Pine, Zachary Quinto, Karl Urban",Justin Lin,122.0,185.0,Blockbuster,66.0,75.1,343.471816,158.471816,0.8566044108108107,85.66044108108107
+Zero Dark Thirty,2012.0,2010s,Thriller,"Jessica Chastain, Jason Clarke, Mark Strong",Kathryn Bigelow,157.0,40.0,Mid-Budget,67.0,69.4,132.820716,92.820716,2.3205179,232.05179
+Little Man,2006.0,2000s,Comedy,"Marlon Wayans, Shawn Wayans, Kerry Washington",Keenen Ivory Wayans,98.0,64.0,Mid-Budget,53.0,67.4,101.595121,37.595121000000006,0.5874237656250001,58.74237656250001
+He's Just Not That Into You,2009.0,2000s,Comedy,"Ben Affleck, Jennifer Aniston, Drew Barrymore",Ken Kwapis,129.0,40.0,Mid-Budget,62.0,74.5,177.259441,137.259441,3.4314860250000003,343.14860250000004
+Big Miracle,2012.0,2010s,Adventure,"Drew Barrymore, John Krasinski, Kristen Bell",Ken Kwapis,107.0,40.0,Mid-Budget,66.0,66.5,24.719215,-15.280785000000002,-0.38201962500000003,-38.2019625
+Cinderella,2015.0,2010s,Romance,"Lily James, Cate Blanchett, Richard Madden",Kenneth Branagh,105.0,95.0,Mid-Budget,67.0,74.8,543.514353,448.514353,4.721203715789474,472.1203715789474
+Open Range,2003.0,2000s,Western,"Kevin Costner, Robert Duvall, Michael Gambon",Kevin Costner,139.0,22.0,Low-Budget,70.0,75.9,68.296293,46.296293000000006,2.104376954545455,210.4376954545455
+The Count of Monte Cristo,2002.0,2000s,Action,"Jim Caviezel, Guy Pearce, Richard Harris",Kevin Reynolds,131.0,35.0,Mid-Budget,73.0,83.2,75.395048,40.395048,1.1541442285714287,115.41442285714287
+Risen,2016.0,2010s,Action,"Tom Felton, Cliff Curtis, Joseph Fiennes",Kevin Reynolds,107.0,20.0,Low-Budget,57.0,53.2,46.069568,26.069567999999997,1.3034784,130.34784
+Guess Who,2005.0,2000s,Comedy,"Bernie Mac, Ashton Kutcher, Zoe Saldana",Kevin Rodney Sullivan,105.0,35.0,Mid-Budget,55.0,61.1,68.915888,33.915887999999995,0.9690253714285713,96.90253714285713
+Jay and Silent Bob Strike Back,2001.0,2000s,Comedy,"Kevin Smith, Jason Mewes, Ben Affleck",Kevin Smith,104.0,22.0,Low-Budget,64.0,72.4,33.788161,11.788161000000002,0.5358255000000001,53.582550000000005
+Jersey Girl,2004.0,2000s,Comedy,"Ben Affleck, Raquel Castro, Liv Tyler",Kevin Smith,102.0,35.0,Mid-Budget,58.0,49.4,36.098382,1.0983820000000009,0.031382342857142885,3.1382342857142884
+Clerks II,2006.0,2000s,Comedy,"Brian O'Halloran, Jeff Anderson, Jason Mewes",Kevin Smith,97.0,5.0,Low-Budget,69.0,63.9,26.888376,21.888376,4.3776752000000005,437.76752000000005
+Zack and Miri Make a Porno,2008.0,2000s,Comedy,"Seth Rogen, Elizabeth Banks, Jennifer Schwalbach Smith",Kevin Smith,102.0,24.0,Low-Budget,61.0,50.8,42.105111,18.105111,0.754379625,75.4379625
+Cop Out,2010.0,2010s,Action,"Bruce Willis, Tracy Morgan, Juan Carlos Hernández",Kevin Smith,107.0,30.0,Mid-Budget,53.0,53.4,55.583804,25.583804,0.8527934666666667,85.27934666666667
+Red State,2011.0,2010s,Horror,"Michael Parks, John Goodman, Melissa Leo",Kevin Smith,88.0,4.0,Low-Budget,59.0,65.3,1.104682,-2.895318,-0.7238295,-72.38295000000001
+Tusk,2014.0,2010s,Comedy,"Michael Parks, Justin Long, Haley Joel Osment",Kevin Smith,102.0,2.8,Low-Budget,51.0,62.0,1.826705,-0.9732949999999998,-0.3476053571428571,-34.76053571428571
+Carrie,2013.0,2010s,Drama,"Chloë Grace Moretz, Julianne Moore, Judy Greer",Kimberly Peirce,100.0,30.0,Mid-Budget,58.0,60.4,82.394288,52.394288,1.7464762666666667,174.64762666666667
+My Big Fat Greek Wedding 2,2016.0,2010s,Romance,"John Corbett, Elena Kampouris, Nia Vardalos",Kirk Jones,94.0,18.0,Low-Budget,55.0,66.8,88.923251,70.923251,3.940180611111111,394.0180611111111
+An Unfinished Life,2005.0,2000s,Drama,"Robert Redford, Jennifer Lopez, Morgan Freeman",Lasse Hallström,108.0,30.0,Mid-Budget,67.0,60.7,18.618284,-11.381716,-0.37939053333333334,-37.939053333333334
+The Hoax,2006.0,2000s,Comedy,"Richard Gere, Alfred Molina, Marcia Gay Harden",Lasse Hallström,116.0,25.0,Mid-Budget,64.0,55.8,11.772461,-13.227539,-0.52910156,-52.910156
+Hachi: A Dog's Tale,2009.0,2000s,Drama,"Richard Gere, Joan Allen, Jason Alexander",Lasse Hallström,93.0,16.0,Low-Budget,77.0,78.7,47.801389,31.801389,1.9875868125,198.75868125
+Dear John,2010.0,2010s,Drama,"Amanda Seyfried, Channing Tatum, Henry Thomas",Lasse Hallström,115.0,25.0,Low-Budget,66.0,70.3,114.977104,89.977104,3.59908416,359.908416
+Safe Haven,2013.0,2010s,Romance,"Julianne Hough, Josh Duhamel, Cobie Smulders",Lasse Hallström,115.0,28.0,Low-Budget,69.0,70.8,97.59414,69.59414,2.485505,248.5505
+The Hundred-Foot Journey,2014.0,2010s,Drama,"Helen Mirren, Manish Dayal, Om Puri",Lasse Hallström,122.0,22.0,Low-Budget,73.0,62.6,88.880821,66.880821,3.040037318181818,304.0037318181818
+xXx: State of the Union,2005.0,2000s,Action,"Ice Cube, Samuel L. Jackson, Willem Dafoe",Lee Tamahori,101.0,60.0,Mid-Budget,47.0,48.5,71.073932,11.073932,0.1845655333333333,18.456553333333332
+The Devil's Double,2011.0,2010s,Drama,"Dominic Cooper, Ludivine Sagnier, Raad Rawi",Lee Tamahori,109.0,19.1,Low-Budget,65.0,59.2,5.728213,-13.371787000000001,-0.7000935602094241,-70.00935602094242
+Live Free or Die Hard,2007.0,2000s,Action,"Bruce Willis, Justin Long, Timothy Olyphant",Len Wiseman,128.0,110.0,Blockbuster,64.0,70.0,383.531464,273.531464,2.486649672727273,248.6649672727273
+American Outlaws,2001.0,2000s,Action,"Colin Farrell, Scott Caan, Ali Larter",Les Mayfield,94.0,35.0,Mid-Budget,57.0,61.2,13.678913,-21.321087,-0.6091739142857142,-60.91739142857142
+The Matrix Revolutions,2003.0,2000s,Adventure,"Keanu Reeves, Laurence Fishburne, Carrie-Anne Moss",Lilly Wachowski,129.0,150.0,Blockbuster,64.0,60.4,424.988211,274.988211,1.8332547399999999,183.32547399999999
+The Matrix Reloaded,2003.0,2000s,Adventure,"Keanu Reeves, Carrie-Anne Moss, Laurence Fishburne",Lilly Wachowski,138.0,150.0,Blockbuster,67.0,65.9,738.599701,588.599701,3.9239980066666664,392.39980066666664
+Speed Racer,2008.0,2000s,Action,"Emile Hirsch, Christina Ricci, Matthew Fox",Lilly Wachowski,135.0,120.0,Blockbuster,57.0,52.6,93.945766,-26.054233999999994,-0.21711861666666663,-21.711861666666664
+Jupiter Ascending,2015.0,2010s,Science Fiction,"Mila Kunis, Channing Tatum, Sean Bean",Lilly Wachowski,124.0,176.000003,Blockbuster,52.0,53.6,183.987723,7.987719999999996,0.04538477195366864,4.538477195366864
+Transporter 2,2005.0,2000s,Action,"Jason Statham, Amber Valletta, Kate Nauta",Louis Leterrier,87.0,32.0,Mid-Budget,62.0,69.7,85.167639,53.167638999999994,1.6614887187499998,166.14887187499997
+The Incredible Hulk,2008.0,2000s,Science Fiction,"Edward Norton, Liv Tyler, Tim Roth",Louis Leterrier,114.0,150.0,Blockbuster,61.0,57.1,163.712074,13.712074000000001,0.09141382666666667,9.141382666666667
+Clash of the Titans,2010.0,2010s,Adventure,"Sam Worthington, Liam Neeson, Ralph Fiennes",Louis Leterrier,106.0,125.0,Blockbuster,56.0,61.0,232.713139,107.71313900000001,0.8617051120000001,86.1705112
+Now You See Me,2013.0,2010s,Thriller,"Jesse Eisenberg, Mark Ruffalo, Woody Harrelson",Louis Leterrier,115.0,75.0,Mid-Budget,73.0,71.8,117.698894,42.698893999999996,0.5693185866666666,56.931858666666656
+Arthur and the Invisibles,2006.0,2000s,Adventure,"Freddie Highmore, Mia Farrow, Ron Crawford",Luc Besson,94.0,86.0,Blockbuster,60.0,57.2,107.944236,21.944236000000004,0.25516553488372096,25.516553488372097
+Lucy,2014.0,2010s,Action,"Scarlett Johansson, Morgan Freeman, Choi Min-sik",Luc Besson,89.0,40.0,Mid-Budget,63.0,64.4,126.546825,86.546825,2.163670625,216.3670625
+Let's Be Cops,2014.0,2010s,Comedy,"Jake Johnson, Damon Wayans Jr., Nina Dobrev",Luke Greenfield,104.0,17.0,Low-Budget,64.0,59.8,136.621271,119.62127100000001,7.036545352941177,703.6545352941177
+Signs,2002.0,2000s,Drama,"Mel Gibson, Joaquin Phoenix, Rory Culkin",M. Night Shyamalan,106.0,72.0,Mid-Budget,64.0,62.7,408.247917,336.247917,4.670109958333333,467.01099583333325
+The Village,2004.0,2000s,Drama,"Bryce Dallas Howard, Joaquin Phoenix, Adrien Brody",M. Night Shyamalan,108.0,60.0,Mid-Budget,62.0,56.8,256.69752,196.69752,3.278292,327.8292
+Lady in the Water,2006.0,2000s,Drama,"Paul Giamatti, Jeffrey Wright, Bob Balaban",M. Night Shyamalan,110.0,75.0,Mid-Budget,53.0,66.8,42.285169,-32.714831,-0.4361977466666666,-43.61977466666666
+The Happening,2008.0,2000s,Thriller,"Mark Wahlberg, Zooey Deschanel, John Leguizamo",M. Night Shyamalan,91.0,60.0,Mid-Budget,49.0,51.2,163.403799,103.40379899999999,1.72339665,172.339665
+The Last Airbender,2010.0,2010s,Action,"Noah Ringer, Nicola Peltz, Jackson Rathbone",M. Night Shyamalan,103.0,150.0,Blockbuster,47.0,44.8,318.502923,168.502923,1.12335282,112.335282
+After Earth,2013.0,2010s,Science Fiction,"Jaden Smith, Will Smith, Sophie Okonedo",M. Night Shyamalan,100.0,130.0,Blockbuster,50.0,53.3,243.843127,113.84312700000001,0.8757163615384617,87.57163615384617
+The Visit,2015.0,2010s,Horror,"Olivia DeJonge, Ed Oxenbould, Kathryn Hahn",M. Night Shyamalan,94.0,5.0,Low-Budget,60.0,61.3,98.450062,93.450062,18.6900124,1869.00124
+Welcome Home Roscoe Jenkins,2008.0,2000s,Comedy,"Martin Lawrence, James Earl Jones, Margaret Avery",Malcolm D. Lee,114.0,35.0,Mid-Budget,57.0,57.7,43.650785,8.650784999999999,0.2471652857142857,24.71652857142857
+Scary Movie 5,2013.0,2010s,Comedy,"Simon Rex, Ashley Tisdale, Charlie Sheen",Malcolm D. Lee,86.0,20.0,Low-Budget,46.0,51.7,78.378744,58.378744,2.9189372,291.89372
+The Best Man Holiday,2013.0,2010s,Comedy,"Terrence Howard, Harold Perrineau, Morris Chestnut",Malcolm D. Lee,123.0,17.0,Low-Budget,67.0,73.5,71.625195,54.625195000000005,3.2132467647058824,321.32467647058826
+Stranger Than Fiction,2006.0,2000s,Comedy,"Will Ferrell, Maggie Gyllenhaal, Dustin Hoffman",Marc Forster,113.0,30.0,Mid-Budget,71.0,69.8,53.653224,23.653224,0.7884408,78.84408
+The Kite Runner,2007.0,2000s,Drama,"Khalid Abdalla, Atossa Leoni, Shaun Toub",Marc Forster,128.0,20.0,Low-Budget,73.0,71.5,73.276047,53.276047000000005,2.66380235,266.380235
+Quantum of Solace,2008.0,2000s,Adventure,"Daniel Craig, Olga Kurylenko, Mathieu Amalric",Marc Forster,106.0,200.0,Blockbuster,61.0,61.3,586.090727,386.090727,1.9304536350000001,193.0453635
+Machine Gun Preacher,2011.0,2010s,Action,"Gerard Butler, Michelle Monaghan, Kathy Baker",Marc Forster,129.0,30.0,Mid-Budget,64.0,52.2,2.527904,-27.472096,-0.9157365333333334,-91.57365333333334
+World War Z,2013.0,2010s,Action,"Brad Pitt, Mireille Enos, Abigail Hargrove",Marc Forster,116.0,200.0,Blockbuster,67.0,59.9,531.865,331.865,1.659325,165.9325
+Did You Hear About the Morgans?,2009.0,2000s,Comedy,"Hugh Grant, Sarah Jessica Parker, Mary Steenburgen",Marc Lawrence,103.0,58.0,Mid-Budget,51.0,61.2,85.28025,27.280249999999995,0.4703491379310344,47.03491379310344
+The Amazing Spider-Man 2,2014.0,2010s,Action,"Andrew Garfield, Emma Stone, Jamie Foxx",Marc Webb,142.0,200.0,Blockbuster,65.0,76.9,705.717432,505.71743200000003,2.5285871600000003,252.85871600000002
+Mean Girls,2004.0,2000s,Comedy,"Lindsay Lohan, Rachel McAdams, Tim Meadows",Mark Waters,97.0,17.0,Low-Budget,69.0,69.5,129.042871,112.04287099999999,6.590757117647058,659.0757117647058
+Just Like Heaven,2005.0,2000s,Comedy,"Reese Witherspoon, Mark Ruffalo, Donal Logue",Mark Waters,95.0,58.0,Mid-Budget,65.0,70.5,102.854431,44.854431000000005,0.7733522586206898,77.33522586206898
+The Spiderwick Chronicles,2008.0,2000s,Adventure,"Freddie Highmore, Mary-Louise Parker, Nick Nolte",Mark Waters,95.0,90.0,Blockbuster,63.0,66.9,162.839667,72.83966699999999,0.8093296333333332,80.93296333333332
+Mr. Popper's Penguins,2011.0,2010s,Comedy,"Jim Carrey, Carla Gugino, Madeline Carroll",Mark Waters,94.0,55.0,Mid-Budget,57.0,77.5,187.361754,132.361754,2.4065773454545454,240.65773454545453
+Vertical Limit,2000.0,2000s,Action,"Chris O'Donnell, Robin Tunney, Bill Paxton",Martin Campbell,124.0,75.0,Mid-Budget,59.0,67.7,215.663859,140.663859,1.87551812,187.55181199999998
+The Legend of Zorro,2005.0,2000s,Action,"Antonio Banderas, Catherine Zeta-Jones, Adrián Alonso Barona",Martin Campbell,129.0,75.0,Mid-Budget,59.0,60.2,142.400065,67.40006500000001,0.8986675333333335,89.86675333333335
+Casino Royale,2006.0,2000s,Adventure,"Daniel Craig, Eva Green, Mads Mikkelsen",Martin Campbell,144.0,150.0,Blockbuster,73.0,69.3,599.04596,449.04596000000004,2.9936397333333336,299.3639733333334
+Edge of Darkness,2010.0,2010s,Crime,"Mel Gibson, Ray Winstone, Danny Huston",Martin Campbell,117.0,80.0,Mid-Budget,62.0,54.4,74.901339,-5.098661000000007,-0.06373326250000008,-6.373326250000008
+Green Lantern,2011.0,2010s,Adventure,"Ryan Reynolds, Blake Lively, Peter Sarsgaard",Martin Campbell,114.0,200.0,Blockbuster,51.0,54.2,219.851172,19.85117199999999,0.09925585999999996,9.925585999999996
+The Age of Innocence,1993.0,1990s,Drama,"Daniel Day-Lewis, Michelle Pfeiffer, Winona Ryder",Martin Scorsese,139.0,34.0,Mid-Budget,70.0,67.5,32.25544,-1.7445599999999999,-0.051310588235294115,-5.131058823529411
+Casino,1995.0,1990s,Drama,"Robert De Niro, Sharon Stone, Joe Pesci",Martin Scorsese,178.0,52.0,Mid-Budget,78.0,71.5,116.112375,64.112375,1.2329302884615385,123.29302884615385
+Kundun,1997.0,1990s,Drama,"Tenzin Thuthob Tsarong, Tencho Gyalpo, Tsewang Migyur Khangsar",Martin Scorsese,134.0,28.0,Mid-Budget,68.0,66.1,5.684789,-22.315210999999998,-0.7969718214285714,-79.69718214285713
+Gangs of New York,2002.0,2000s,Drama,"Leonardo DiCaprio, Daniel Day-Lewis, Cameron Diaz",Martin Scorsese,167.0,100.0,Blockbuster,71.0,66.5,193.772504,93.772504,0.93772504,93.772504
+The Aviator,2004.0,2000s,Drama,"Leonardo DiCaprio, Cate Blanchett, Kate Beckinsale",Martin Scorsese,170.0,116.0,Blockbuster,70.0,82.1,102.0,-14.0,-0.1206896551724138,-12.068965517241379
+The Departed,2006.0,2000s,Drama,"Leonardo DiCaprio, Matt Damon, Jack Nicholson",Martin Scorsese,151.0,90.0,Blockbuster,79.0,86.3,289.847354,199.847354,2.2205261555555555,222.05261555555555
+Shutter Island,2010.0,2010s,Drama,"Leonardo DiCaprio, Mark Ruffalo, Ben Kingsley",Martin Scorsese,138.0,80.0,Mid-Budget,78.0,80.0,294.804195,214.804195,2.6850524375,268.50524375
+Hugo,2011.0,2010s,Adventure,"Ben Kingsley, Sacha Baron Cohen, Asa Butterfield",Martin Scorsese,126.0,170.0,Blockbuster,70.0,80.9,185.77016,15.770160000000004,0.09276564705882355,9.276564705882356
+The Wolf of Wall Street,2013.0,2010s,Crime,"Leonardo DiCaprio, Jonah Hill, Margot Robbie",Martin Scorsese,180.0,100.0,Mid-Budget,79.0,81.5,392.000694,292.000694,2.92000694,292.000694
+Dawn of the Planet of the Apes,2014.0,2010s,Science Fiction,"Andy Serkis, Jason Clarke, Gary Oldman",Matt Reeves,130.0,170.0,Blockbuster,73.0,69.8,710.644566,540.644566,3.180262152941177,318.0262152941177
+Kick-Ass,2010.0,2010s,Action,"Aaron Taylor-Johnson, Chloë Grace Moretz, Christopher Mintz-Plasse",Matthew Vaughn,117.0,28.0,Low-Budget,71.0,82.1,96.188903,68.188903,2.4353179642857143,243.53179642857143
+X-Men: First Class,2011.0,2010s,Action,"James McAvoy, Michael Fassbender, Jennifer Lawrence",Matthew Vaughn,132.0,160.0,Blockbuster,71.0,76.2,353.624124,193.624124,1.210150775,121.0150775
+We Are Marshall,2006.0,2000s,Drama,"Matthew McConaughey, Matthew Fox, Anthony Mackie",McG,124.0,65.0,Mid-Budget,67.0,62.8,43.545364,-21.454636,-0.3300713230769231,-33.00713230769231
+Terminator Salvation,2009.0,2000s,Action,"Christian Bale, Sam Worthington, Anton Yelchin",McG,115.0,200.0,Blockbuster,59.0,59.9,371.353001,171.353001,0.8567650050000001,85.6765005
+This Means War,2012.0,2010s,Action,"Reese Witherspoon, Chris Pine, Tom Hardy",McG,103.0,65.0,Mid-Budget,59.0,55.7,156.974557,91.974557,1.4149931846153847,141.49931846153848
+3 Days to Kill,2014.0,2010s,Action,"Kevin Costner, Amber Heard, Hailee Steinfeld",McG,113.0,28.0,Low-Budget,60.0,53.7,52.597999,24.597999,0.8784999642857143,87.84999642857143
+Apocalypto,2006.0,2000s,Action,"Rudy Youngblood, Raoul Max Trujillo, Gerardo Taracena",Mel Gibson,139.0,40.0,Mid-Budget,73.0,80.6,120.17529,80.17529,2.00438225,200.438225
+Enough,2002.0,2000s,Drama,"Jennifer Lopez, Billy Campbell, Juliette Lewis",Michael Apted,114.0,38.0,Mid-Budget,62.0,75.5,51.801187,13.801186999999999,0.36318913157894733,36.318913157894734
+The Chronicles of Narnia: The Voyage of the Dawn Treader,2010.0,2010s,Adventure,"Skandar Keynes, Georgie Henley, Simon Pegg",Michael Apted,113.0,155.0,Blockbuster,62.0,55.6,415.686217,260.686217,1.6818465612903226,168.18465612903225
+Armageddon,1998.0,1990s,Action,"Bruce Willis, Billy Bob Thornton, Ben Affleck",Michael Bay,151.0,140.0,Blockbuster,64.0,69.4,553.799566,413.799566,2.9557111857142857,295.57111857142854
+Pearl Harbor,2001.0,2000s,History,"Ben Affleck, Josh Hartnett, Kate Beckinsale",Michael Bay,183.0,140.0,Blockbuster,66.0,64.1,449.220945,309.220945,2.2087210357142855,220.87210357142854
+Bad Boys II,2003.0,2000s,Adventure,"Martin Lawrence, Will Smith, Jordi Mollà",Michael Bay,147.0,130.0,Blockbuster,63.0,62.1,273.339556,143.33955600000002,1.1026119692307694,110.26119692307694
+The Island,2005.0,2000s,Action,"Ewan McGregor, Scarlett Johansson, Djimon Hounsou",Michael Bay,136.0,126.0,Blockbuster,65.0,63.4,162.949164,36.949163999999996,0.2932473333333333,29.32473333333333
+Transformers,2007.0,2000s,Adventure,"Shia LaBeouf, Josh Duhamel, Megan Fox",Michael Bay,144.0,150.0,Blockbuster,66.0,62.8,709.70978,559.70978,3.7313985333333335,373.13985333333335
+Transformers: Revenge of the Fallen,2009.0,2000s,Science Fiction,"Shia LaBeouf, Megan Fox, Josh Duhamel",Michael Bay,150.0,150.0,Blockbuster,60.0,62.3,836.297228,686.297228,4.575314853333333,457.53148533333336
+Transformers: Dark of the Moon,2011.0,2010s,Action,"Shia LaBeouf, John Malkovich, Ken Jeong",Michael Bay,154.0,195.0,Blockbuster,61.0,58.0,1123.746996,928.7469960000001,4.762805107692308,476.2805107692308
+Pain & Gain,2013.0,2010s,Thriller,"Mark Wahlberg, Dwayne Johnson, Anthony Mackie",Michael Bay,130.0,25.0,Low-Budget,61.0,64.6,86.175291,61.175291,2.44701164,244.701164
+Transformers: Age of Extinction,2014.0,2010s,Science Fiction,"Mark Wahlberg, Stanley Tucci, Kelsey Grammer",Michael Bay,165.0,210.0,Blockbuster,58.0,59.7,1091.405097,881.4050970000001,4.1971671285714285,419.71671285714285
+13 Hours: The Secret Soldiers of Benghazi,2016.0,2010s,Action,"James Badge Dale, John Krasinski, Max Martini",Michael Bay,144.0,50.0,Mid-Budget,70.0,70.6,69.41137,19.411370000000005,0.3882274000000001,38.82274000000001
+City By The Sea,2002.0,2000s,Crime,"Robert De Niro, James Franco, Frances McDormand",Michael Caton-Jones,108.0,40.0,Mid-Budget,57.0,53.6,22.433915,-17.566085,-0.439152125,-43.9152125
+Basic Instinct 2,2006.0,2000s,Crime,"Sharon Stone, David Morrissey, Charlotte Rampling",Michael Caton-Jones,114.0,70.0,Mid-Budget,46.0,44.5,38.629478,-31.370522,-0.4481503142857143,-44.81503142857143
+Ali,2001.0,2000s,Drama,"Will Smith, Jamie Foxx, Jon Voight",Michael Mann,157.0,107.0,Blockbuster,67.0,73.5,87.713825,-19.286175,-0.1802446261682243,-18.02446261682243
+Collateral,2004.0,2000s,Drama,"Tom Cruise, Jamie Foxx, Jada Pinkett Smith",Michael Mann,120.0,65.0,Mid-Budget,70.0,75.0,217.764291,152.764291,2.3502198615384615,235.02198615384614
+Public Enemies,2009.0,2000s,History,"Christian Bale, Johnny Depp, Giovanni Ribisi",Michael Mann,140.0,80.0,Mid-Budget,65.0,61.1,214.10462,134.10462,1.67630775,167.630775
+Blackhat,2015.0,2010s,Crime,"Chris Hemsworth, Leehom Wang, Tang Wei",Michael Mann,133.0,70.0,Mid-Budget,51.0,53.6,17.75294,-52.247060000000005,-0.7463865714285715,-74.63865714285714
+Sicko,2007.0,2000s,Documentary,"Michael Moore, George W. Bush, Bill Clinton",Michael Moore,123.0,9.0,Low-Budget,73.0,79.5,24.538513,15.538512999999998,1.7265014444444442,172.6501444444444
+Capitalism: A Love Story,2009.0,2000s,Documentary,"Michael Moore, Thora Birch, William Black",Michael Moore,120.0,20.0,Low-Budget,70.0,62.0,17.436509,-2.563490999999999,-0.12817454999999994,-12.817454999999994
+The Green Hornet,2011.0,2010s,Action,"Seth Rogen, Jay Chou, Christoph Waltz",Michel Gondry,119.0,120.0,Blockbuster,55.0,60.3,227.817248,107.817248,0.8984770666666667,89.84770666666667
+The Rite,2011.0,2010s,Drama,"Anthony Hopkins, Colin O'Donoghue, Alice Braga",Mikael Håfström,114.0,37.0,Mid-Budget,58.0,56.0,96.047633,59.047633000000005,1.5958819729729732,159.5881972972973
+Escape Plan,2013.0,2010s,Action,"Sylvester Stallone, Arnold Schwarzenegger, Jim Caviezel",Mikael Håfström,115.0,50.0,Mid-Budget,67.0,72.4,122.915111,72.915111,1.45830222,145.830222
+Shrek Forever After,2010.0,2010s,Comedy,"Mike Myers, Eddie Murphy, Cameron Diaz",Mike Mitchell,93.0,165.0,Blockbuster,60.0,57.4,752.600867,587.600867,3.561217375757576,356.1217375757576
+Alvin and the Chipmunks: Chipwrecked,2011.0,2010s,Comedy,"Jason Lee, David Cross, Jenny Slate",Mike Mitchell,87.0,75.0,Mid-Budget,54.0,45.2,342.695435,267.695435,3.5692724666666664,356.92724666666663
+Harry Potter and the Goblet of Fire,2005.0,2000s,Adventure,"Daniel Radcliffe, Rupert Grint, Emma Watson",Mike Newell,157.0,150.0,Blockbuster,75.0,67.2,895.921036,745.921036,4.9728069066666665,497.28069066666666
+Love in the Time of Cholera,2007.0,2000s,Drama,"Javier Bardem, Unax Ugalde, Benjamin Bratt",Mike Newell,139.0,45.0,Mid-Budget,64.0,66.3,4.607608,-40.392392,-0.8976087111111112,-89.76087111111111
+Prince of Persia: The Sands of Time,2010.0,2010s,Adventure,"Jake Gyllenhaal, Gemma Arterton, Ben Kingsley",Mike Newell,116.0,150.0,Blockbuster,62.0,65.6,335.154643,185.15464300000002,1.2343642866666669,123.43642866666669
+Vanity Fair,2004.0,2000s,Drama,"Reese Witherspoon, James Purefoy, Jonathan Rhys Meyers",Mira Nair,141.0,23.0,Low-Budget,55.0,51.6,16.123851,-6.876149000000002,-0.2989630000000001,-29.89630000000001
+The Namesake,2006.0,2000s,Drama,"Kal Penn, Tabu, Irrfan Khan",Mira Nair,122.0,12.0,Low-Budget,68.0,73.8,20.138836,8.138836000000001,0.6782363333333334,67.82363333333335
+The Holiday,2006.0,2000s,Comedy,"Cameron Diaz, Kate Winslet, Jude Law",Nancy Meyers,136.0,85.0,Blockbuster,67.0,59.0,194.1687,109.1687,1.2843376470588235,128.43376470588234
+It's Complicated,2009.0,2000s,Comedy,"Meryl Streep, Alec Baldwin, Steve Martin",Nancy Meyers,121.0,85.0,Blockbuster,62.0,63.6,219.103655,134.103655,1.5776900588235294,157.76900588235293
+The Intern,2015.0,2010s,Comedy,"Robert De Niro, Anne Hathaway, Rene Russo",Nancy Meyers,121.0,35.0,Mid-Budget,71.0,65.7,194.564672,159.564672,4.558990628571428,455.89906285714284
+Michael Collins,1996.0,1990s,Drama,"Liam Neeson, Aidan Quinn, Stephen Rea",Neil Jordan,132.0,28.0,Mid-Budget,67.0,65.1,16.9,-11.100000000000001,-0.39642857142857146,-39.642857142857146
+The End of the Affair,1999.0,1990s,Drama,"Ralph Fiennes, Stephen Rea, Julianne Moore",Neil Jordan,102.0,23.0,Mid-Budget,66.0,68.3,10.827816,-12.172184,-0.5292253913043478,-52.92253913043478
+Ondine,2009.0,2000s,Drama,"Colin Farrell, Alicja Bachleda-Curuś, Dervla Kirwan",Neil Jordan,111.0,12.0,Low-Budget,65.0,61.8,1.644755,-10.355245,-0.8629370833333333,-86.29370833333333
+Chappie,2015.0,2010s,Crime,"Sharlto Copley, Dev Patel, Ninja",Neill Blomkamp,120.0,49.0,Mid-Budget,66.0,65.7,104.399548,55.399547999999996,1.1306030204081632,113.06030204081632
+The History Boys,2006.0,2000s,Comedy,"Samuel Anderson, Dominic Cooper, James Corden",Nicholas Hytner,109.0,4.0,Low-Budget,66.0,74.0,13.401952,9.401952,2.350488,235.0488
+The Five-Year Engagement,2012.0,2010s,Comedy,"Jason Segel, Emily Blunt, Chris Pratt",Nicholas Stoller,124.0,30.0,Mid-Budget,57.0,55.5,53.909751,23.909751,0.7969917,79.69917
+Neighbors,2014.0,2010s,Comedy,"Seth Rogen, Zac Efron, Rose Byrne",Nicholas Stoller,96.0,18.0,Low-Budget,62.0,69.0,268.1574,250.1574,13.897633333333333,1389.7633333333333
+Neighbors 2: Sorority Rising,2016.0,2010s,Comedy,"Seth Rogen, Rose Byrne, Zac Efron",Nicholas Stoller,91.0,35.0,Mid-Budget,56.0,51.2,108.758521,73.758521,2.1073863142857143,210.73863142857144
+My Sister's Keeper,2009.0,2000s,Drama,"Cameron Diaz, Alec Baldwin, Abigail Breslin",Nick Cassavetes,109.0,30.0,Mid-Budget,71.0,76.2,95.714875,65.714875,2.1904958333333338,219.04958333333337
+The Other Woman,2014.0,2010s,Comedy,"Cameron Diaz, Leslie Mann, Kate Upton",Nick Cassavetes,109.0,40.0,Mid-Budget,62.0,72.6,196.781193,156.781193,3.919529825,391.9529825
+The Neon Demon,2016.0,2010s,Thriller,"Elle Fanning, Karl Glusman, Jena Malone",Nicolas Winding Refn,117.0,7.0,Low-Budget,64.0,51.2,1.333124,-5.666876,-0.8095537142857143,-80.95537142857142
+Metallica: Through the Never,2013.0,2010s,Music,"Dane DeHaan, Mackenzie Gray, James Hetfield",Nimród Antal,93.0,18.0,Low-Budget,67.0,64.2,7.972967,-10.027033,-0.5570573888888889,-55.70573888888889
+Nixon,1995.0,1990s,History,"Anthony Hopkins, Joan Allen, Powers Boothe",Oliver Stone,192.0,44.0,Mid-Budget,71.0,76.5,13.681765,-30.318235,-0.6890507954545455,-68.90507954545456
+Any Given Sunday,1999.0,1990s,Drama,"Al Pacino, Cameron Diaz, Dennis Quaid",Oliver Stone,163.0,55.0,Mid-Budget,68.0,68.8,100.230832,45.23083200000001,0.8223787636363638,82.23787636363637
+Alexander,2004.0,2000s,War,"Colin Farrell, Angelina Jolie, Val Kilmer",Oliver Stone,175.0,155.0,Blockbuster,56.0,60.2,167.298192,12.298192,0.07934317419354839,7.934317419354839
+World Trade Center,2006.0,2000s,Drama,"Nicolas Cage, Maria Bello, Maggie Gyllenhaal",Oliver Stone,128.0,63.0,Mid-Budget,59.0,57.4,162.945894,99.94589400000001,1.586442761904762,158.6442761904762
+W.,2008.0,2000s,Drama,"Josh Brolin, Elizabeth Banks, Ellen Burstyn",Oliver Stone,131.0,25.1,Mid-Budget,61.0,63.5,29.506464,4.406464,0.17555633466135456,17.555633466135458
+Wall Street: Money Never Sleeps,2010.0,2010s,Drama,"Michael Douglas, Shia LaBeouf, Josh Brolin",Oliver Stone,133.0,70.0,Mid-Budget,58.0,59.1,134.748021,64.748021,0.9249717285714285,92.49717285714286
+Savages,2012.0,2010s,Crime,"Blake Lively, Taylor Kitsch, Aaron Taylor-Johnson",Oliver Stone,131.0,45.0,Mid-Budget,62.0,71.0,82.966152,37.966151999999994,0.8436922666666665,84.36922666666665
+Taken 3,2014.0,2010s,Thriller,"Liam Neeson, Forest Whitaker, Maggie Grace",Olivier Megaton,109.0,48.0,Mid-Budget,61.0,64.5,325.771424,277.771424,5.7869046666666675,578.6904666666668
+Drive Angry,2011.0,2010s,Fantasy,"Nicolas Cage, Amber Heard, William Fichtner",Patrick Lussier,105.0,50.0,Mid-Budget,53.0,57.0,28.931401,-21.068599,-0.42137198,-42.137198
+Ghostbusters,2016.0,2010s,Action,"Melissa McCarthy, Kristen Wiig, Kate McKinnon",Paul Feig,116.0,144.0,Blockbuster,53.0,52.5,229.147509,85.14750900000001,0.5913021458333334,59.13021458333334
+The Bourne Ultimatum,2007.0,2000s,Action,"Matt Damon, Julia Stiles, David Strathairn",Paul Greengrass,115.0,70.0,Mid-Budget,73.0,72.1,442.824138,372.824138,5.326059114285714,532.6059114285714
+Green Zone,2010.0,2010s,War,"Matt Damon, Greg Kinnear, Brendan Gleeson",Paul Greengrass,115.0,100.0,Mid-Budget,64.0,63.4,94.882889,-5.117110999999994,-0.05117110999999994,-5.117110999999994
+Captain Phillips,2013.0,2010s,Action,"Tom Hanks, Catherine Keener, Max Martini",Paul Greengrass,134.0,55.0,Mid-Budget,76.0,80.4,95.0,40.0,0.7272727272727273,72.72727272727273
+Jason Bourne,2016.0,2010s,Action,"Matt Damon, Alicia Vikander, Tommy Lee Jones",Paul Greengrass,123.0,120.0,Blockbuster,59.0,58.5,415.484914,295.484914,2.4623742833333333,246.23742833333333
+The Next Three Days,2010.0,2010s,Romance,"Russell Crowe, Elizabeth Banks, Brian Dennehy",Paul Haggis,133.0,30.0,Mid-Budget,69.0,72.7,51.148651,21.148651,0.7049550333333333,70.49550333333333
+Victor Frankenstein,2015.0,2010s,Drama,"James McAvoy, Daniel Radcliffe, Jessica Brown Findlay",Paul McGuigan,109.0,40.0,Mid-Budget,56.0,70.5,34.227298,-5.772702000000002,-0.14431755000000007,-14.431755000000008
+Punch-Drunk Love,2002.0,2000s,Comedy,"Adam Sandler, Emily Watson, Philip Seymour Hoffman",Paul Thomas Anderson,95.0,25.0,Mid-Budget,69.0,76.2,17.0,-8.0,-0.32,-32.0
+There Will Be Blood,2007.0,2000s,Drama,"Daniel Day-Lewis, Paul Dano, Dillon Freasier",Paul Thomas Anderson,158.0,25.0,Mid-Budget,79.0,79.0,77.208711,52.208710999999994,2.08834844,208.83484399999998
+The Master,2012.0,2010s,Drama,"Joaquin Phoenix, Philip Seymour Hoffman, Amy Adams",Paul Thomas Anderson,137.0,32.0,Mid-Budget,70.0,79.2,28.25806,-3.7419399999999996,-0.11693562499999999,-11.693562499999999
+Inherent Vice,2014.0,2010s,Comedy,"Joaquin Phoenix, Josh Brolin, Owen Wilson",Paul Thomas Anderson,148.0,20.0,Low-Budget,65.0,64.6,11.110975,-8.889025,-0.44445125,-44.445125000000004
+Starship Troopers,1997.0,1990s,Adventure,"Casper Van Dien, Dina Meyer, Denise Richards",Paul Verhoeven,129.0,105.0,Blockbuster,67.0,56.8,121.214377,16.214377,0.1544226380952381,15.44226380952381
+Hollow Man,2000.0,2000s,Action,"Kevin Bacon, Elisabeth Shue, Josh Brolin",Paul Verhoeven,112.0,95.0,Blockbuster,56.0,52.0,190.213455,95.21345500000001,1.0022468947368421,100.22468947368421
+Black Book,2006.0,2000s,Drama,"Carice van Houten, Sebastian Koch, Thom Hoffman",Paul Verhoeven,145.0,21.0,Low-Budget,72.0,62.8,26.193068,5.193068,0.2472889523809524,24.728895238095237
+Soldier,1998.0,1990s,Action,"Kurt Russell, Jason Scott Lee, Jason Isaacs",Paul W.S. Anderson,99.0,75.0,Blockbuster,61.0,60.9,14.567883,-60.432117,-0.80576156,-80.576156
+Resident Evil,2002.0,2000s,Horror,"Milla Jovovich, Michelle Rodriguez, Eric Mabius",Paul W.S. Anderson,100.0,33.0,Mid-Budget,64.0,66.1,102.984862,69.984862,2.120753393939394,212.0753393939394
+AVP: Alien vs. Predator,2004.0,2000s,Adventure,"Sanaa Lathan, Raoul Bova, Ewen Bremner",Paul W.S. Anderson,101.0,70.0,Mid-Budget,55.0,67.1,171.183863,101.183863,1.4454837571428572,144.54837571428573
+Death Race,2008.0,2000s,Action,"Jason Statham, Joan Allen, Ian McShane",Paul W.S. Anderson,105.0,45.0,Mid-Budget,60.0,64.0,73.762516,28.762516000000005,0.6391670222222223,63.916702222222234
+Resident Evil: Afterlife,2010.0,2010s,Action,"Milla Jovovich, Wentworth Miller, Ali Larter",Paul W.S. Anderson,97.0,60.0,Mid-Budget,58.0,58.7,300.228084,240.22808400000002,4.0038014,400.38014000000004
+The Three Musketeers,2011.0,2010s,Adventure,"Milla Jovovich, Orlando Bloom, Logan Lerman",Paul W.S. Anderson,110.0,75.0,Mid-Budget,56.0,63.0,132.274484,57.274484,0.7636597866666667,76.36597866666666
+Resident Evil: Retribution,2012.0,2010s,Action,"Milla Jovovich, Sienna Guillory, Michelle Rodriguez",Paul W.S. Anderson,95.0,65.0,Mid-Budget,56.0,44.7,240.159255,175.159255,2.6947577692307694,269.4757769230769
+Pompeii,2014.0,2010s,Action,"Kit Harington, Carrie-Anne Moss, Emily Browning",Paul W.S. Anderson,105.0,130.0,Blockbuster,52.0,55.4,117.831631,-12.168368999999998,-0.09360283846153845,-9.360283846153845
+Little Fockers,2010.0,2010s,Comedy,"Robert De Niro, Ben Stiller, Owen Wilson",Paul Weitz,98.0,100.0,Mid-Budget,54.0,60.6,310.650585,210.65058499999998,2.1065058499999996,210.65058499999995
+Admission,2013.0,2010s,Comedy,"Tina Fey, Paul Rudd, Michael Sheen",Paul Weitz,107.0,13.0,Low-Budget,54.0,47.1,18.0,5.0,0.38461538461538464,38.46153846153847
+Riding in Cars with Boys,2001.0,2000s,Comedy,"Drew Barrymore, Steve Zahn, Adam Garcia",Penny Marshall,132.0,48.0,Mid-Budget,65.0,73.9,35.743308,-12.256692000000001,-0.25534775000000004,-25.534775000000003
+Inside Out,2015.0,2010s,Drama,"Amy Poehler, Phyllis Smith, Richard Kind",Pete Docter,94.0,175.0,Blockbuster,80.0,84.0,857.611174,682.611174,3.90063528,390.063528
+The Kingdom,2007.0,2000s,Thriller,"Jamie Foxx, Jennifer Garner, Chris Cooper",Peter Berg,110.0,70.0,Mid-Budget,65.0,64.5,86.658558,16.658558,0.23797939999999998,23.797939999999997
+Hancock,2008.0,2000s,Fantasy,"Will Smith, Charlize Theron, Jason Bateman",Peter Berg,92.0,150.0,Blockbuster,62.0,67.8,624.029371,474.02937099999997,3.1601958066666667,316.0195806666667
+Battleship,2012.0,2010s,Thriller,"Taylor Kitsch, Alexander Skarsgård, Rihanna",Peter Berg,131.0,209.0,Blockbuster,55.0,70.6,303.025485,94.025485,0.4498827033492823,44.98827033492823
+Lone Survivor,2013.0,2010s,Action,"Mark Wahlberg, Taylor Kitsch, Emile Hirsch",Peter Berg,121.0,40.0,Mid-Budget,74.0,77.1,149.295601,109.295601,2.732390025,273.23900249999997
+Shall We Dance?,2004.0,2000s,Drama,"Richard Gere, Jennifer Lopez, Susan Sarandon",Peter Chelsom,107.0,50.0,Mid-Budget,59.0,62.5,170.12846,120.12845999999999,2.4025692,240.25691999999998
+Hannah Montana: The Movie,2009.0,2000s,Comedy,"Miley Cyrus, Billy Ray Cyrus, Emily Osment",Peter Chelsom,102.0,35.0,Mid-Budget,60.0,59.2,155.545279,120.545279,3.4441508285714284,344.41508285714286
+Johnny English,2003.0,2000s,Adventure,"Rowan Atkinson, John Malkovich, Natalie Imbruglia",Peter Howitt,88.0,40.0,Mid-Budget,60.0,56.9,160.583018,120.58301800000001,3.01457545,301.45754500000004
+Laws of Attraction,2004.0,2000s,Action,"Pierce Brosnan, Julianne Moore, Michael Sheen",Peter Howitt,90.0,28.0,Mid-Budget,56.0,63.0,30.016165,2.016165000000001,0.07200589285714289,7.200589285714289
+End of Days,1999.0,1990s,Action,"Arnold Schwarzenegger, Gabriel Byrne, Kevin Pollak",Peter Hyams,121.0,100.0,Blockbuster,55.0,51.9,211.989043,111.98904300000001,1.11989043,111.98904300000001
+The Musketeer,2001.0,2000s,Action,"Catherine Deneuve, Mena Suvari, Stephen Rea",Peter Hyams,104.0,40.0,Mid-Budget,52.0,54.4,27.053815,-12.946185,-0.323654625,-32.3654625
+A Sound of Thunder,2005.0,2000s,Thriller,"Heike Makatsch, Armin Rohde, David Oyelowo",Peter Hyams,110.0,80.0,Mid-Budget,48.0,47.1,5.98964,-74.01036,-0.9251295,-92.51295
+The Lord of the Rings: The Two Towers,2002.0,2000s,Adventure,"Elijah Wood, Ian McKellen, Viggo Mortensen",Peter Jackson,179.0,79.0,Mid-Budget,80.0,84.9,926.2874,847.2874,10.725156962025316,1072.5156962025317
+The Lord of the Rings: The Return of the King,2003.0,2000s,Adventure,"Elijah Wood, Ian McKellen, Viggo Mortensen",Peter Jackson,201.0,94.0,Blockbuster,81.0,85.0,1118.888979,1024.888979,10.903074244680852,1090.3074244680852
+King Kong,2005.0,2000s,Adventure,"Naomi Watts, Jack Black, Adrien Brody",Peter Jackson,187.0,207.0,Blockbuster,66.0,74.2,550.0,343.0,1.6570048309178744,165.70048309178745
+The Lovely Bones,2009.0,2000s,Fantasy,"Rachel Weisz, Mark Wahlberg, Susan Sarandon",Peter Jackson,136.0,65.0,Mid-Budget,66.0,64.9,93.525586,28.525586000000004,0.4388551692307693,43.88551692307693
+The Hobbit: An Unexpected Journey,2012.0,2010s,Adventure,"Ian McKellen, Martin Freeman, Richard Armitage",Peter Jackson,169.0,250.0,Blockbuster,70.0,70.4,1021.103568,771.103568,3.084414272,308.4414272
+The Hobbit: The Desolation of Smaug,2013.0,2010s,Adventure,"Martin Freeman, Ian McKellen, Richard Armitage",Peter Jackson,161.0,250.0,Blockbuster,76.0,72.1,958.4,708.4,2.8336,283.36
+The Hobbit: The Battle of the Five Armies,2014.0,2010s,Action,"Martin Freeman, Ian McKellen, Richard Armitage",Peter Jackson,144.0,250.0,Blockbuster,71.0,70.3,956.019788,706.019788,2.824079152,282.4079152
+The Longest Yard,2005.0,2000s,Comedy,"Adam Sandler, Chris Rock, Burt Reynolds",Peter Segal,113.0,82.0,Mid-Budget,62.0,66.3,190.320568,108.32056800000001,1.320982536585366,132.0982536585366
+Get Smart,2008.0,2000s,Action,"Steve Carell, Anne Hathaway, Dwayne Johnson",Peter Segal,110.0,80.0,Mid-Budget,60.0,66.5,230.685453,150.685453,1.8835681625,188.35681625
+Grudge Match,2013.0,2010s,Comedy,"Robert De Niro, Sylvester Stallone, Alan Arkin",Peter Segal,113.0,40.0,Mid-Budget,60.0,56.5,44.90726,4.907260000000001,0.12268150000000003,12.268150000000002
+Yes Man,2008.0,2000s,Comedy,"Jim Carrey, Zooey Deschanel, Rhys Darby",Peyton Reed,104.0,70.0,Mid-Budget,64.0,71.2,225.990978,155.990978,2.228442542857143,222.8442542857143
+Ant-Man,2015.0,2010s,Science Fiction,"Paul Rudd, Michael Douglas, Evangeline Lilly",Peyton Reed,117.0,130.0,Blockbuster,70.0,80.1,519.311965,389.311965,2.994707423076923,299.47074230769226
+The Lego Movie,2014.0,2010s,Adventure,"Chris Pratt, Will Ferrell, Elizabeth Banks",Phil Lord,100.0,60.0,Mid-Budget,75.0,79.5,469.160692,409.160692,6.8193448666666665,681.9344866666667
+22 Jump Street,2014.0,2010s,Crime,"Jonah Hill, Channing Tatum, Dave Franco",Phil Lord,112.0,50.0,Mid-Budget,70.0,83.3,188.441614,138.441614,2.76883228,276.883228
+The Saint,1997.0,1990s,Thriller,"Val Kilmer, Elisabeth Shue, Rade Serbedzija",Phillip Noyce,116.0,68.0,Blockbuster,59.0,56.4,118.063304,50.063304,0.7362250588235294,73.62250588235294
+The Bone Collector,1999.0,1990s,Drama,"Denzel Washington, Angelina Jolie, Queen Latifah",Phillip Noyce,118.0,73.0,Blockbuster,65.0,59.5,151.493655,78.49365499999999,1.0752555479452053,107.52555479452053
+The Quiet American,2002.0,2000s,Drama,"Michael Caine, Brendan Fraser, Đỗ Thị Hải Yến",Phillip Noyce,101.0,30.0,Mid-Budget,64.0,55.3,27.674124,-2.325876000000001,-0.07752920000000003,-7.752920000000003
+Salt,2010.0,2010s,Action,"Angelina Jolie, Liev Schreiber, Chiwetel Ejiofor",Phillip Noyce,100.0,110.0,Blockbuster,62.0,73.0,293.329073,183.329073,1.6666279363636363,166.66279363636363
+The Giver,2014.0,2010s,Drama,"Jeff Bridges, Meryl Streep, Brenton Thwaites",Phillip Noyce,94.0,25.0,Low-Budget,64.0,69.9,66.980456,41.980456000000004,1.6792182400000002,167.92182400000002
+The Gunman,2015.0,2010s,Action,"Sean Penn, Jasmine Trinca, Javier Bardem",Pierre Morel,115.0,40.0,Mid-Budget,55.0,56.7,13.644292,-26.355708,-0.6588927,-65.88927
+Jackie Brown,1997.0,1990s,Comedy,"Pam Grier, Samuel L. Jackson, Robert Forster",Quentin Tarantino,154.0,12.0,Low-Budget,73.0,76.7,39.673162,27.673161999999998,2.306096833333333,230.60968333333332
+Kill Bill: Vol. 1,2003.0,2000s,Action,"Uma Thurman, Lucy Liu, Vivica A. Fox",Quentin Tarantino,111.0,30.0,Mid-Budget,77.0,72.2,180.949,150.949,5.031633333333334,503.16333333333336
+Kill Bill: Vol. 2,2004.0,2000s,Action,"Uma Thurman, David Carradine, Daryl Hannah",Quentin Tarantino,136.0,30.0,Mid-Budget,76.0,92.7,152.159461,122.159461,4.071982033333333,407.19820333333325
+Inglourious Basterds,2009.0,2000s,Drama,"Brad Pitt, Mélanie Laurent, Christoph Waltz",Quentin Tarantino,153.0,70.0,Mid-Budget,79.0,81.8,319.13105,249.13105000000002,3.559015,355.9015
+Django Unchained,2012.0,2010s,Drama,"Jamie Foxx, Christoph Waltz, Leonardo DiCaprio",Quentin Tarantino,165.0,100.0,Mid-Budget,78.0,80.7,425.368238,325.368238,3.2536823800000003,325.368238
+The Hateful Eight,2015.0,2010s,Crime,"Samuel L. Jackson, Kurt Russell, Jennifer Jason Leigh",Quentin Tarantino,167.0,44.0,Mid-Budget,76.0,82.4,155.760117,111.76011700000001,2.5400026590909093,254.00026590909093
+Beverly Hills Chihuahua,2008.0,2000s,Adventure,"Drew Barrymore, Piper Perabo, Andy García",Raja Gosnell,91.0,20.0,Low-Budget,49.0,53.9,149.281606,129.281606,6.464080300000001,646.40803
+The Smurfs,2011.0,2010s,Animation,"Hank Azaria, Neil Patrick Harris, Jayma Mays",Raja Gosnell,103.0,110.0,Blockbuster,55.0,58.3,563.749323,453.749323,4.124993845454545,412.4993845454545
+The Smurfs 2,2013.0,2010s,Fantasy,"Hank Azaria, Neil Patrick Harris, Brendan Gleeson",Raja Gosnell,105.0,105.0,Blockbuster,55.0,52.3,347.434178,242.43417799999997,2.308896933333333,230.8896933333333
+Heaven is for Real,2014.0,2010s,Drama,"Greg Kinnear, Kelly Reilly, Connor Corum",Randall Wallace,99.0,12.0,Low-Budget,60.0,64.8,101.332962,89.332962,7.4444135,744.4413499999999
+Central Intelligence,2016.0,2010s,Action,"Dwayne Johnson, Kevin Hart, Amy Ryan",Rawson Marshall Thurber,107.0,50.0,Mid-Budget,62.0,75.3,216.972543,166.972543,3.33945086,333.945086
+Cliffhanger,1993.0,1990s,Action,"Sylvester Stallone, John Lithgow, Michael Rooker",Renny Harlin,112.0,70.0,Blockbuster,61.0,71.1,255.000211,185.000211,2.642860157142857,264.2860157142857
+Cutthroat Island,1995.0,1990s,Action,"Geena Davis, Matthew Modine, Frank Langella",Renny Harlin,119.0,98.0,Blockbuster,57.0,68.6,10.017322,-87.98267799999999,-0.8977824285714285,-89.77824285714286
+The Long Kiss Goodnight,1996.0,1990s,Crime,"Geena Davis, Samuel L. Jackson, Yvonne Zima",Renny Harlin,120.0,65.0,Mid-Budget,65.0,63.9,89.456761,24.456761,0.3762578615384615,37.62578615384615
+Deep Blue Sea,1999.0,1990s,Action,"Thomas Jane, Saffron Burrows, LL Cool J",Renny Harlin,105.0,60.0,Mid-Budget,56.0,52.1,73.648228,13.648228000000003,0.22747046666666673,22.747046666666673
+Driven,2001.0,2000s,Action,"Kip Pardue, Robert Sean Leonard, Til Schweiger",Renny Harlin,116.0,94.0,Blockbuster,45.0,46.2,54.744738,-39.255262,-0.417609170212766,-41.7609170212766
+Exorcist: The Beginning,2004.0,2000s,Horror,"Stellan Skarsgård, Izabella Scorupco, James D'Arcy",Renny Harlin,114.0,80.0,Mid-Budget,47.0,49.3,78.000586,-1.9994140000000016,-0.02499267500000002,-2.499267500000002
+Mindhunters,2004.0,2000s,Mystery,"LL Cool J, Jonny Lee Miller, Kathryn Morris",Renny Harlin,106.0,27.0,Mid-Budget,63.0,71.6,21.148829,-5.851171000000001,-0.21671003703703706,-21.671003703703708
+The Covenant,2006.0,2000s,Action,"Steven Strait, Laura Ramsey, Jessica Lucas",Renny Harlin,97.0,20.0,Low-Budget,52.0,43.8,37.597471,17.597471,0.8798735499999999,87.987355
+12 Rounds,2009.0,2000s,Action,"John Cena, Aidan Gillen, Ashley Scott",Renny Harlin,108.0,20.0,Low-Budget,57.0,68.2,17.280326,-2.7196740000000013,-0.13598370000000007,-13.598370000000006
+The Legend of Hercules,2014.0,2010s,Action,"Kellan Lutz, Liam McIntyre, Gaia Weiss",Renny Harlin,99.0,70.0,Mid-Budget,44.0,45.1,61.279452,-8.720548,-0.12457925714285716,-12.457925714285716
+Assassins,1995.0,1990s,Action,"Sylvester Stallone, Antonio Banderas, Julianne Moore",Richard Donner,132.0,50.0,Mid-Budget,60.0,59.4,30.303072,-19.696928,-0.39393856,-39.393856
+Conspiracy Theory,1997.0,1990s,Action,"Mel Gibson, Julia Roberts, Patrick Stewart",Richard Donner,135.0,75.0,Blockbuster,65.0,60.9,136.982834,61.982834,0.8264377866666667,82.64377866666666
+Lethal Weapon 4,1998.0,1990s,Action,"Mel Gibson, Danny Glover, Joe Pesci",Richard Donner,127.0,140.0,Blockbuster,63.0,55.1,285.444603,145.44460299999997,1.0388900214285712,103.88900214285712
+Timeline,2003.0,2000s,Action,"Paul Walker, Frances O'Connor, Gerard Butler",Richard Donner,116.0,80.0,Mid-Budget,54.0,60.9,19.480739,-60.519261,-0.7564907625,-75.64907625000001
+16 Blocks,2006.0,2000s,Action,"Bruce Willis, Yasiin Bey, David Morse",Richard Donner,105.0,55.0,Mid-Budget,62.0,64.4,65.664721,10.664721,0.19390401818181818,19.390401818181818
+Freedom Writers,2007.0,2000s,Crime,"Hilary Swank, Scott Glenn, Imelda Staunton",Richard LaGravenese,123.0,21.0,Low-Budget,75.0,69.3,41.170784,20.170783999999998,0.9605135238095237,96.05135238095237
+Beautiful Creatures,2013.0,2010s,Fantasy,"Alden Ehrenreich, Alice Englert, Jeremy Irons",Richard LaGravenese,124.0,60.0,Mid-Budget,56.0,50.2,60.052138,0.05213799999999935,0.0008689666666666559,0.0868966666666656
+The Newton Boys,1998.0,1990s,Crime,"Matthew McConaughey, Skeet Ulrich, Ethan Hawke",Richard Linklater,113.0,27.0,Mid-Budget,59.0,59.0,76.0,49.0,1.8148148148148149,181.4814814814815
+School of Rock,2003.0,2000s,Comedy,"Jack Black, Joan Cusack, Mike White",Richard Linklater,108.0,35.0,Mid-Budget,67.0,79.0,131.282949,96.282949,2.7509414,275.09414
+A Scanner Darkly,2006.0,2000s,Animation,"Keanu Reeves, Winona Ryder, Woody Harrelson",Richard Linklater,100.0,8.7,Low-Budget,68.0,68.4,7.659918,-1.040081999999999,-0.1195496551724137,-11.95496551724137
+Me and Orson Welles,2009.0,2000s,Comedy,"Zac Efron, Claire Danes, Christian McKay",Richard Linklater,114.0,25.0,Mid-Budget,66.0,59.0,2.336172,-22.663828,-0.90655312,-90.655312
+Bernie,2012.0,2010s,Comedy,"Jack Black, Shirley MacLaine, Matthew McConaughey",Richard Linklater,100.0,5.0,Low-Budget,65.0,65.5,9.20647,4.2064699999999995,0.8412939999999999,84.12939999999999
+Before Midnight,2013.0,2010s,Romance,"Ethan Hawke, Julie Delpy, Seamus Davey-Fitzpatrick",Richard Linklater,108.0,3.0,Low-Budget,74.0,74.4,11.176469,8.176469,2.725489666666667,272.5489666666667
+Boyhood,2014.0,2010s,Drama,"Ellar Coltrane, Patricia Arquette, Ethan Hawke",Richard Linklater,164.0,4.0,Low-Budget,75.0,60.8,44.349,40.349,10.08725,1008.7249999999999
+Our Family Wedding,2010.0,2010s,Comedy,"Forest Whitaker, America Ferrera, Carlos Mencia",Rick Famuyiwa,103.0,14.0,Low-Budget,57.0,58.7,21.409028,7.409027999999999,0.5292162857142857,52.92162857142857
+Gladiator,2000.0,2000s,Action,"Russell Crowe, Joaquin Phoenix, Connie Nielsen",Ridley Scott,155.0,103.0,Blockbuster,79.0,79.6,457.640427,354.640427,3.4431109417475727,344.3110941747573
+Black Hawk Down,2001.0,2000s,Action,"Josh Hartnett, Ewan McGregor, Jason Isaacs",Ridley Scott,144.0,92.0,Blockbuster,72.0,78.2,172.989651,80.98965100000001,0.880322293478261,88.0322293478261
+Kingdom of Heaven,2005.0,2000s,Drama,"Orlando Bloom, Eva Green, Jeremy Irons",Ridley Scott,144.0,130.0,Blockbuster,66.0,79.1,211.643158,81.643158,0.6280242923076923,62.80242923076923
+A Good Year,2006.0,2000s,Comedy,"Russell Crowe, Marion Cotillard, Albert Finney",Ridley Scott,118.0,35.0,Mid-Budget,65.0,73.8,42.064105,7.064104999999998,0.20183157142857136,20.183157142857137
+American Gangster,2007.0,2000s,Drama,"Denzel Washington, Russell Crowe, Chiwetel Ejiofor",Ridley Scott,157.0,100.0,Blockbuster,74.0,74.4,266.465037,166.465037,1.66465037,166.465037
+Body of Lies,2008.0,2000s,Action,"Leonardo DiCaprio, Russell Crowe, Mark Strong",Ridley Scott,128.0,70.0,Mid-Budget,65.0,60.4,113.280098,43.280097999999995,0.6182871142857143,61.828711428571424
+Robin Hood,2010.0,2010s,Action,"Russell Crowe, Cate Blanchett, Max von Sydow",Ridley Scott,140.0,200.0,Blockbuster,62.0,79.4,310.66954,110.66953999999998,0.5533476999999999,55.33476999999999
+Prometheus,2012.0,2010s,Science Fiction,"Noomi Rapace, Michael Fassbender, Guy Pearce",Ridley Scott,124.0,130.0,Blockbuster,63.0,65.4,403.170142,273.170142,2.1013087846153846,210.13087846153846
+The Counselor,2013.0,2010s,Thriller,"Michael Fassbender, Cameron Diaz, Javier Bardem",Ridley Scott,117.0,25.0,Low-Budget,50.0,52.1,71.009334,46.009333999999996,1.8403733599999998,184.03733599999998
+Exodus: Gods and Kings,2014.0,2010s,Adventure,"Christian Bale, Joel Edgerton, John Turturro",Ridley Scott,150.0,140.0,Blockbuster,56.0,57.9,268.031828,128.03182800000002,0.9145130571428572,91.45130571428572
+The Martian,2015.0,2010s,Drama,"Matt Damon, Jessica Chastain, Kristen Wiig",Ridley Scott,141.0,108.0,Blockbuster,76.0,79.2,630.16189,522.16189,4.834832314814815,483.4832314814815
+Reign of Fire,2002.0,2000s,Adventure,"Christian Bale, Matthew McConaughey, Izabella Scorupco",Rob Bowman,101.0,60.0,Mid-Budget,60.0,61.1,43.061982,-16.938018,-0.2823003,-28.23003
+Elektra,2005.0,2000s,Action,"Jennifer Garner, Goran Visnjic, Will Yun Lee",Rob Bowman,97.0,43.0,Mid-Budget,48.0,46.6,56.681566,13.681565999999997,0.318175953488372,31.8175953488372
+The Skulls,2000.0,2000s,Crime,"Joshua Jackson, Paul Walker, Hill Harper",Rob Cohen,106.0,15.0,Low-Budget,58.0,56.7,35.00718,20.007179999999998,1.3338119999999998,133.38119999999998
+The Fast and the Furious,2001.0,2000s,Action,"Paul Walker, Vin Diesel, Michelle Rodriguez",Rob Cohen,106.0,38.0,Mid-Budget,66.0,67.8,207.283925,169.283925,4.454840131578948,445.48401315789476
+xXx,2002.0,2000s,Action,"Vin Diesel, Asia Argento, Samuel L. Jackson",Rob Cohen,124.0,70.0,Mid-Budget,58.0,56.7,277.448382,207.44838199999998,2.963548314285714,296.3548314285714
+Stealth,2005.0,2000s,Action,"Josh Lucas, Jessica Biel, Jamie Foxx",Rob Cohen,121.0,135.0,Blockbuster,49.0,46.7,76.932943,-58.067057000000005,-0.4301263481481482,-43.012634814814824
+The Mummy: Tomb of the Dragon Emperor,2008.0,2000s,Adventure,"Brendan Fraser, Jet Li, John Hannah",Rob Cohen,112.0,145.0,Blockbuster,52.0,54.6,401.128639,256.128639,1.7664044068965519,176.64044068965518
+Alex Cross,2012.0,2010s,Action,"Tyler Perry, Rachel Nichols, Jean Reno",Rob Cohen,101.0,45.0,Mid-Budget,51.0,51.5,30.353232,-14.646768000000002,-0.32548373333333336,-32.54837333333334
+The Boy Next Door,2015.0,2010s,Thriller,"Jennifer Lopez, Ryan Guzman, Ian Nelson",Rob Cohen,91.0,4.0,Low-Budget,41.0,52.0,52.425855,48.425855,12.10646375,1210.646375
+Nine,2009.0,2000s,Drama,"Judi Dench, Daniel Day-Lewis, Marion Cotillard",Rob Marshall,112.0,80.0,Mid-Budget,51.0,37.1,53.825515,-26.174484999999997,-0.32718106249999995,-32.71810625
+Pirates of the Caribbean: On Stranger Tides,2011.0,2010s,Adventure,"Johnny Depp, Penélope Cruz, Ian McShane",Rob Marshall,136.0,380.0,Blockbuster,64.0,72.5,1045.713802,665.713802,1.7518784263157894,175.18784263157895
+Into the Woods,2014.0,2010s,Fantasy,"Meryl Streep, Emily Blunt, James Corden",Rob Marshall,125.0,50.0,Mid-Budget,56.0,65.5,212.902372,162.902372,3.2580474400000003,325.804744
+Mr. Peabody & Sherman,2014.0,2010s,Animation,"Ty Burrell, Max Charles, Ariel Winter",Rob Minkoff,92.0,145.0,Blockbuster,67.0,56.6,272.91243,127.91242999999997,0.8821546896551722,88.21546896551722
+The Story of Us,1999.0,1990s,Comedy,"Bruce Willis, Michelle Pfeiffer, Rob Reiner",Rob Reiner,95.0,50.0,Mid-Budget,59.0,58.9,58.900031,8.900030999999998,0.17800061999999997,17.800061999999997
+Alex & Emma,2003.0,2000s,Comedy,"Luke Wilson, Kate Hudson, Sophie Marceau",Rob Reiner,96.0,30.0,Mid-Budget,50.0,49.8,15.368897,-14.631103,-0.4877034333333333,-48.77034333333333
+The Bucket List,2007.0,2000s,Drama,"Jack Nicholson, Morgan Freeman, Sean Hayes",Rob Reiner,97.0,45.0,Mid-Budget,70.0,63.6,175.372502,130.372502,2.8971667111111112,289.7166711111111
+Flipped,2010.0,2010s,Romance,"Madeline Carroll, Callan McAuliffe, Rebecca De Mornay",Rob Reiner,89.0,14.0,Low-Budget,74.0,71.3,1.755212,-12.244788,-0.8746277142857143,-87.46277142857143
+And So It Goes,2014.0,2010s,Comedy,"Michael Douglas, Diane Keaton, Sterling Jerins",Rob Reiner,94.0,18.0,Low-Budget,57.0,52.3,25.312387,7.312387000000001,0.40624372222222227,40.62437222222223
+The Lords of Salem,2012.0,2010s,Horror,"Sheri Moon Zombie, Bruce Davison, Jeff Daniel Phillips",Rob Zombie,101.0,1.5,Low-Budget,51.0,63.5,1.165882,-0.3341179999999999,-0.22274533333333327,-22.274533333333327
+From Justin to Kelly,2003.0,2000s,Comedy,"Kelly Clarkson, Justin Guarini , Brandon Henschel",Robert Iscove,90.0,12.0,Low-Budget,30.0,37.6,4.922166,-7.077834,-0.5898195,-58.981950000000005
+Monster-in-Law,2005.0,2000s,Romance,"Jennifer Lopez, Jane Fonda, Michael Vartan",Robert Luketic,101.0,43.0,Mid-Budget,56.0,65.6,154.749918,111.74991800000001,2.5988353023255817,259.88353023255814
+21,2008.0,2000s,Drama,"Jim Sturgess, Kevin Spacey, Kate Bosworth",Robert Luketic,123.0,35.0,Mid-Budget,65.0,71.3,69.823199,34.823199,0.994948542857143,99.4948542857143
+The Ugly Truth,2009.0,2000s,Comedy,"Katherine Heigl, Gerard Butler, Eric Winter",Robert Luketic,96.0,38.0,Mid-Budget,64.0,59.2,205.298907,167.298907,4.402602815789474,440.2602815789474
+Killers,2010.0,2010s,Action,"Katherine Heigl, Ashton Kutcher, Tom Selleck",Robert Luketic,100.0,75.0,Mid-Budget,57.0,55.9,98.159963,23.159963000000005,0.3087995066666667,30.879950666666673
+Lions for Lambs,2007.0,2000s,Action,"Robert Redford, Meryl Streep, Tom Cruise",Robert Redford,92.0,35.0,Mid-Budget,60.0,64.9,63.215872,28.215871999999997,0.8061677714285713,80.61677714285713
+The Conspirator,2010.0,2010s,Crime,"Evan Rachel Wood, James McAvoy, Kevin Kline",Robert Redford,122.0,25.0,Low-Budget,62.0,56.7,15.4788,-9.5212,-0.380848,-38.0848
+The Faculty,1998.0,1990s,Horror,"Jordana Brewster, Elijah Wood, Clea DuVall",Robert Rodriguez,104.0,15.0,Low-Budget,62.0,68.3,40.283321,25.283321,1.6855547333333334,168.55547333333334
+Spy Kids,2001.0,2000s,Action,"Alexa PenaVega, Daryl Sabara, Antonio Banderas",Robert Rodriguez,88.0,35.0,Mid-Budget,55.0,55.6,147.93418,112.93418,3.226690857142857,322.6690857142857
+Spy Kids 2: The Island of Lost Dreams,2002.0,2000s,Action,"Antonio Banderas, Carla Gugino, Alexa PenaVega",Robert Rodriguez,100.0,38.0,Mid-Budget,53.0,52.8,119.723358,81.723358,2.1506146842105265,215.06146842105264
+Once Upon a Time in Mexico,2003.0,2000s,Action,"Antonio Banderas, Salma Hayek, Johnny Depp",Robert Rodriguez,102.0,29.0,Mid-Budget,62.0,68.3,98.185582,69.185582,2.385709724137931,238.57097241379307
+The Adventures of Sharkboy and Lavagirl,2005.0,2000s,Adventure,"Taylor Lautner, Taylor Dooley, Cayden Boyd",Robert Rodriguez,92.0,50.0,Mid-Budget,44.0,48.7,69.425966,19.425966000000003,0.38851932000000006,38.851932000000005
+Sin City,2005.0,2000s,Action,"Jessica Alba, Devon Aoki, Clive Owen",Robert Rodriguez,124.0,40.0,Mid-Budget,72.0,71.8,158.73382,118.73382000000001,2.9683455000000003,296.83455000000004
+Grindhouse,2007.0,2000s,Thriller,"Kurt Russell, Zoë Bell, Rosario Dawson",Robert Rodriguez,191.0,67.0,Mid-Budget,68.0,77.0,25.037897,-41.962103,-0.6263000447761193,-62.630004477611934
+Shorts,2009.0,2000s,Comedy,"Jimmy Bennett, Kat Dennings, Jolie Vanier",Robert Rodriguez,89.0,40.0,Mid-Budget,51.0,46.5,28.972508,-11.027491999999999,-0.27568729999999997,-27.568729999999995
+Machete,2010.0,2010s,Action,"Danny Trejo, Michelle Rodriguez, Jessica Alba",Robert Rodriguez,105.0,20.0,Low-Budget,63.0,68.7,31.327899,11.327898999999999,0.56639495,56.639495
+Spy Kids: All the Time in the World,2011.0,2010s,Family,"Jessica Alba, Mason Cook, Rowan Blanchard",Robert Rodriguez,89.0,27.0,Low-Budget,44.0,49.6,85.56431,58.564310000000006,2.169048518518519,216.9048518518519
+Machete Kills,2013.0,2010s,Action,"Danny Trejo, Mel Gibson, Amber Heard",Robert Rodriguez,107.0,12.0,Low-Budget,53.0,53.1,15.008161,3.0081609999999994,0.2506800833333333,25.06800833333333
+Sin City: A Dame to Kill For,2014.0,2010s,Crime,"Mickey Rourke, Jessica Alba, Josh Brolin",Robert Rodriguez,102.0,65.0,Mid-Budget,63.0,67.0,39.407616,-25.592384000000003,-0.39372898461538464,-39.37289846153846
+RED,2010.0,2010s,Action,"Bruce Willis, John Malkovich, Helen Mirren",Robert Schwentke,111.0,58.0,Mid-Budget,66.0,60.5,71.664962,13.664962000000003,0.2356027931034483,23.560279310344832
+R.I.P.D.,2013.0,2010s,Fantasy,"Jeff Bridges, Ryan Reynolds, Kevin Bacon",Robert Schwentke,96.0,130.0,Blockbuster,54.0,61.5,61.6485,-68.3515,-0.5257807692307692,-52.57807692307692
+Insurgent,2015.0,2010s,Adventure,"Shailene Woodley, Theo James, Kate Winslet",Robert Schwentke,119.0,110.0,Blockbuster,62.0,62.9,295.238201,185.238201,1.6839836454545456,168.39836454545457
+Allegiant,2016.0,2010s,Adventure,"Shailene Woodley, Theo James, Zoë Kravitz",Robert Schwentke,121.0,110.0,Blockbuster,59.0,57.9,179.246868,69.246868,0.6295169818181818,62.95169818181818
+Forrest Gump,1994.0,1990s,Comedy,"Tom Hanks, Robin Wright, Gary Sinise",Robert Zemeckis,142.0,55.0,Mid-Budget,82.0,90.3,677.945399,622.945399,11.32627998181818,1132.627998181818
+Contact,1997.0,1990s,Drama,"Jodie Foster, Matthew McConaughey, James Woods",Robert Zemeckis,150.0,90.0,Blockbuster,72.0,69.8,171.120329,81.120329,0.9013369888888889,90.13369888888889
+What Lies Beneath,2000.0,2000s,Drama,"Harrison Ford, Michelle Pfeiffer, Diana Scarwid",Robert Zemeckis,130.0,100.0,Blockbuster,63.0,56.5,155.464351,55.46435099999999,0.5546435099999999,55.464350999999986
+Cast Away,2000.0,2000s,Adventure,"Tom Hanks, Helen Hunt, Chris Noth",Robert Zemeckis,143.0,90.0,Blockbuster,75.0,67.7,429.632142,339.632142,3.7736904666666664,377.36904666666663
+The Polar Express,2004.0,2000s,Adventure,"Tom Hanks, Michael Jeter, Nona Gaye",Robert Zemeckis,100.0,165.0,Blockbuster,64.0,69.6,305.87573,140.87572999999998,0.8537923030303028,85.37923030303028
+Beowulf,2007.0,2000s,Adventure,"Ray Winstone, Angelina Jolie, Anthony Hopkins",Robert Zemeckis,115.0,70.0,Mid-Budget,55.0,49.3,195.735876,125.73587599999999,1.7962268,179.62268
+A Christmas Carol,2009.0,2000s,Animation,"Gary Oldman, Jim Carrey, Steve Valentine",Robert Zemeckis,96.0,200.0,Blockbuster,66.0,78.5,325.233863,125.23386299999999,0.626169315,62.61693149999999
+Flight,2012.0,2010s,Drama,"Denzel Washington, Don Cheadle, Bruce Greenwood",Robert Zemeckis,138.0,31.0,Mid-Budget,65.0,54.5,161.772375,130.772375,4.21846370967742,421.84637096774196
+The Walk,2015.0,2010s,Adventure,"Joseph Gordon-Levitt, Ben Kingsley, Charlotte Le Bon",Robert Zemeckis,123.0,35.0,Mid-Budget,69.0,81.2,61.181942,26.181942,0.7480554857142857,74.80554857142857
+Thirteen Days,2000.0,2000s,Drama,"Kevin Costner, Bruce Greenwood, Steven Culp",Roger Donaldson,145.0,80.0,Mid-Budget,69.0,72.3,34.566746,-45.433254,-0.567915675,-56.79156749999999
+The Bank Job,2008.0,2000s,Thriller,"Jason Statham, Saffron Burrows, Stephen Campbell Moore",Roger Donaldson,112.0,20.0,Low-Budget,66.0,67.4,64.822796,44.822796,2.2411398,224.11398
+The November Man,2014.0,2010s,Crime,"Pierce Brosnan, Luke Bracey, Olga Kurylenko",Roger Donaldson,108.0,15.0,Low-Budget,60.0,58.7,32.556119,17.556119000000002,1.1704079333333335,117.04079333333335
+Morning Glory,2010.0,2010s,Comedy,"Rachel McAdams, Harrison Ford, Patrick Wilson",Roger Michell,102.0,40.0,Mid-Budget,61.0,65.4,58.78518,18.785179999999997,0.4696294999999999,46.96294999999999
+The Children of Huang Shi,2008.0,2000s,Drama,"Jonathan Rhys Meyers, Radha Mitchell, Chow Yun-fat",Roger Spottiswoode,125.0,40.0,Mid-Budget,65.0,66.8,7.4,-32.6,-0.8150000000000001,-81.5
+The Day After Tomorrow,2004.0,2000s,Action,"Dennis Quaid, Jake Gyllenhaal, Emmy Rossum",Roland Emmerich,124.0,125.0,Blockbuster,62.0,70.6,544.272402,419.27240200000006,3.3541792160000004,335.41792160000006
+2012,2009.0,2000s,Action,"John Cusack, Amanda Peet, Chiwetel Ejiofor",Roland Emmerich,158.0,200.0,Blockbuster,56.0,58.7,769.653595,569.653595,2.848267975,284.8267975
+Anonymous,2011.0,2010s,Drama,"Jamie Campbell Bower, Rhys Ifans, David Thewlis",Roland Emmerich,130.0,30.0,Mid-Budget,63.0,65.9,15.395087,-14.604913,-0.4868304333333333,-48.68304333333333
+White House Down,2013.0,2010s,Action,"Channing Tatum, Jamie Foxx, Joey King",Roland Emmerich,131.0,150.0,Blockbuster,64.0,63.8,205.366737,55.366737,0.36911158,36.911158
+Independence Day: Resurgence,2016.0,2010s,Action,"Liam Hemsworth, Jeff Goldblum, Bill Pullman",Roland Emmerich,120.0,165.0,Blockbuster,49.0,50.7,389.681935,224.681935,1.361708696969697,136.1708696969697
+Oliver Twist,2005.0,2000s,Crime,"Barney Clark, Ben Kingsley, Jamie Foreman",Roman Polanski,130.0,50.0,Mid-Budget,67.0,70.8,42.093706,-7.906294000000003,-0.15812588000000005,-15.812588000000005
+The Ghost Writer,2010.0,2010s,Thriller,"Ewan McGregor, Pierce Brosnan, Jon Bernthal",Roman Polanski,128.0,45.0,Mid-Budget,67.0,58.7,60.222298,15.222298000000002,0.3382732888888889,33.82732888888889
+The Princess and the Frog,2009.0,2000s,Romance,"Anika Noni Rose, Bruno Campos, Keith David",Ron Clements,97.0,105.0,Blockbuster,67.0,60.9,267.045765,162.04576500000002,1.5432930000000002,154.32930000000002
+How the Grinch Stole Christmas,2000.0,2000s,Family,"Jim Carrey, Taylor Momsen, Jeffrey Tambor",Ron Howard,104.0,123.0,Blockbuster,62.0,68.5,345.141403,222.14140300000003,1.8060276666666668,180.60276666666667
+A Beautiful Mind,2001.0,2000s,Drama,"Russell Crowe, Ed Harris, Jennifer Connelly",Ron Howard,135.0,60.0,Mid-Budget,77.0,80.0,313.542341,253.54234100000002,4.2257056833333335,422.57056833333337
+Cinderella Man,2005.0,2000s,Romance,"Russell Crowe, Renée Zellweger, Paul Giamatti",Ron Howard,144.0,88.0,Blockbuster,73.0,73.9,108.539911,20.539911000000004,0.2334080795454546,23.340807954545458
+The Da Vinci Code,2006.0,2000s,Thriller,"Tom Hanks, Audrey Tautou, Ian McKellen",Ron Howard,149.0,125.0,Blockbuster,65.0,67.1,767.820459,642.820459,5.1425636720000005,514.2563672
+Angels & Demons,2009.0,2000s,Thriller,"Tom Hanks, Ewan McGregor, Ayelet Zurer",Ron Howard,138.0,150.0,Blockbuster,65.0,69.1,356.613439,206.61343900000003,1.3774229266666669,137.74229266666669
+The Dilemma,2011.0,2010s,Comedy,"Kevin James, Vince Vaughn, Winona Ryder",Ron Howard,111.0,70.0,Mid-Budget,52.0,50.8,67.112664,-2.887336000000005,-0.04124765714285721,-4.124765714285721
+Rush,2013.0,2010s,Drama,"Daniel Brühl, Chris Hemsworth, Olivia Wilde",Ron Howard,123.0,38.0,Mid-Budget,77.0,74.3,90.247624,52.247624,1.3749374736842106,137.49374736842105
+In the Heart of the Sea,2015.0,2010s,Thriller,"Chris Hemsworth, Benjamin Walker, Cillian Murphy",Ron Howard,122.0,100.0,Mid-Budget,65.0,68.2,93.820758,-6.179242000000002,-0.06179242000000002,-6.179242000000002
+Dark Blue,2002.0,2000s,Action,"Kurt Russell, Scott Speedman, Michael Michele",Ron Shelton,118.0,15.0,Low-Budget,65.0,61.1,9.23747,-5.76253,-0.38416866666666666,-38.416866666666664
+Hollywood Homicide,2003.0,2000s,Action,"Harrison Ford, Josh Hartnett, Lena Olin",Ron Shelton,116.0,75.0,Mid-Budget,50.0,54.4,51.142659,-23.857340999999998,-0.31809788,-31.809788
+Jarhead,2005.0,2000s,Drama,"Jamie Foxx, Jake Gyllenhaal, Scott MacDonald",Sam Mendes,125.0,72.0,Mid-Budget,66.0,57.8,96.889998,24.889998000000006,0.3456944166666667,34.56944166666667
+Revolutionary Road,2008.0,2000s,Drama,"Leonardo DiCaprio, Kate Winslet, Michael Shannon",Sam Mendes,119.0,35.0,Mid-Budget,67.0,75.2,75.225693,40.22569300000001,1.1493055142857145,114.93055142857145
+Away We Go,2009.0,2000s,Drama,"John Krasinski, Maya Rudolph, Carmen Ejogo",Sam Mendes,98.0,17.0,Low-Budget,67.0,71.8,14.899417,-2.1005830000000003,-0.12356370588235296,-12.356370588235297
+Skyfall,2012.0,2010s,Action,"Daniel Craig, Judi Dench, Javier Bardem",Sam Mendes,143.0,200.0,Blockbuster,69.0,72.5,1108.561013,908.561013,4.542805065,454.28050649999994
+Spectre,2015.0,2010s,Action,"Daniel Craig, Christoph Waltz, Léa Seydoux",Sam Mendes,148.0,245.0,Blockbuster,63.0,70.9,880.674609,635.674609,2.5945902408163266,259.45902408163266
+Spider-Man 2,2004.0,2000s,Action,"Tobey Maguire, Kirsten Dunst, James Franco",Sam Raimi,127.0,200.0,Blockbuster,67.0,79.0,783.766341,583.766341,2.918831705,291.8831705
+Spider-Man 3,2007.0,2000s,Fantasy,"Tobey Maguire, Kirsten Dunst, James Franco",Sam Raimi,139.0,258.0,Blockbuster,59.0,67.1,890.871626,632.871626,2.4529907984496124,245.29907984496126
+Drag Me to Hell,2009.0,2000s,Horror,"Alison Lohman, Justin Long, Lorna Raver",Sam Raimi,99.0,30.0,Mid-Budget,62.0,53.0,90.810892,60.810891999999996,2.0270297333333334,202.70297333333335
+Oz: The Great and Powerful,2013.0,2010s,Fantasy,"James Franco, Mila Kunis, Rachel Weisz",Sam Raimi,130.0,200.0,Blockbuster,57.0,51.3,491.868548,291.868548,1.4593427399999999,145.934274
+Black Mass,2015.0,2010s,Crime,"Johnny Depp, Joel Edgerton, Benedict Cumberbatch",Scott Cooper,122.0,53.0,Mid-Budget,63.0,61.3,98.837872,45.837872000000004,0.8648655094339623,86.48655094339624
+Sinister,2012.0,2010s,Horror,"Ethan Hawke, Juliet Rylance, Vincent D'Onofrio",Scott Derrickson,110.0,3.0,Low-Budget,67.0,69.2,77.712439,74.712439,24.904146333333333,2490.4146333333333
+The Lucky One,2012.0,2010s,Drama,"Zac Efron, Blythe Danner, Taylor Schilling",Scott Hicks,101.0,25.0,Low-Budget,68.0,73.1,99.357138,74.357138,2.9742855200000005,297.428552
+Horrible Bosses 2,2014.0,2010s,Comedy,"Jason Bateman, Jason Sudeikis, Charlie Day",Sean Anders,108.0,42.0,Mid-Budget,61.0,58.6,107.670357,65.670357,1.5635799285714285,156.35799285714285
+Daddy's Home,2015.0,2010s,Comedy,"Will Ferrell, Mark Wahlberg, Linda Cardellini",Sean Anders,96.0,50.0,Mid-Budget,58.0,61.1,242.786137,192.786137,3.85572274,385.572274
+Identity Thief,2013.0,2010s,Comedy,"Jason Bateman, Melissa McCarthy, Jon Favreau",Seth Gordon,111.0,35.0,Mid-Budget,56.0,53.5,173.96501,138.96501,3.970428857142857,397.0428857142857
+Just Married,2003.0,2000s,Comedy,"Ashton Kutcher, Brittany Murphy, Christian Kane",Shawn Levy,95.0,18.0,Low-Budget,53.0,51.3,101.564935,83.564935,4.6424963888888895,464.24963888888897
+Night at the Museum,2006.0,2000s,Action,"Ben Stiller, Jake Cherry, Carla Gugino",Shawn Levy,108.0,110.0,Blockbuster,63.0,56.6,574.480841,464.48084100000005,4.222553100000001,422.25531000000007
+Night at the Museum: Battle of the Smithsonian,2009.0,2000s,Adventure,"Ben Stiller, Amy Adams, Owen Wilson",Shawn Levy,105.0,150.0,Blockbuster,59.0,55.5,413.10617,263.10617,1.7540411333333334,175.40411333333336
+Date Night,2010.0,2010s,Comedy,"Tina Fey, Steve Carell, Mark Wahlberg",Shawn Levy,97.0,55.0,Mid-Budget,59.0,52.9,152.26388,97.26388,1.768434181818182,176.84341818181818
+Real Steel,2011.0,2010s,Action,"Hugh Jackman, Dakota Goyo, Evangeline Lilly",Shawn Levy,127.0,110.0,Blockbuster,66.0,62.1,299.268508,189.268508,1.7206228,172.06228
+The Internship,2013.0,2010s,Comedy,"Owen Wilson, Vince Vaughn, Rose Byrne",Shawn Levy,119.0,58.0,Mid-Budget,61.0,69.3,44.0,-14.0,-0.2413793103448276,-24.137931034482758
+Night at the Museum: Secret of the Tomb,2014.0,2010s,Adventure,"Ben Stiller, Rami Malek, Rebel Wilson",Shawn Levy,97.0,127.0,Blockbuster,61.0,57.3,349.424282,222.424282,1.7513722992125984,175.13722992125983
+This Is Where I Leave You,2014.0,2010s,Drama,"Jason Bateman, Tina Fey, Adam Driver",Shawn Levy,103.0,19.8,Low-Budget,65.0,82.8,41.29632,21.49632,1.0856727272727273,108.56727272727274
+Elizabeth: The Golden Age,2007.0,2000s,Drama,"Cate Blanchett, Clive Owen, Geoffrey Rush",Shekhar Kapur,114.0,55.0,Mid-Budget,66.0,71.0,74.237563,19.237562999999994,0.3497738727272726,34.97738727272726
+Mars Needs Moms,2011.0,2010s,Adventure,"Seth Green, Joan Cusack, Dan Fogler",Simon Wells,88.0,150.0,Blockbuster,55.0,58.1,38.992758,-111.00724199999999,-0.7400482799999999,-74.00482799999999
+Lara Croft: Tomb Raider,2001.0,2000s,Adventure,"Angelina Jolie, Jon Voight, Iain Glen",Simon West,100.0,115.0,Blockbuster,57.0,53.8,274.70334,159.70334000000003,1.3887246956521742,138.87246956521741
+When a Stranger Calls,2006.0,2000s,Horror,"Camilla Belle, Katie Cassidy, Tommy Flanagan",Simon West,87.0,15.0,Low-Budget,54.0,60.2,66.966987,51.966987,3.4644658,346.44658000000004
+The Mechanic,2011.0,2010s,Action,"Jason Statham, Ben Foster, Donald Sutherland",Simon West,93.0,40.0,Mid-Budget,63.0,61.5,51.070807,11.070807000000002,0.27677017500000006,27.677017500000005
+The Expendables 2,2012.0,2010s,Action,"Sylvester Stallone, Jason Statham, Dolph Lundgren",Simon West,103.0,100.0,Mid-Budget,61.0,63.7,312.573423,212.573423,2.12573423,212.573423
+Stolen,2012.0,2010s,Action,"Nicolas Cage, Malin Åkerman, Josh Lucas",Simon West,96.0,35.0,Mid-Budget,51.0,68.4,2.106557,-32.893443,-0.9398126571428571,-93.98126571428571
+Crocodile Dundee in Los Angeles,2001.0,2000s,Adventure,"Paul Hogan, Linda Kozlowski, Jere Burns",Simon Wincer,92.0,21.15,Low-Budget,47.0,48.4,39.438674,18.288674,0.864712718676123,86.4712718676123
+Marie Antoinette,2006.0,2000s,Drama,"Kirsten Dunst, Jason Schwartzman, Judy Davis",Sofia Coppola,123.0,40.0,Mid-Budget,65.0,73.9,60.47434,20.474339999999998,0.5118585,51.18585
+Where the Wild Things Are,2009.0,2000s,Family,"Max Records, Catherine Keener, Lauren Ambrose",Spike Jonze,101.0,100.0,Blockbuster,64.0,61.8,100.086793,0.08679300000000012,0.0008679300000000012,0.08679300000000012
+Her,2013.0,2010s,Romance,"Joaquin Phoenix, Scarlett Johansson, Rooney Mara",Spike Jonze,126.0,23.0,Low-Budget,79.0,80.8,47.351251,24.351250999999998,1.0587500434782608,105.87500434782609
+Girl 6,1996.0,1990s,Comedy,"Theresa Randle, Isaiah Washington, Spike Lee",Spike Lee,108.0,12.0,Low-Budget,57.0,69.6,4.939939,-7.060061,-0.5883384166666666,-58.833841666666665
+Get on the Bus,1996.0,1990s,Drama,"Ossie Davis, Charles S. Dutton, Andre Braugher",Spike Lee,120.0,2.4,Low-Budget,70.0,68.2,5.731103,3.331103,1.3879595833333334,138.79595833333335
+He Got Game,1998.0,1990s,Drama,"Denzel Washington, Ray Allen, Milla Jovovich",Spike Lee,136.0,25.0,Mid-Budget,67.0,79.9,21.567853,-3.4321470000000005,-0.13728588000000003,-13.728588000000002
+25th Hour,2002.0,2000s,Crime,"Edward Norton, Philip Seymour Hoffman, Barry Pepper",Spike Lee,135.0,15.0,Low-Budget,72.0,78.2,13.060843,-1.9391569999999998,-0.12927713333333332,-12.927713333333331
+Inside Man,2006.0,2000s,Crime,"Denzel Washington, Clive Owen, Jodie Foster",Spike Lee,129.0,45.0,Mid-Budget,73.0,71.6,184.376254,139.376254,3.0972500888888885,309.72500888888885
+Miracle at St. Anna,2008.0,2000s,Drama,"Derek Luke, Michael Ealy, Laz Alonso",Spike Lee,160.0,45.0,Mid-Budget,63.0,68.8,9.323833,-35.676167,-0.7928037111111111,-79.28037111111111
+The Reader,2008.0,2000s,Drama,"Kate Winslet, Ralph Fiennes, David Kross",Stephen Daldry,124.0,32.0,Mid-Budget,72.0,79.8,113.01929,81.01929,2.5318528125,253.18528125
+Extremely Loud & Incredibly Close,2011.0,2010s,Drama,"Thomas Horn, Tom Hanks, Sandra Bullock",Stephen Daldry,129.0,40.0,Mid-Budget,69.0,74.7,55.247881,15.247881,0.38119702499999997,38.119702499999995
+The Queen,2006.0,2000s,Drama,"Helen Mirren, Michael Sheen, James Cromwell",Stephen Frears,103.0,15.0,Low-Budget,68.0,60.6,123.384128,108.384128,7.225608533333333,722.5608533333333
+Cheri,2009.0,2000s,Drama,"Michelle Pfeiffer, Kathy Bates, Rupert Friend",Stephen Frears,86.0,23.0,Low-Budget,59.0,56.6,9.366227,-13.633773,-0.5927727391304348,-59.27727391304348
+Philomena,2013.0,2010s,Drama,"Judi Dench, Steve Coogan, Sophie Kennedy Clark",Stephen Frears,98.0,12.0,Low-Budget,74.0,74.5,100.129872,88.129872,7.344156000000001,734.4156
+Florence Foster Jenkins,2016.0,2010s,Comedy,"Meryl Streep, Hugh Grant, Rebecca Ferguson",Stephen Frears,110.0,29.0,Low-Budget,66.0,67.6,48.902953,19.902952999999997,0.6863087241379309,68.63087241379309
+Life or Something Like It,2002.0,2000s,Comedy,"Angelina Jolie, Edward Burns, Tony Shalhoub",Stephen Herek,103.0,40.0,Mid-Budget,57.0,62.7,16.872671,-23.127329,-0.578183225,-57.818322499999994
+Lost in Space,1998.0,1990s,Adventure,"Gary Oldman, William Hurt, Matt LeBlanc",Stephen Hopkins,130.0,80.0,Blockbuster,50.0,53.1,136.159423,56.159423000000004,0.7019927875,70.19927875
+The Reaping,2007.0,2000s,Horror,"Hilary Swank, David Morrissey, Idris Elba",Stephen Hopkins,99.0,40.0,Mid-Budget,54.0,48.0,62.771059,22.771059,0.569276475,56.9276475
+Race,2016.0,2010s,Action,"Stephan James, Jason Sudeikis, Carice van Houten",Stephen Hopkins,134.0,5.0,Low-Budget,71.0,75.3,24.804129,19.804129,3.9608258,396.08258
+G.I. Joe: The Rise of Cobra,2009.0,2000s,Adventure,"Dennis Quaid, Channing Tatum, Marlon Wayans",Stephen Sommers,118.0,175.0,Blockbuster,56.0,61.7,302.469017,127.46901700000001,0.7283943828571429,72.83943828571428
+Daddy Day Care,2003.0,2000s,Comedy,"Eddie Murphy, Jeff Garlin, Steve Zahn",Steve Carr,92.0,60.0,Mid-Budget,56.0,61.4,164.433867,104.43386699999999,1.74056445,174.056445
+Paul Blart: Mall Cop,2009.0,2000s,Action,"Kevin James, Keir O'Donnell, Jayma Mays",Steve Carr,91.0,26.0,Mid-Budget,52.0,60.5,183.293131,157.293131,6.049735807692307,604.9735807692307
+Hot Tub Time Machine 2,2015.0,2010s,Comedy,"Rob Corddry, Craig Robinson, Clark Duke",Steve Pink,93.0,14.0,Low-Budget,50.0,57.0,12.314651,-1.6853490000000004,-0.12038207142857146,-12.038207142857146
+Erin Brockovich,2000.0,2000s,Drama,"Julia Roberts, Albert Finney, Aaron Eckhart",Steven Soderbergh,131.0,52.0,Mid-Budget,71.0,75.8,256.271286,204.27128599999998,3.928293961538461,392.82939615384606
+Traffic,2000.0,2000s,Thriller,"Michael Douglas, Benicio del Toro, Jacob Vargas",Steven Soderbergh,147.0,48.0,Mid-Budget,69.0,70.6,207.515725,159.515725,3.3232442708333334,332.3244270833333
+Ocean's Eleven,2001.0,2000s,Thriller,"George Clooney, Brad Pitt, Matt Damon",Steven Soderbergh,116.0,85.0,Blockbuster,72.0,64.0,450.71715,365.71715,4.302554705882353,430.2554705882353
+Full Frontal,2002.0,2000s,Comedy,"David Duchovny, Nicky Katt, Catherine Keener",Steven Soderbergh,96.0,2.0,Low-Budget,48.0,52.6,2.506446,0.506446,0.253223,25.3223
+Ocean's Twelve,2004.0,2000s,Thriller,"George Clooney, Brad Pitt, Catherine Zeta-Jones",Steven Soderbergh,125.0,110.0,Blockbuster,64.0,67.2,362.74428,252.74428,2.2976752727272727,229.76752727272728
+The Good German,2006.0,2000s,War,"George Clooney, Cate Blanchett, Tobey Maguire",Steven Soderbergh,108.0,32.0,Mid-Budget,59.0,62.6,5.914908,-26.085092,-0.815159125,-81.5159125
+Ocean's Thirteen,2007.0,2000s,Crime,"George Clooney, Brad Pitt, Matt Damon",Steven Soderbergh,122.0,85.0,Blockbuster,65.0,59.3,311.312624,226.31262400000003,2.6625014588235296,266.25014588235297
+The Informant!,2009.0,2000s,Drama,"Matt Damon, Scott Bakula, Joel McHale",Steven Soderbergh,108.0,22.0,Low-Budget,60.0,55.5,35.424826,13.424826000000003,0.6102193636363638,61.02193636363638
+Contagion,2011.0,2010s,Drama,"Matt Damon, Gwyneth Paltrow, Kate Winslet",Steven Soderbergh,106.0,60.0,Mid-Budget,62.0,70.3,137.551594,77.551594,1.2925265666666665,129.25265666666667
+Haywire,2011.0,2010s,Action,"Gina Carano, Ewan McGregor, Michael Fassbender",Steven Soderbergh,93.0,23.0,Low-Budget,56.0,57.8,33.372606,10.372605999999998,0.45098286956521727,45.098286956521726
+Magic Mike,2012.0,2010s,Drama,"Channing Tatum, Matthew McConaughey, Alex Pettyfer",Steven Soderbergh,110.0,7.0,Low-Budget,61.0,67.1,167.221571,160.221571,22.88879585714286,2288.879585714286
+Side Effects,2013.0,2010s,Thriller,"Jude Law, Rooney Mara, Catherine Zeta-Jones",Steven Soderbergh,106.0,30.0,Mid-Budget,64.0,66.2,63.372757,33.372757,1.1124252333333333,111.24252333333334
+Schindler's List,1993.0,1990s,Drama,"Liam Neeson, Ben Kingsley, Ralph Fiennes",Steven Spielberg,195.0,22.0,Mid-Budget,83.0,85.2,321.365567,299.365567,13.607525772727273,1360.7525772727274
+The Lost World: Jurassic Park,1997.0,1990s,Adventure,"Jeff Goldblum, Julianne Moore, Pete Postlethwaite",Steven Spielberg,129.0,73.0,Blockbuster,62.0,69.6,229.074524,156.074524,2.1380071780821917,213.80071780821916
+Amistad,1997.0,1990s,Drama,"Morgan Freeman, Nigel Hawthorne, Anthony Hopkins",Steven Spielberg,155.0,36.0,Mid-Budget,68.0,66.9,74.0,38.0,1.0555555555555556,105.55555555555556
+Saving Private Ryan,1998.0,1990s,Drama,"Tom Hanks, Matt Damon, Vin Diesel",Steven Spielberg,169.0,70.0,Blockbuster,79.0,81.6,481.840909,411.840909,5.8834415571428575,588.3441557142858
+A.I. Artificial Intelligence,2001.0,2000s,Drama,"Haley Joel Osment, Frances O'Connor, Sam Robards",Steven Spielberg,146.0,100.0,Blockbuster,68.0,67.2,235.926552,135.926552,1.35926552,135.926552
+Minority Report,2002.0,2000s,Action,"Tom Cruise, Colin Farrell, Samantha Morton",Steven Spielberg,145.0,102.0,Blockbuster,71.0,70.4,358.372926,256.372926,2.5134600588235294,251.34600588235293
+Catch Me If You Can,2002.0,2000s,Drama,"Leonardo DiCaprio, Tom Hanks, Christopher Walken",Steven Spielberg,141.0,52.0,Mid-Budget,77.0,77.1,352.114312,300.114312,5.771429076923076,577.1429076923076
+The Terminal,2004.0,2000s,Comedy,"Tom Hanks, Catherine Zeta-Jones, Stanley Tucci",Steven Spielberg,128.0,60.0,Mid-Budget,70.0,73.3,219.417255,159.417255,2.65695425,265.695425
+War of the Worlds,2005.0,2000s,Adventure,"Tom Cruise, Dakota Fanning, Miranda Otto",Steven Spielberg,116.0,132.0,Blockbuster,62.0,61.1,591.739379,459.739379,3.4828740833333334,348.28740833333336
+Munich,2005.0,2000s,Drama,"Eric Bana, Daniel Craig, Ciarán Hinds",Steven Spielberg,164.0,70.0,Mid-Budget,69.0,78.5,130.358911,60.358911000000006,0.8622701571428573,86.22701571428573
+Indiana Jones and the Kingdom of the Crystal Skull,2008.0,2000s,Adventure,"Harrison Ford, Cate Blanchett, Shia LaBeouf",Steven Spielberg,122.0,185.0,Blockbuster,57.0,53.6,786.636033,601.636033,3.2520866648648648,325.2086664864865
+The Adventures of Tintin,2011.0,2010s,Adventure,"Jamie Bell, Andy Serkis, Daniel Craig",Steven Spielberg,107.0,130.0,Blockbuster,67.0,67.9,371.940071,241.940071,1.8610774692307692,186.10774692307692
+War Horse,2011.0,2010s,Drama,"Tom Hiddleston, Benedict Cumberbatch, Toby Kebbell",Steven Spielberg,146.0,66.0,Mid-Budget,70.0,69.4,177.584879,111.584879,1.6906799848484848,169.0679984848485
+Lincoln,2012.0,2010s,History,"Daniel Day-Lewis, Sally Field, David Strathairn",Steven Spielberg,149.0,65.0,Mid-Budget,67.0,77.7,275.29345,210.29345,3.2352838461538465,323.52838461538465
+Bridge of Spies,2015.0,2010s,Thriller,"Tom Hanks, Mark Rylance, Amy Ryan",Steven Spielberg,141.0,40.0,Mid-Budget,72.0,75.2,165.478348,125.47834800000001,3.1369587,313.69587
+The BFG,2016.0,2010s,Adventure,"Ruby Barnhill, Mark Rylance, Rebecca Hall",Steven Spielberg,120.0,140.0,Blockbuster,60.0,68.2,183.345589,43.34558899999999,0.30961134999999995,30.961134999999995
+The Interpreter,2005.0,2000s,Crime,"Nicole Kidman, Sean Penn, Catherine Keener",Sydney Pollack,128.0,80.0,Mid-Budget,62.0,55.1,162.944923,82.94492299999999,1.0368115374999998,103.68115374999998
+Mirror Mirror,2012.0,2010s,Adventure,"Julia Roberts, Lily Collins, Armie Hammer",Tarsem Singh,106.0,85.0,Mid-Budget,55.0,58.6,183.018522,98.01852199999999,1.153159082352941,115.3159082352941
+Self/less,2015.0,2010s,Science Fiction,"Ryan Reynolds, Ben Kingsley, Natalie Martinez",Tarsem Singh,116.0,26.0,Low-Budget,63.0,70.3,30.523226,4.523226000000001,0.17397023076923082,17.397023076923084
+Parker,2013.0,2010s,Action,"Jason Statham, Jennifer Lopez, Nick Nolte",Taylor Hackford,118.0,35.0,Mid-Budget,57.0,59.5,46.216641,11.216641000000003,0.32047545714285725,32.047545714285725
+The Tree of Life,2011.0,2010s,Drama,"Brad Pitt, Sean Penn, Jessica Chastain",Terrence Malick,139.0,32.0,Mid-Budget,65.0,73.4,54.674226,22.674225999999997,0.7085695624999999,70.85695625
+The Brothers Grimm,2005.0,2000s,Adventure,"Heath Ledger, Matt Damon, Mackenzie Crook",Terry Gilliam,118.0,88.0,Blockbuster,56.0,54.9,105.316267,17.316266999999996,0.1967757613636363,19.67757613636363
+The Imaginarium of Doctor Parnassus,2009.0,2000s,Adventure,"Christopher Plummer, Heath Ledger, Johnny Depp",Terry Gilliam,123.0,30.0,Mid-Budget,63.0,73.5,64.352607,34.352607000000006,1.1450869000000001,114.50869000000002
+When the Game Stands Tall,2014.0,2010s,Drama,"Jim Caviezel, Michael Chiklis, Laura Dern",Thomas Carter,115.0,15.0,Low-Budget,63.0,78.8,30.127963,15.127963000000001,1.0085308666666668,100.85308666666668
+Percy Jackson: Sea of Monsters,2013.0,2010s,Adventure,"Logan Lerman, Alexandra Daddario, Douglas Smith",Thor Freudenthal,106.0,90.0,Mid-Budget,59.0,58.8,174.578751,84.57875100000001,0.9397639000000001,93.97639000000001
+Ed Wood,1994.0,1990s,Comedy,"Johnny Depp, Martin Landau, Sarah Jessica Parker",Tim Burton,127.0,18.0,Low-Budget,73.0,72.3,5.887457,-12.112542999999999,-0.6729190555555555,-67.29190555555556
+Mars Attacks!,1996.0,1990s,Comedy,"Jack Nicholson, Glenn Close, Annette Bening",Tim Burton,106.0,70.0,Blockbuster,61.0,71.7,101.371017,31.371016999999995,0.44815738571428565,44.81573857142857
+Planet of the Apes,2001.0,2000s,Thriller,"Mark Wahlberg, Tim Roth, Helena Bonham Carter",Tim Burton,119.0,100.0,Blockbuster,56.0,67.5,362.21174,262.21174,2.6221174,262.21174
+Big Fish,2003.0,2000s,Adventure,"Ewan McGregor, Albert Finney, Billy Crudup",Tim Burton,125.0,70.0,Mid-Budget,76.0,74.9,122.919055,52.919055,0.7559865,75.59865
+Charlie and the Chocolate Factory,2005.0,2000s,Adventure,"Johnny Depp, Freddie Highmore, David Kelly",Tim Burton,115.0,150.0,Blockbuster,67.0,66.5,474.968763,324.968763,2.16645842,216.64584200000002
+Alice in Wonderland,2010.0,2010s,Family,"Mia Wasikowska, Johnny Depp, Anne Hathaway",Tim Burton,108.0,200.0,Blockbuster,64.0,64.3,1025.49111,825.4911099999999,4.12745555,412.74555499999997
+Dark Shadows,2012.0,2010s,Comedy,"Johnny Depp, Michelle Pfeiffer, Helena Bonham Carter",Tim Burton,113.0,150.0,Blockbuster,57.0,50.9,245.527149,95.52714900000001,0.63684766,63.684766
+Frankenweenie,2012.0,2010s,Animation,"Charlie Tahan, Catherine O'Hara, Martin Short",Tim Burton,87.0,39.0,Mid-Budget,66.0,62.5,35.287788,-3.712212000000001,-0.0951849230769231,-9.51849230769231
+Big Eyes,2014.0,2010s,Drama,"Amy Adams, Christoph Waltz, Krysten Ritter",Tim Burton,105.0,10.0,Low-Budget,68.0,64.0,28.883511,18.883511,1.8883511,188.83511
+Alvin and the Chipmunks,2007.0,2000s,Comedy,"Jason Lee, David Cross, Cameron Richardson",Tim Hill,92.0,60.0,Mid-Budget,55.0,52.4,361.366633,301.366633,5.022777216666666,502.27772166666665
+Hop,2011.0,2010s,Animation,"Russell Brand, James Marsden, Kaley Cuoco",Tim Hill,95.0,63.0,Mid-Budget,55.0,56.8,183.953723,120.953723,1.9199003650793651,191.9900365079365
+Think Like a Man,2012.0,2010s,Comedy,"Michael Ealy, Jerry Ferrara, Meagan Good",Tim Story,122.0,12.0,Low-Budget,69.0,72.4,96.070507,84.070507,7.005875583333334,700.5875583333334
+Ride Along,2014.0,2010s,Action,"Ice Cube, Kevin Hart, John Leguizamo",Tim Story,99.0,25.0,Low-Budget,61.0,72.3,153.997819,128.997819,5.15991276,515.991276
+Think Like a Man Too,2014.0,2010s,Comedy,"Adam Brody, Michael Ealy, Jerry Ferrara",Tim Story,105.0,24.0,Low-Budget,64.0,60.0,70.181428,46.181428,1.9242261666666665,192.42261666666664
+Ride Along 2,2016.0,2010s,Action,"Kevin Hart, Ice Cube, Olivia Munn",Tim Story,102.0,40.0,Mid-Budget,61.0,68.9,124.827316,84.827316,2.1206829,212.06829
+Abraham Lincoln: Vampire Hunter,2012.0,2010s,Action,"Benjamin Walker, Dominic Cooper, Anthony Mackie",Timur Bekmambetov,94.0,69.0,Mid-Budget,55.0,55.7,112.265139,43.265139000000005,0.6270310000000001,62.70310000000001
+Ben-Hur,2016.0,2010s,Drama,"Jack Huston, Toby Kebbell, Rodrigo Santoro",Timur Bekmambetov,125.0,100.0,Mid-Budget,53.0,54.7,94.061311,-5.9386889999999966,-0.05938688999999996,-5.9386889999999966
+Starsky & Hutch,2004.0,2000s,Comedy,"Ben Stiller, Owen Wilson, Snoop Dogg",Todd Phillips,101.0,60.0,Mid-Budget,56.0,62.0,170.26875,110.26875000000001,1.8378125000000003,183.78125000000003
+School for Scoundrels,2006.0,2000s,Comedy,"Billy Bob Thornton, Jon Heder, Jacinda Barrett",Todd Phillips,100.0,20.0,Low-Budget,56.0,51.3,17.807569,-2.192430999999999,-0.10962154999999996,-10.962154999999996
+The Hangover,2009.0,2000s,Comedy,"Bradley Cooper, Ed Helms, Zach Galifianakis",Todd Phillips,100.0,35.0,Mid-Budget,72.0,76.3,459.270619,424.270619,12.122017685714287,1212.2017685714286
+Due Date,2010.0,2010s,Comedy,"Robert Downey Jr., Zach Galifianakis, Michelle Monaghan",Todd Phillips,95.0,65.0,Mid-Budget,62.0,65.0,211.780824,146.780824,2.2581665230769232,225.81665230769232
+The Hangover Part II,2011.0,2010s,Comedy,"Bradley Cooper, Ed Helms, Zach Galifianakis",Todd Phillips,102.0,80.0,Mid-Budget,62.0,67.0,254.455986,174.455986,2.180699825,218.0699825
+Marmaduke,2010.0,2010s,Family,"Owen Wilson, Emma Stone, George Lopez",Tom Dey,87.0,50.0,Mid-Budget,50.0,53.7,83.761844,33.761843999999996,0.6752368799999999,67.52368799999999
+Liar Liar,1997.0,1990s,Comedy,"Jim Carrey, Maura Tierney, Cary Elwes",Tom Shadyac,86.0,45.0,Mid-Budget,64.0,80.7,181.0,136.0,3.022222222222222,302.22222222222223
+Patch Adams,1998.0,1990s,Comedy,"Robin Williams, Philip Seymour Hoffman, Bob Gunton",Tom Shadyac,115.0,50.0,Mid-Budget,70.0,68.2,202.292902,152.292902,3.04585804,304.585804
+Dragonfly,2002.0,2000s,Drama,"Kevin Costner, Joe Morton, Ron Rifkin",Tom Shadyac,104.0,60.0,Mid-Budget,61.0,59.8,52.3224,-7.677599999999998,-0.12795999999999996,-12.795999999999996
+Bruce Almighty,2003.0,2000s,Fantasy,"Jim Carrey, Jennifer Aniston, Philip Baker Hall",Tom Shadyac,101.0,80.0,Mid-Budget,64.0,62.3,484.572835,404.572835,5.0571604375,505.71604375000004
+Evan Almighty,2007.0,2000s,Fantasy,"Steve Carell, Lauren Graham, John Goodman",Tom Shadyac,96.0,175.0,Blockbuster,53.0,51.7,173.0,-2.0,-0.011428571428571429,-1.1428571428571428
+Cloud Atlas,2012.0,2010s,Drama,"Tom Hanks, Halle Berry, Jim Broadbent",Tom Tykwer,172.0,102.0,Blockbuster,66.0,64.2,130.482868,28.482867999999996,0.2792438039215686,27.924380392156863
+The Bourne Legacy,2012.0,2010s,Action,"Jeremy Renner, Rachel Weisz, Edward Norton",Tony Gilroy,120.0,130.0,Blockbuster,60.0,69.1,276.572938,146.57293800000002,1.1274841384615386,112.74841384615387
+Crimson Tide,1995.0,1990s,Action,"Denzel Washington, Gene Hackman, Matt Craven",Tony Scott,116.0,53.0,Mid-Budget,70.0,80.5,157.387195,104.38719499999999,1.969569716981132,196.9569716981132
+The Fan,1996.0,1990s,Drama,"Robert De Niro, Wesley Snipes, Ellen Barkin",Tony Scott,116.0,55.0,Mid-Budget,57.0,55.6,18.626419,-36.373581,-0.6613378363636364,-66.13378363636365
+Enemy of the State,1998.0,1990s,Action,"Will Smith, Gene Hackman, Jon Voight",Tony Scott,132.0,90.0,Blockbuster,67.0,64.0,250.649836,160.649836,1.7849981777777777,178.49981777777776
+Spy Game,2001.0,2000s,Action,"Robert Redford, Brad Pitt, Catherine McCormack",Tony Scott,126.0,92.0,Blockbuster,68.0,72.8,143.04956,51.049560000000014,0.5548865217391306,55.48865217391305
+Man on Fire,2004.0,2000s,Action,"Denzel Washington, Dakota Fanning, Marc Anthony",Tony Scott,146.0,70.0,Mid-Budget,73.0,71.7,130.293714,60.293713999999994,0.8613387714285713,86.13387714285713
+Domino,2005.0,2000s,Action,"Keira Knightley, Mickey Rourke, Edgar Ramírez",Tony Scott,127.0,50.0,Mid-Budget,60.0,65.8,22.944502,-27.055498,-0.54110996,-54.110996
+The Taking of Pelham 1 2 3,2009.0,2000s,Thriller,"Denzel Washington, John Travolta, Luis Guzmán",Tony Scott,106.0,100.0,Blockbuster,62.0,65.2,150.166126,50.16612599999999,0.5016612599999999,50.16612599999999
+Unstoppable,2010.0,2010s,Action,"Denzel Washington, Chris Pine, Rosario Dawson",Tony Scott,98.0,100.0,Mid-Budget,63.0,55.9,167.805466,67.805466,0.6780546599999999,67.805466
+Why Did I Get Married Too?,2010.0,2010s,Comedy,"Tyler Perry, Janet Jackson, Jill Scott",Tyler Perry,121.0,20.0,Low-Budget,61.0,72.3,60.072596,40.072596,2.0036297999999997,200.36297999999996
+Bullet to the Head,2013.0,2010s,Action,"Sylvester Stallone, Sung Kang, Sarah Shahi",Walter Hill,92.0,55.0,Mid-Budget,52.0,64.8,9.489829,-45.510171,-0.8274576545454545,-82.74576545454545
+On the Road,2012.0,2010s,Adventure,"Garrett Hedlund, Sam Riley, Kristen Stewart",Walter Salles,137.0,25.0,Low-Budget,55.0,53.3,8.784318,-16.215682,-0.64862728,-64.862728
+Because of Winn-Dixie,2005.0,2000s,Comedy,"Jeff Daniels, AnnaSophia Robb, Cicely Tyson",Wayne Wang,106.0,14.0,Low-Budget,61.0,60.7,32.645546,18.645546000000003,1.3318247142857145,133.18247142857146
+Last Holiday,2006.0,2000s,Adventure,"Queen Latifah, LL Cool J, Timothy Hutton",Wayne Wang,112.0,45.0,Mid-Budget,64.0,67.7,38.399961,-6.600039000000002,-0.14666753333333338,-14.666753333333338
+The Life Aquatic with Steve Zissou,2004.0,2000s,Adventure,"Bill Murray, Anjelica Huston, Cate Blanchett",Wes Anderson,119.0,50.0,Mid-Budget,71.0,75.0,34.808403,-15.191597000000002,-0.30383194,-30.383194000000003
+Fantastic Mr. Fox,2009.0,2000s,Adventure,"George Clooney, Meryl Streep, Jason Schwartzman",Wes Anderson,87.0,40.0,Mid-Budget,75.0,81.0,46.471023,6.471023000000002,0.16177557500000006,16.177557500000006
+Moonrise Kingdom,2012.0,2010s,Comedy,"Bruce Willis, Edward Norton, Jared Gilman",Wes Anderson,94.0,16.0,Low-Budget,76.0,90.1,68.263166,52.263166,3.266447875,326.6447875
+The Grand Budapest Hotel,2014.0,2010s,Comedy,"Ralph Fiennes, Tony Revolori, F. Murray Abraham",Wes Anderson,99.0,30.0,Mid-Budget,80.0,80.9,174.600318,144.600318,4.8200106,482.00106
+Scream,1996.0,1990s,Crime,"David Arquette, Neve Campbell, Courteney Cox",Wes Craven,111.0,14.0,Low-Budget,70.0,67.2,173.046663,159.046663,11.360475928571429,1136.047592857143
+Scream 2,1997.0,1990s,Horror,"David Arquette, Neve Campbell, Courteney Cox",Wes Craven,120.0,24.0,Mid-Budget,61.0,54.7,172.363301,148.363301,6.181804208333333,618.1804208333333
+Scream 3,2000.0,2000s,Horror,"David Arquette, Neve Campbell, Courteney Cox",Wes Craven,116.0,40.0,Mid-Budget,57.0,54.6,161.834276,121.83427599999999,3.0458568999999995,304.58568999999994
+Cursed,2005.0,2000s,Horror,"Portia de Rossi, Christina Ricci, Jesse Eisenberg",Wes Craven,97.0,35.0,Mid-Budget,51.0,52.8,19.294901,-15.705099,-0.4487171142857143,-44.87171142857143
+Red Eye,2005.0,2000s,Horror,"Rachel McAdams, Cillian Murphy, Brian Cox",Wes Craven,85.0,26.0,Mid-Budget,62.0,74.8,57.891803,31.891803000000003,1.2266078076923077,122.66078076923077
+My Soul to Take,2010.0,2010s,Drama,"Max Thieriot, John Magaro, Denzel Whitaker",Wes Craven,107.0,25.0,Low-Budget,52.0,50.9,19.829957,-5.170043,-0.20680172,-20.680172
+Scream 4,2011.0,2010s,Horror,"David Arquette, Neve Campbell, Courteney Cox",Wes Craven,111.0,40.0,Mid-Budget,61.0,64.3,97.138686,57.13868600000001,1.4284671500000001,142.84671500000002
+Annie,2014.0,2010s,Comedy,"Quvenzhané Wallis, Jamie Foxx, Rose Byrne",Will Gluck,119.0,65.0,Mid-Budget,60.0,61.9,133.821816,68.82181600000001,1.0587971692307694,105.87971692307694
+Killer Joe,2011.0,2010s,Crime,"Matthew McConaughey, Emile Hirsch, Thomas Haden Church",William Friedkin,102.0,10.0,Low-Budget,65.0,74.1,3.665069,-6.334931,-0.6334931,-63.34931
+The Perfect Storm,2000.0,2000s,Drama,"George Clooney, Mark Wahlberg, Diane Lane",Wolfgang Petersen,130.0,120.0,Blockbuster,62.0,79.2,325.756637,205.756637,1.7146386416666668,171.46386416666667
+Troy,2004.0,2000s,Adventure,"Brad Pitt, Orlando Bloom, Eric Bana",Wolfgang Petersen,163.0,175.0,Blockbuster,69.0,67.8,497.409852,322.409852,1.8423420114285713,184.23420114285713
+Poseidon,2006.0,2000s,Adventure,"Kurt Russell, Richard Dreyfuss, Josh Lucas",Wolfgang Petersen,99.0,160.0,Blockbuster,55.0,54.1,181.674817,21.67481699999999,0.13546760624999993,13.546760624999992
+The Grandmaster,2013.0,2010s,Action,"Tony Leung Chiu-Wai, Zhang Ziyi, Song Hye-kyo",Wong Kar-wai,130.0,3.86,Low-Budget,63.0,71.3,64.076736,60.216736,15.60019067357513,1560.019067357513
+Scoop,2006.0,2000s,Comedy,"Scarlett Johansson, Hugh Jackman, Woody Allen",Woody Allen,96.0,4.0,Low-Budget,64.0,70.1,31.584901,27.584901,6.89622525,689.622525
+Vicky Cristina Barcelona,2008.0,2000s,Drama,"Scarlett Johansson, Rebecca Hall, Javier Bardem",Woody Allen,96.0,15.0,Low-Budget,67.0,80.1,96.408652,81.408652,5.427243466666667,542.7243466666666
+Whatever Works,2009.0,2000s,Comedy,"Larry David, Evan Rachel Wood, Adam Brooks",Woody Allen,92.0,15.0,Low-Budget,68.0,73.5,35.097815,20.097814999999997,1.339854333333333,133.9854333333333
+Midnight in Paris,2011.0,2010s,Fantasy,"Owen Wilson, Rachel McAdams, Kurt Fuller",Woody Allen,94.0,30.0,Mid-Budget,74.0,73.8,151.119219,121.11921899999999,4.037307299999999,403.73072999999994
+To Rome with Love,2012.0,2010s,Romance,"Ellen Page, Woody Allen, Jesse Eisenberg",Woody Allen,111.0,17.0,Low-Budget,56.0,61.5,73.244881,56.24488100000001,3.3085224117647063,330.8522411764706
+Blue Jasmine,2013.0,2010s,Comedy,"Cate Blanchett, Alec Baldwin, Sally Hawkins",Woody Allen,98.0,18.0,Low-Budget,70.0,78.7,99.206215,81.206215,4.511456388888889,451.1456388888889
+Watchmen,2009.0,2000s,Action,"Malin Åkerman, Billy Crudup, Carla Gugino",Zack Snyder,163.0,130.0,Blockbuster,70.0,76.9,185.258983,55.258983,0.4250691,42.50691
+Legend of the Guardians: The Owls of Ga'Hoole,2010.0,2010s,Animation,"Emily Barclay, Abbie Cornish, Essie Davis",Zack Snyder,97.0,80.0,Mid-Budget,65.0,70.0,140.07339,60.07338999999999,0.7509173749999999,75.0917375
+Sucker Punch,2011.0,2010s,Action,"Emily Browning, Abbie Cornish, Jena Malone",Zack Snyder,110.0,82.0,Mid-Budget,59.0,67.4,89.792502,7.792501999999999,0.09503051219512194,9.503051219512194
+Man of Steel,2013.0,2010s,Action,"Henry Cavill, Amy Adams, Michael Shannon",Zack Snyder,143.0,225.0,Blockbuster,65.0,74.0,662.845518,437.84551799999997,1.9459800799999998,194.59800799999996
+Batman v Superman: Dawn of Justice,2016.0,2010s,Action,"Ben Affleck, Henry Cavill, Gal Gadot",Zack Snyder,151.0,250.0,Blockbuster,57.0,67.3,873.260194,623.260194,2.493040776,249.3040776
