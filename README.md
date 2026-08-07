@@ -9,7 +9,7 @@ The underlying quantitative analysis is powered by the **TMDB 5000 Movie Dataset
 ---
 
 ## 🚀 Executive Summary & Project Goal
-In the film industry, greenlighting a movie is a high-stakes financial gamble. This project moves beyond guesswork by analyzing **895 established theatrical feature films** (mature director track records) released from 1990 onward. 
+In the film industry, greenlighting a movie is a high-stakes financial gamble. This project moves beyond guesswork by analyzing established theatrical feature films released from 1990 onward. 
 
 Designed as a strategic decision-making engine for **studio executives, producers, and financial risk analysts**, this repository models what truly drives financial returns and safe capital investment.
 
@@ -24,7 +24,7 @@ A critical distinction in this analysis is that **ROI does not measure artistic 
 ---
 
 ## 🔍 What Specifically Drives a Movie's Profitability?
-Our multivariate regression ($R^2 = 0.478$) and feature segmentation framework demonstrate that film profitability is not driven by a single magic bullet, but by a precise interaction of **Genre**, **MPAA/TV Ratings**, **Director Track Record**, and **Rotten Tomatoes Score** mapped against the **Budget Tier**:
+Our multivariate OLS regression and feature segmentation framework demonstrate that film profitability is not driven by a single magic bullet, but by a precise interaction of **Genre**, **MPAA/TV Ratings**, **Director Track Record**, and **Critical Consensus Scores** mapped against the **Budget Tier**:
 
 1. **Genre Dynamics & Capital Scaling**
    * *Horror & Thrillers:* Exhibit the highest baseline ROI across the industry due to minimal production overhead and evergreen audience demand.
@@ -35,11 +35,11 @@ Our multivariate regression ($R^2 = 0.478$) and feature segmentation framework d
    * *R-Rated Films:* Can achieve high profitability when budgets are tightly controlled, but carry a built-in demographic ceiling.
 
 3. **Director Track Record (Risk Mitigation)**
-   * Filtering for directors with 3+ established theatrical films reveals a **"Director Floor"**—experienced directors significantly lower the probability of catastrophic financial failure and control production overruns.
+   * Filtering for director experience reveals a **"Director Floor"**—experienced directors significantly lower the probability of catastrophic financial failure and control production overruns.
 
-4. **Rotten Tomatoes Score (The Critical Multiplier)**
-   * *Low-Budget Films (<$25M):* A high Rotten Tomatoes score ($\ge 75$) acts as the primary organic marketing engine, replacing multi-million-dollar ad spends with word-of-mouth momentum to unlock exponential returns.
-   * *High-Budget Tentpoles ($85M+):* Less dependent on critical consensus for opening weekend (which relies on pre-existing IP and star power), but vulnerable to sharp second-week box office drops if critically panned.
+4. **Critical Scores & Interaction Multipliers**
+   * *Low-Budget Films (<$25M):* A high critic score acts as the primary organic marketing engine, replacing multi-million-dollar ad spends with word-of-mouth momentum to unlock exponential returns.
+   * *The Interaction Term (`critic_score:dir_avg_roi`):* Econometrically proves how a director's historical track record and critical consensus mutually amplify financial returns.
 
 ---
 
@@ -51,12 +51,6 @@ You can execute, test, and query the entire data science pipeline directly from 
 Ensure your Python environment is set up with required packages:
 ```bash
 pip install -r requirements.txt
-```
-
-### 2. Run the Analytics & Regression Pipeline
-Execute the modeling script to process data and output figures:
-```bash
-python src/talent_consensus_segmentation.py
 ```
 
 ### 3. Query the Local SQLite Database
