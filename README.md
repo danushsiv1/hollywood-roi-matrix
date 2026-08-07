@@ -4,7 +4,7 @@
 ---
 
 ## 📊 Data Source & Acknowledgments
-The underlying quantitative analysis is powered by the **TMDB 5000 Movie Dataset**, sourced via Kaggle and The Movie Database (TMDb) API. This dataset provides comprehensive historical metadata on production budgets, worldwide box office grosses, primary genres, release dates, director track records, top-billed star casts, and audience/critic review ratings.
+The underlying quantitative analysis is powered by the **TMDB 5000 Movie Dataset**, sourced via Kaggle and The Movie Database (TMDb) API. This dataset provides comprehensive historical metadata on production budgets, worldwide box office grosses, primary genres, release dates, director track records, top-billed star casts, content/TV ratings, and audience/critic review ratings.
 
 ---
 
@@ -16,24 +16,62 @@ Designed as a strategic decision-making engine for **studio executives, producer
 ---
 
 ## ⚖️ Financial Context: ROI Is Not Artistic Quality
-A critical distinction in this analysis is that **ROI does not measure artistic greatness or cultural prestige; it measures capital efficiency and downside risk mitigation.** * **The "Safe Bet" (High ROI, Low Capital Exposure):** Low-budget releases can achieve staggering percentage returns (300%–500%+ ROI) because their break-even threshold is minimal. For a studio, these act as portfolio hedges—low downside risk with asymmetric upside.
+A critical distinction in this analysis is that **ROI does not measure artistic greatness or cultural prestige; it measures capital efficiency and downside risk mitigation.**
+
+* **The "Safe Bet" (High ROI, Low Capital Exposure):** Low-budget releases can achieve staggering percentage returns (300%–500%+ ROI) because their break-even threshold is minimal. For a studio, these act as portfolio hedges—low downside risk with asymmetric upside.
 * **The "High-Stakes Tentpole" (Moderate ROI, Massive Capital Exposure):** Franchise blockbusters require massive production and marketing overhead ($150M+). Even pulling in hundreds of millions globally results in a more compressed percentage ROI because the scale of capital required demands an enormous box office just to clear break-even.
 
 ---
 
-## 🔍 What Specifically Drives High ROI? (Star Power vs. RT Score vs. Budget)
-A core debate in Hollywood is whether financial success is fueled by actor star power, critical acclaim, or scale. Our multivariate regression ($R^2 = 0.478$) reveals that **ROI drivers are entirely budget-dependent**:
+## 🔍 What Specifically Drives a Movie's Profitability?
+Our multivariate regression ($R^2 = 0.478$) and feature segmentation framework demonstrate that film profitability is not driven by a single magic bullet, but by a precise interaction of **Genre**, **MPAA/TV Ratings**, **Director Track Record**, and **Rotten Tomatoes Score** mapped against the **Budget Tier**:
 
-1. **Low-Budget Films (<$25M era-adjusted): Asymmetric Upside Driven by Critical Consensus**
-   * *The Dynamic:* Because their break-even point is low, big-name actor star power is rarely required. Instead, a strong Rotten Tomatoes critical score ($\ge 75$) acts as the primary organic marketing engine, unlocking exponential percentage returns.
-   * *Driver:* **Controlled capital exposure paired with high critical consensus.**
+1. **Genre Dynamics & Capital Scaling**
+   * *Horror & Thrillers:* Exhibit the highest baseline ROI across the industry due to minimal production overhead and evergreen audience demand.
+   * *Sci-Fi & Action Blockbusters:* Drive massive gross box office dollars, but require high capital expenditures that compress percentage ROI.
 
-2. **Blockbusters ($85M+): Capital Dilution & Pre-Existing IP**
-   * *The Dynamic:* The regression proves an inverse relationship between budget size and percentage ROI ($\beta = -0.52, p = 0.001$). Massive capital scale dilutes percentage returns.
-   * *Driver:* These films rely on big-name stars and pre-existing franchise IP to guarantee massive opening weekends. While they can survive low critical scores ("Critic-Proof" heavyweights) and post positive gross profits, achieving *astronomical* percentage ROI is mathematically rare due to high capital overhead.
+2. **MPAA / Content Ratings (Audience Reach)**
+   * *PG-13:* Statistically yields the highest average commercial scaling because it captures the broadest multi-generational demographic (families, teens, and adults combined).
+   * *R-Rated Films:* Can achieve high profitability when budgets are tightly controlled, but carry a built-in demographic ceiling.
 
-3. **Mid-Budget Films ($25M–$85M): The Equilibrium Sweet Range**
-   * *The Dynamic:* Suffer from compressed profit margins if they lack strong genre execution or word-of-mouth momentum, as their overhead is too high to be rescued by niche audiences alone.
+3. **Director Track Record (Risk Mitigation)**
+   * Filtering for directors with 3+ established theatrical films reveals a **"Director Floor"**—experienced directors significantly lower the probability of catastrophic financial failure and control production overruns.
+
+4. **Rotten Tomatoes Score (The Critical Multiplier)**
+   * *Low-Budget Films (<$25M):* A high Rotten Tomatoes score ($\ge 75$) acts as the primary organic marketing engine, replacing multi-million-dollar ad spends with word-of-mouth momentum to unlock exponential returns.
+   * *High-Budget Tentpoles ($85M+):* Less dependent on critical consensus for opening weekend (which relies on pre-existing IP and star power), but vulnerable to sharp second-week box office drops if critically panned.
+
+---
+
+## 💻 How to Use and Run the Project in the Terminal
+
+You can execute, test, and query the entire data science pipeline directly from your command line:
+
+### 1. Install Dependencies
+Ensure your Python environment is set up with required packages:
+```bash
+pip install -r requirements.txt
+```
+
+### 2. Run the Analytics & Regression Pipeline
+Execute the modeling script to process data and output figures:
+```bash
+python src/talent_consensus_segmentation.py
+```
+
+### 3. Query the Local SQLite Database
+Inspect financial performance and director leaderboards interactively via SQLite:
+```bash
+sqlite3 data/hollywood_roi.db
+```
+*Example SQL query inside the SQLite prompt:*
+```sql
+SELECT title, genre, budget_m_usd, roi_pct 
+FROM movies 
+ORDER BY roi_pct DESC 
+LIMIT 5;
+```
+*(Type `.exit` to leave the SQLite prompt).*
 
 ---
 
@@ -61,3 +99,7 @@ hollywood-roi-matrix/
 │
 ├── requirements.txt                 # Dependencies (pandas, numpy, statsmodels, sqlite3)
 └── README.md                        # Executive project documentation
+```
+
+---
+*Built with Python (Pandas, Statsmodels, Seaborn), SQL, and Tableau.*
